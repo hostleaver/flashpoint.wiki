@@ -3,12 +3,11 @@
 **Overview**
 
 - [Main Mechanics](MainMechanics)
-- [Server Rules] (ServerRules)
-- [Custom Stuff] (CustomStuff)
-- [FAQ](FAQ)
+- [Server Rules](ServerRules)
+- [Custom Stuff](CustomStuff)
 
 **Questions**
 
-- [FAQ] (FAQ)
+- [FAQ](FAQ)
 - Discord: https://discord.gg/S3JynAjQCk
 
