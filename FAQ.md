@@ -11,6 +11,12 @@ Not really. Cars remain on the server for 2 weeks if left untouched. If you're g
 ## Can I place a sleeping bag or tent at a trader?
 Yes, but please place them where it would make sense and keep the trader immersive. A small or medium tent and a couple of crates is also fine, but if you put bigger stuff, you may be asked to remove them if it causes too much clutter.
 
+## Where can I see my skills and perks?
+They are accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations.
+
+## What is the main trader currency?
+Most traders will use dollars. Item value is pinned to dollars. In some deployments, you can find euros, hryvnia or rubles. Euros are equal to dollars and can be used in generally the same places, while hryvnia and rubles require finding special merchants to exchange them.
+
 ## Where can I build my base?
 It is advised to avoid populated urban areas and traders. Other than that, you can build it mostly anywhere, though please verify with an admin before building as you may be asked to move if your base is blocking content. Note that you can place tents and some chests without having a base and it is generally allowed to have one tent outside your main base and a couple of containers.
 

@@ -1,11 +1,9 @@
-# Infected and Mutants
+# Infected
 
 Most infected are living hosts whose cognitive functions have been irrecoverably destroyed, leaving them in a permanent state of extreme rage. Mutants appear to be later metamorphosis stages of infected, though the exact trigger for that process is not fully understood.
 
 
-## Infected
-
-### Common Infected
+## Common Infected
 
 Common infected are comparable in danger to someone with a knife having a violent psychotic break.
 

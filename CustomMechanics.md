@@ -1,5 +1,17 @@
 # Custom Mechanics
 
+## Skills System visibility
+
+The server uses a custom version of Terje's Skills mod. The interface is accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations.
+
+
+## Survival
+
+Survival is meant to matter. Several systems support this, including capture, respawn mechanics, and roughly doubled player health compared to Vanilla.
+
+Death is still costly. When a player dies, they lose 500 Reputation points and 10% of their accumulated skill experience.
+
+
 
 ## Fast Travel to Base Camp
 
@@ -41,6 +53,8 @@ The player's removed gear is somewhere near the holding area, but the item they 
 Friendlies can stop the capture process in any step by moving within 50m of the unconscious player ar eliminating any enemies within 20m.
 
 If you don't want to get captured while unconscious, click escape and choose to respawn. This will stop the entire process at the current step.
+
+
 
 
 ## Lockpicking: TODO

@@ -13,11 +13,11 @@ To get you started, please consult the following:
 - [Big Mods](BigMods)
 
 # Custom Features
-- [Custom Mechanics](CustomMechanics)
-- [Crafting & Interactions](CustomCrafting)
-- [Custom Inventory & Slot Rules](CustomInventory)
-- [Custom Repairs](CustomRepairs)
-- [Special Infected & Mutants](CustomMutants)
+- [Mechanics](CustomMechanics)
+- [Crafting](CustomCrafting)
+- [Inventory](CustomInventory)
+- [Repairs](CustomRepairs)
+- [Infected](CustomInfected)
 
 # Questions
 If something feels unclear, feel free to ask in Discord or check the FAQ.

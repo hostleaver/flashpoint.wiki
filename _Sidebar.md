@@ -6,10 +6,10 @@
 - [Server Rules](ServerRules)
 - [Big Mods](BigMods)
 - [Custom Mechanics](CustomMechanics)
-- [Crafting & Interactions](CustomCrafting)
-- [Custom Inventory & Slot Rules](CustomInventory)
+- [Custom Crafting](CustomCrafting)
+- [Custom Inventory](CustomInventory)
 - [Custom Repairs](CustomRepairs)
-- [Special Infected & Mutants](CustomMutants)
+- [Custom Infected](CustomInfected)
 
 
 **Questions**
