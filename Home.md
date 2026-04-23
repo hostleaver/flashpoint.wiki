@@ -9,17 +9,21 @@ The world has not fully collapsed, but it is deteriorating. Containment is faili
 
 # Overview
 To get you started, please consult the following:
-- [Main Mechanics](MainMechanics)
 - [Server Rules](ServerRules)
-- [Custom Stuff](CustomStuff)
+- [Big Mods](BigMods)
+
+# Custom Features
+- [Custom Mechanics](CustomMechanics)
+- [Crafting & Interactions](CustomCrafting)
+- [Custom Inventory & Slot Rules](CustomInventory)
+- [Custom Repairs](CustomRepairs)
+- [Special Infected & Mutants](CustomMutants)
 
 # Questions
-If something feels unclear, feel free to ask or check the FAQ.
+If something feels unclear, feel free to ask in Discord or check the FAQ.
 - [FAQ](FAQ)
-- Discord: https://discord.gg/S3JynAjQCk
+- [Discord](https://discord.gg/S3JynAjQCk)
 
-# Media
-The following clips channel shows some of what the server is about.
-- Shorts: https://www.youtube.com/@hostleaver/shorts
-
-
+# Showcase
+Have a look at some of the stuff we got going on the server:
+- [Clips](https://www.youtube.com/@hostleaver/shorts)

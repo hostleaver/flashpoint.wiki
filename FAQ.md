@@ -1,5 +1,48 @@
 # FAQ
+## Can I find vehicles on the map?
+Yes. Vehicles spawn in various locations and are a good source of income.
+
+## Can I park in Trader zones?
+Yes. This may change if we get performance issues but so far there have been no problems.
+
+## Will my car despawn if I log off?
+Not really. Cars remain on the server for 2 weeks if left untouched. If you're going away for longer and don't want your car to despawn, either ask a friend to touch it to reset the count or put it in the Virtual Garage.
+
+## Can I place a sleeping bag or tent at a trader?
+Yes, but please place them where it would make sense and keep the trader immersive. A small or medium tent and a couple of crates is also fine, but if you put bigger stuff, you may be asked to remove them if it causes too much clutter.
+
+## Where can I build my base?
+It is advised to avoid populated urban areas and traders. Other than that, you can build it mostly anywhere, though please verify with an admin before building as you may be asked to move if your base is blocking content. Note that you can place tents and some chests without having a base and it is generally allowed to have one tent outside your main base and a couple of containers.
+
+## Can you add or remove a map building or infected spawn point near my base?
+Not normally, because this would generate too much config work to reasonably track.
+
+## How do I unlock certain traders?
+Some have a prerequisite quest or questline that needs to be completed. It's usually given by a nearby NPC. If you can't see it, you probably don't have enough reputation.
 
 ## How do I obtain a passport?
-
 Some paramilitary enemies brought theirs with them to the zone. Check with them.
+
+## How do I fast travel back to base?
+Check out how it works [here](CustomMechanics).
+
+## What's wrong with my character's health?
+Save this: [Inedia Medicine](https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN)
+
+## How do I get rid of the illness icon?
+Use a Blood Test Kit to find out exactly what's wrong with your character and how to fix it.
+
+## Why did I get food poisoning from eating packaged food?
+The more damaged a packaged food item is, the more chance it has to make you sick. Only worn and pristine items are completely safe to eat.
+
+## Why is my filled blood bag ruined?
+Blood spoils if not refrigerated.
+
+## Why did I get blood poison after using a blood bag?
+Blood poisoning can occur when using damaged bloodbags or when using the wrong blood type for a transfusion. Clean empty blood bags with disinfectant before use to restore their condition.
+
+## Why did I suddenly get a small gas cloud on me?
+Biological Samples react violently to above freezing temperatures.
+
+## How did I get gas poisoning without being in a cloud?
+Handling Biological Samples without adequate hand and face protection will lead to infection. Some mutants can infect you through their attacks. 
