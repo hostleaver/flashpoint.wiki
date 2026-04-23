@@ -15,8 +15,8 @@ Your character can be hurt in much more ways compared to vanilla and it is very 
 ## Inedia Infected
 
 This changes zombie properties and behavior. They will attack and damage your vehicle. They will tear down doors to get to you, they will jump, climb and crawl to you. There are also various special infected for additional challenges and rewards.
-Infected Types TODO
-Mutants TODO
+
+[Custom Infected Details](CustomInfected)
 
 
 ## Terje Skills
