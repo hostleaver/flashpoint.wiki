@@ -23,6 +23,9 @@ It is advised to avoid populated urban areas and traders. Other than that, you c
 ## Can you add or remove a map building or infected spawn point near my base?
 Not normally, because this would generate too much config work to reasonably track.
 
+## How do I sell weapons?
+Buy or craft a Weapons Crate, fill it with whatever weapons and attachments you want to sell and then sell the entire crate to the Weapons Smuggler.
+
 ## How do I unlock certain traders?
 Some have a prerequisite quest or questline that needs to be completed. It's usually given by a nearby NPC. If you can't see it, you probably don't have enough reputation.
 
