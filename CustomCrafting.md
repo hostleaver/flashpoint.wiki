@@ -34,6 +34,8 @@ Components x3 = Screwdriver + any firearm
 
 Metal Wire = Pliers + Components x10
 
+Metal Sheet x40 = Hacksaw + Gasoline Canister
+
 Nails x20 = Pliers + Metal Wire
 
 Nails x20 = Hammer + Components x10
@@ -41,6 +43,8 @@ Nails x20 = Hammer + Components x10
 Empty Metal Can = Pliers + Metal Sheet x2
 
 Metal Plate = Sledgehammer + car door
+
+Metal Plate = Blowtorch + Metal Sheet x80
 
 Tanned Leather = Knife*/Screwdriver/Bayonet + leather boots
 

@@ -13,7 +13,7 @@ The number in parentheses is the quantity consumed from the repair item.
 - Fishing Rod <- Duct Tape (25) or Tire Repair Kit (50)
 - Tire Iron / Wrench <- Epoxy Putty (25)
 - Utility Knife <- Whetstone (30)
-- Bolt Cutters <- Duct Tape (30) or Sewing Kit (25)
+- Bolt Cutters <- Whetstone (50)
 
 
 ## Armor & Vests
@@ -40,6 +40,7 @@ The number in parentheses is the quantity consumed from the repair item.
 - Chest Holster <- Duct Tape (30) or Sewing Kit (25)
 - FOG Balaclava <- Duct Tape (30) or Sewing Kit (25)
 - NVG Headstrap <- Duct Tape (25)
+- Tactical Goggles <- Duct Tape (25) or Epoxy Putty (10)
 
 
 ## Helmets, Masks & Holsters
