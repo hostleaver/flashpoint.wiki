@@ -17,7 +17,9 @@ Sewing Kit = Rags x6 + Components x5
 
 Sharpening Stone = Stone Knife + Stone Knife
 
-Repaired Magazine = Magazine + Screwdriver
+Repaired Magazine = worn magazine + Screwdriver/Utility Knife
+
+Repaired Rifle = worn rifle + Screwdriver/Utility Knife
 
 Repaired LAW = LAW + Epoxy Putty
 
@@ -45,6 +47,8 @@ Empty Metal Can = Pliers + Metal Sheet x2
 Metal Plate = Sledgehammer + car door
 
 Metal Plate = Blowtorch + Metal Sheet x80
+
+Improved Plastic Explosive = damaged Plastic Explosive + damaged Plastic Explosive
 
 Tanned Leather = Knife*/Screwdriver/Bayonet + leather boots
 
@@ -118,6 +122,8 @@ NBC Pants = Raincoat + Sewing Kit/Leather Sewing Kit
 NBC Gloves = Raincoat + Sewing Kit/Leather Sewing Kit
 
 NBC Boots = Raincoat + Sewing Kit/Leather Sewing Kit
+
+NBC Bag = Raincoat/Waterproof Bag + Sewing Kit/Leather Sewing Kit
 
 Enhanced NBC Pants = NBC Pants + Firefighter Pants
 
@@ -196,6 +202,8 @@ Burlap Sack = Fabric + Rope
 Hesco Barrier = Fabric x4 + Metal Wire
 
 Weapons Crate = Wooden Planks x10 + Nails x20
+
+Satchel Charge = Expansion Codelock + empty small bag containing 4 pristine empty Plastic Explosives
 
 Bodybag = Fabric + dead body
 

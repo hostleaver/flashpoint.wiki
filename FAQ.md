@@ -20,7 +20,10 @@ Most traders will use dollars. Item value is pinned to dollars. In some deployme
 ## Where can I build my base?
 It is advised to avoid populated urban areas and traders. Other than that, you can build it mostly anywhere, though please verify with an admin before building as you may be asked to move if your base is blocking content. Note that you can place tents and some chests without having a base and it is generally allowed to have one tent outside your main base and a couple of containers.
 
-## Can you add or remove a map building or infected spawn point near my base?
+## How can I get components from magazines?
+Empty the magazine, place it on the ground and interact with it with a screwdriver.
+
+## Can you add or remove a map building or enemy spawn point near my base?
 Not normally, because this would generate too much config work to reasonably track.
 
 ## How do I sell weapons?
