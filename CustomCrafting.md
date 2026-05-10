@@ -42,7 +42,7 @@ Nails x20 = Pliers + Metal Wire
 
 Nails x20 = Hammer + Components x10
 
-Empty Metal Can = Pliers + Metal Sheet x2
+Empty Metal Can = Pliers + Metal Sheet x4
 
 Metal Plate = Sledgehammer + car door
 
@@ -67,7 +67,7 @@ Lockpick = Pliers + Metal Wire/Hook
 
 Lockpick = Knife*/Screwdriver/Bayonet + Metal Wire/Hook
 
-Codelock = Combination Lock + Electronic Repair Kit
+Codelock = Combination Lock + Electronic Repair Kit (50)
 
 Water Warning Sign Kit = Metal Plates x2 + Spray Paint
 
@@ -189,6 +189,13 @@ Pelts x1 = Knife*/Bayonet + small pelt
 Pelts x2 = Knife*/Bayonet + medium pelt
 
 Pelts x6 = Knife*/Bayonet + Bear Pelt
+
+
+## Food & Cooking
+
+Canned Goulash = Empty Tin Can containing 1 boiled meat/fish + 1 boiled fruit/vegetable/mushroom
+
+To can goulash, place an Empty Tin Can in your hands, put exactly two boiled ingredients inside it, then use the `Can goulash` action. One ingredient must be meat or fish, and the other must be fruit, vegetable, or mushroom.
 
 
 ## Base Building & Fortifications
