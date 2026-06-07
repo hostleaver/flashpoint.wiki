@@ -12,7 +12,7 @@ Not really. Cars remain on the server for 2 weeks if left untouched. If you're g
 Yes, but please place them where it would make sense and keep the trader immersive. A small or medium tent and a couple of crates is also fine, but if you put bigger stuff, you may be asked to remove them if it causes too much clutter.
 
 ## Where can I see my skills and perks?
-They are accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations.
+They are accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations. The custom medical progression is explained in [Medicine Skill and Advanced Care](MedicineSkill).
 
 ## What is the main trader currency?
 Most traders will use dollars. Item value is pinned to dollars. In some deployments, you can find euros, hryvnia or rubles. Euros are equal to dollars and can be used in generally the same places, while hryvnia and rubles require finding special merchants to exchange them.
@@ -36,10 +36,10 @@ Some have a prerequisite quest or questline that needs to be completed. It's usu
 Some paramilitary enemies brought theirs with them to the zone. Check with them.
 
 ## How do I fast travel back to base?
-Check out how it works [here](CustomMechanics).
+Check out how it works [here](GameplaySystems).
 
 ## What's wrong with my character's health?
-Save this: [Inedia Medicine](https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN)
+Start with the [Inedia Medicine visual guide](https://github.com/ysaroka/InediaInfectedAI/wiki/Inedia-Pain-System-Visual-Guide-EN). A trained player can also perform a [clinical examination](MedicineSkill) to identify trauma, blood loss, pain, and broad illness categories.
 
 ## How do I get rid of the illness icon?
 Use a Blood Test Kit to find out exactly what's wrong with your character and how to fix it.

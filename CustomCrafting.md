@@ -111,6 +111,12 @@ Clean Blood Bag = Empty Blood Bag + Iodine/Alcohol/Disinfectant Spray
 
 Clean Vial = Empty Vial + Iodine/Alcohol/Disinfectant Spray
 
+Surgical Kit (50% full) = full pristine/worn Sewing Kit + Medical Tools
+
+Restocked Surgical Kit = non-full Surgical Kit + Medical Tools
+
+Both Surgical Kit recipes require Pharmaceuticals I. Restocking restores 25/20/15/10 quantity from pristine/worn/damaged/badly damaged Medical Tools. Dirty ingredients contaminate the Surgical Kit. See [Medicine Skill and Advanced Care](MedicineSkill) for details.
+
 Diving Tank = Pressurised Tank + Pressurised Tank
 
 NBC Jacket = Raincoat + Sewing Kit/Leather Sewing Kit

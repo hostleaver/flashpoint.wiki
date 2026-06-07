@@ -4,8 +4,8 @@
 **Server**
 
 - [Server Rules](ServerRules)
-- [Big Mods](BigMods)
-- [Custom Mechanics](CustomMechanics)
+- [Gameplay Systems](GameplaySystems)
+- [Medicine Skill](MedicineSkill)
 - [Custom Crafting](CustomCrafting)
 - [Custom Inventory](CustomInventory)
 - [Custom Repairs](CustomRepairs)
