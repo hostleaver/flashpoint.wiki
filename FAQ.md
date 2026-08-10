@@ -12,7 +12,13 @@ Not really. Cars remain on the server for 2 weeks if left untouched. If you're g
 Yes, but please place them where it would make sense and keep the trader immersive. A small or medium tent and a couple of crates is also fine, but if you put bigger stuff, you may be asked to remove them if it causes too much clutter.
 
 ## Where can I see my skills and perks?
-They are accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations. The custom medical progression is explained in [Medicine Skill and Advanced Care](MedicineSkill).
+They are accessible through the inventory screen when you hold an Old Book in your hands. Old Books are a fairly common item in residential locations. See [Medicine Skill and Advanced Care](MedicineSkill) and [Technical Skill](TechnicalSkill) for the custom progression paths.
+
+## How does lockpicking work?
+You must buy Locksmithing level 1 before the Pick Lock action becomes available. Lockpicking requires three successful inputs. Level 1 gives three attempts, level 2 gives four, and level 3 gives five. Committing to a run and ending it without any successes jams the chest against further lockpicking. See [Lockpicking](GameplaySystems#lockpicking) for the complete rules.
+
+## Why can't I disarm a mine or explosive?
+You must buy Demolitions level 1 and use a suitable disarming tool. Demolitions levels 2 and 3 increase the minigame from three attempts to four and five. See [Explosive Disarming](GameplaySystems#explosive-disarming).
 
 ## What is the main trader currency?
 Most traders will use dollars. Item value is pinned to dollars. In some deployments, you can find euros, hryvnia or rubles. Euros are equal to dollars and can be used in generally the same places, while hryvnia and rubles require finding special merchants to exchange them.

@@ -1,0 +1,48 @@
+# Outdoorsman: Hunting and Butchering
+
+Hunting and butchering are part of the combined **Outdoorsman** skill. There is no separate Hunting skill or Hunting XP pool on the current server.
+
+For the canonical progression rules, perk requirements, and XP values, see [Skills and Perks](Skills#outdoorsman).
+
+## Hunting and Butchering XP
+
+| Animal | Kill XP | Butchering XP |
+| --- | ---: | ---: |
+| Bear | 100 | 50 |
+| Wild boar | 50 | 50 |
+| Male reindeer | 50 | 50 |
+| Female reindeer | 25 | 25 |
+| Male red deer | 50 | 50 |
+| Female red deer | 25 | 25 |
+| Male or female roe deer | 25 | 25 |
+| Fox | 10 | 10 |
+| Male or female goat | 10 | 10 |
+| Wolf | 10 | 10 |
+| Domestic pig | 5 | 5 |
+| Male or female sheep | 5 | 5 |
+| Rabbit | 5 | 5 |
+| Cow or bull | 5 | 5 |
+| Chicken or rooster | 2 | 2 |
+| Other unconfigured animal types | 2 | 2 |
+
+Headshots do not award separate Outdoorsman XP. The butchering tool does not multiply XP, although tool type and perks still affect processing time, durability loss, and recovered resources.
+
+## Relevant Outdoorsman Benefits
+
+- Every Outdoorsman level speeds up supported carcass processing.
+- **Butcher** improves meat, fat, and fish recovery and allows more of supported rotten food to be salvaged.
+- **Knife Maintenance** reduces additional tool wear from supported processing.
+- **Skinning** raises the minimum condition of recovered pelts and supports pelt crafting.
+- **Hunter** increases firearm and melee damage against animals.
+- **Tracking** highlights supported forage and moving animal trails.
+- **Fieldcraft** unlocks leatherworking and other wilderness recipes.
+
+Carcass damage still matters: damaged body zones can reduce recoverable cuts, and a damaged head can prevent a trophy head from being recovered.
+
+## Pelts, Leather, and Trophy Heads
+
+Skinning I allows supported pelts to be trimmed into generic pelts. Generic pelts can be tanned with Garden Lime or with Lard through the supported crafting recipes. Higher Skinning ranks improve the minimum condition of recovered pelts.
+
+Supported trophy heads require the animal's head to remain pristine. Trophy heads are combined with the appropriate clothing or crafting components; they are not granted automatically by the perk.
+
+For passive hunting traps, see the [Trapping Guide](Trapping).

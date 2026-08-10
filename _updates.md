@@ -105,3 +105,126 @@ Commit window: `DayZServer` commit `d2291a4` from `2026-04-25 13:48:09 +03:00`, 
 - No committed `mpmissions/dayzOffline.enoch` changes were present in the scan window.
 - `profiles_livonia/ExpansionMod/Traders/FOG_Supplies.json` added `FOG_Small_Patch_FORWARD2` to the FOG supplies trader list at price `0`.
 - There are additional uncommitted changes currently present under both mission/profile paths. They were not included in this documentation entry because the procedure scans committed changes from the selected boundary.
+
+## 2026-06-21 14:57:33 +03:00
+
+Commit window: `hl_salvage_weapons` commits `228bc54` through `559d54a`, covering all commits after the previous update's final documented commit `d9e72be`.
+
+Additional mod scan: the current `hl_lootchests` working tree is included because it contains the latest lootchest and security-door behavior discussed below. Those items are identified as current working-tree functionality where relevant.
+
+### Skills And Progression
+
+- Added the `MEDICINE` Terje skill tree with First Aid, Clinical Examination, Trauma Assessment, Pain Assessment, Infection Screening, Pharmaceuticals, Wound Closure, Projectile Extraction, and Internal Bleeding Control progression.
+- Added the `TECHNICAL` Terje skill tree with Fabrication, Mechanics, Chemistry, Gunsmithing, Locksmithing, Electronics, Demolitions, Computers, Communications, and Piloting progression.
+- Added technical papers, technical magazines, medicine books, immunity books, EOD/defusal tools, and medical tools to support the new progression paths.
+- Added `Clinical Examination` on other players. Report detail scales with the medical perks and can cover physical condition, blood, bleeding, trauma, fractures, deep wounds, retained bullets, internal bleeding, pain, medication masking, fever, and illness categories.
+- A usable `TerjeStethoscope` in hands or the eyewear slot shortens clinical examinations, improves some report detail, and takes wear from use.
+- Added `Inspect Vehicle`, which requires Mechanics level 1 and a working light in hand. Higher Mechanics levels expand the report from overall/start condition to engine, electrical, fuel, cooling, and aircraft-specific systems.
+- Added a Piloting perk gate to helicopter engine start for the driver.
+- Added skill-aware surgical-tool behavior, surgical-kit refill support, and Inedia pain/infection restrictions around medical treatment.
+- Push-ups can now train Terje Strength when the player has enough energy, hydration, general stamina, and sleep; the exercise consumes those resources.
+- Lockpicking now requires Locksmithing level 1. Disarming explosives now requires Demolitions level 1.
+- Locksmithing and Demolitions level 2 grant one additional minigame attempt; level 3 grants two additional attempts.
+- Mechanical safe lockpicking is deliberately faster and harder without a usable stethoscope equipped in the eyewear slot. A stethoscope in that slot restores the normal lock rotation speed; holding one in the hands does not help, and card safes are excluded.
+
+### Lootchests, Locks, And Breaching
+
+- Expanded the CJ LootChests integration with synchronized lockpick jam state, skill gates, defusal-tool handling, disarm minigame targets, and custom trapped lootchest support.
+- Added `HL_LootChest_SupplyCrate`, `HL_LootChest_SafeMini`, `HL_LootChest_Gunrack`, `CJ_LootChest_Locker_Yellow`, `HL_CJ_ArmedBearTrap`, and supporting custom textures/models.
+- Manual chest breaching now damages the chest per attempt instead of immediately forcing it to 20% health. Normal chests lose 20% maximum health; safe-type chests lose 10%.
+- Normal chests retain a 50% pristine breach chance, with odds increasing as health falls. Safes begin at 0% pristine chance. Any chest at or below 30% health breaches automatically.
+- Crowbars use a 1.25 health-based success multiplier and preserve contents better: successful attempts leave cargo Worn or, 30% of the time, Damaged.
+- Sledgehammers use the base success curve and are harsher on cargo: successful attempts leave cargo Damaged or, 40% of the time, Badly Damaged.
+- Crowbar and sledgehammer attempts create substantial Inedia stamina/sleep costs, noise, and fatigue-dependent injury risks. The crowbar taxes the player at both the opening and closing pulse of its attempt.
+- Sledgehammer `Break Lock` progress is currently one second in the working tree.
+- Current working-tree blowtorch support adds `Weaken Lock`: every one-second cycle removes 2% maximum health from normal chests or 1% from safes, stops at 30%, and never opens the chest by itself.
+- `ExpansionC4_Ammo` now breaches any supported lootchest and leaves the chest at 20% health.
+- `Plastic_Explosive_Ammo` always breaches non-safe chests. Against safes it deals the scripted reduction to 30% health and has a 70% chance to breach.
+- Explosive breaching damages contents. Safe contents become Worn with a 30% chance of Damaged; other chest contents become Badly Damaged with a 40% chance of being Ruined.
+- Current working-tree lootchest FragGrenade armor is reduced to `0.01` across the relevant patched class branches so explosion hits can reach the scripted `EEHitBy` breach handler without normal blast damage destroying the chest.
+- `Land_KlimaX_T1Door` can now be breached by either `ExpansionC4_Ammo` or `Plastic_Explosive_Ammo`. A breach unlocks and opens all doors, breached doors reopen if closed, and the event alerts infected within 100 meters.
+- Current working-tree compact safes have a local vicinity-inventory exception for nearby opened safes embedded in walls. The native server distance check still controls actual inventory operations.
+- Current working-tree compact safes spawn a scaled `HL_SafeMini_back` cosmetic when opened, hiding wallpaper or wall interiors visible behind wall-mounted safes.
+
+### Crafting And Material Processing
+
+- Added the `hl_crafting` addon with Processing Barrel, Organic Sludge, Oil Slurry, Chemical Reagents, Mineral Residue, Crafting Supplies, Workbench Kit, Workbench, and Chemistry Scale classes.
+- An empty, dry `Barrel_ColorBase` plus `MetalWire` crafts `hl_processing_barrel`. The processing barrel consumes water, rotten meat, and rotten non-meat food to produce Organic Sludge; other food states are ignored.
+- The Processing Barrel currently uses a three-second processing tick even though its source comment identifies five minutes as the intended live-server value. This needs production balancing before broad deployment.
+- Reworked wood processing: a log and saw produce two `ExpansionLumber1_5`; lumber and a saw produce planks; supported RaG machinery processes logs into lumber and lumber into planks. The vanilla plank recipe is unregistered.
+- Added or updated recipes for cleaning empty cans, salvaging cans, dismantling RF solar panels, de-crafting burlap sacks, rebinding damaged skillbooks, archiving books, packing cigarettes, and the pallet/boomlay construction family.
+- Added `Schematics` as a technical crafting/quest item compatible with the RaG workbench path.
+
+### Quest And Task Systems
+
+- Added an in-game tactical GPS map action and mission UI path.
+- Added weighted collection objectives. Alternative item classes can contribute different values to one shared target, with aggregate HUD progress and weighted cleanup on completion.
+- Expanded target objectives with weighted kill values, allowed damage zones, position/range constraints, and fallback kill attribution.
+- Added custom timer action objectives.
+- Added `SupportOnly` AI-camp objectives, allowing support encounters to spawn and complete without normal kill-clear logic.
+- Added AI VIP escort support with configurable spawn radius, faction, stance, lootability, persistence position, and a player `Follow`/`Wait` toggle action.
+- Added quest lifecycle hooks for cancellation cooldowns, quest-giver display names, inventory exit behavior, reward configuration, and task-log presentation.
+- Added field interactions for reporting bodies, submitting recommendations, and handing materials to the quartermaster.
+- Surviving an `EVRStorm` or `EVRStormDeadly` awards 100 Expansion Hardline reputation when that reputation system is enabled. `RSRQuestEVRStorm` provides a quest-specific EVR event with a two-minute initialization phase.
+
+### Intel And Paperwork
+
+- Added Tasking Sheet variants for general, hunt, and support assignments.
+- Added Blank Paperwork, Completed Paperwork, Corrected Paperwork, Stacked Paperwork, and Recommendation items with write, correct, and compile flows.
+- Added paperwork and recommendation submission actions for quest/task use.
+- Expanded the operational-document set with requisition folders, after-action reports, IDAP reports, shipping manifests, GPS trackers, printed tokens, and supporting document storage/slots.
+
+### AI, Creatures, And Hazards
+
+- Further tuned Expansion AI opening-fire delay, last-known-position aiming, and post-combat alert behavior.
+- Added the Shaman AI faction and supporting faction behavior.
+- Mutant dog melee attacks now have a 35% chance to force the player prone through a temporary five-second leg break when the player is otherwise eligible.
+- Added `hl_GasLandMineTrap` and `hl_ArmedGasLandMineTrap`. Triggered mines emit an Expansion tear-gas zone for 90 seconds, synchronize smoke/sound, attract AI through noise, persist active state, and delete after their end phase.
+- Expansion tear gas now makes unprotected players vomit after sustained exposure in addition to coughing and shock effects.
+- Added or adjusted custom monster behavior, sleeping-dog handling, Kontroler radio management, artillery behavior, and encounter-specific equipment support.
+- Expansion AI defensive smoke is not active. The implementation remains fully commented out after runtime smoke activation tests failed; it should not be treated as live gameplay.
+
+### Minigames And Consumables
+
+- Added `hl_playing_cards` and a fully client-side Klondike draw-one solitaire minigame. It supports stock draw/redeal, legal tableau and foundation moves, moving tableau runs, automatic flips, and new deals.
+- Solitaire has no server RPCs, rewards, item consumption, persistence, or drag-and-drop yet.
+- Added cigarette cartons and refillable cigarette packs. Cartons unpack into ten full packs, players can transfer cigarettes into or out of packs, and the old conflicting pack recipes are disabled.
+- Extended cigarette smoking with item wear and health/hydration penalties.
+- Added sealed `hl_vodka` and `hl_plumBrandy` bottles that convert to full usable drink containers when opened.
+- Reworked canned food presentation around Canned Stew and reusable empty cans, including cleaning and salvage recipe paths.
+
+### Weapons, Equipment, And Vehicles
+
+- Added the `hl_svd_nvg_scope` with dedicated optic behavior and camera support.
+- Added G36C flashlight actions, a flashlight shadow fix, M14 DMR bipod support, and PVS-14 NVG handling.
+- Added Expansion code-lock compatibility to the RaG hunting cabin.
+- Added vehicle inventory-access compatibility, battery-charger wear, RF solar-panel dismantling, and non-weapon melee-slot fixes.
+- Added green NBC clothing textures, Vympel/Spetsnaz equipment support, MSP baseball-cap handling, and several encounter/loadout-oriented item patches.
+
+### Designer Review List
+
+- Review economy, trader, lootchest, and quest placement for `hl_DefusalKit`, `hl_eodtoolkit`, `TerjeStethoscope`, technical/medicine books, `hl_technical_paper`, `hl_technical_magazine`, `HL_LootChest_SupplyCrate`, `HL_LootChest_SafeMini`, `HL_LootChest_Gunrack`, `hl_GasLandMineTrap`, `hl_playing_cards`, cigarette packs/cartons, sealed spirits, and the `hl_crafting` material chain.
+- Balance manual-breach costs and odds together. Crowbars are more reliable and gentler on cargo but currently pay resource costs at both action pulses; sledgehammers are faster and more destructive.
+- Balance explosive access against outcomes: satchels are guaranteed against safes and leave the container at 20%, while a single plastic explosive leaves a safe at 30% but succeeds only 70% of the time.
+- Review the Processing Barrel tick before live economy use; its present three-second cycle is a development-scale value.
+- Treat blowtorch chest weakening and compact-safe backing as working-tree functionality until those files are committed.
+- Defensive AI smoke remains disabled and must not be added to AI loadout expectations.
+
+### Mission Config Analysis: `dayzOffline.enoch`
+
+Commit window: `DayZServer` commits `a16b15a` through `16488dd`, the relevant mission/profile commits after the previous entry's boundary `d2291a4`.
+
+- The Livonia mission received 46 committed file changes across editor compositions, Central Economy XML, territory files, Expansion maps/settings, and custom RSR economy definitions.
+- Added or revised major compositions including the FOG FOB, Sila factory, smugglers barge, Henrykow garrison, Swarog SSG, and Wolfenstein locations.
+- Added mutant-dog territories and retuned wolf/infected territories, event spawns/groups, custom events, spawnable types, and clothing/consumable/enemy/infrastructure/medicine/tool/valuable/weapon economy pools.
+- Updated Expansion AI patrols, base-building/map settings, trader maps, weather, and mission initialization/Hardline-related configuration.
+
+### Profile Config Analysis: `profiles_livonia`
+
+- The profile tree received 334 committed file changes. Most of the work is an Expansion Quest redesign plus associated loadouts, markets, traders, AI settings, Terje settings, lootchests, minefields, drones, vehicles, and infected-AI configuration.
+- Added the contractor progression structure: onboarding, Priority/Additional/Special/Hidden tasking, Operator I through Lead Operator ranks, compensation quests, and repeatable support assignments.
+- Added or rebuilt Grabin, Wrzeszcz, Zapadlisko, Tarnow, Gieraltow, Topolin, Brena, Polana, and factory task lines covering patrol, hunt, sweep, recon, retrieval, rescue, recovery, gasoline, and raid work.
+- Added quest objectives for radio reports, obstacle clearance, quartermaster turn-ins, paperwork, provisions, ammunition, target kills, mutant dogs, Kontroler/bear encounters, support-only AI camps, and a Gieraltow scientist VIP escort.
+- Added Spetsnaz NBC loadouts and broadly reorganized active versus unused Expansion AI loadouts.
+- Updated FOG and Black Market inventories/prices, Expansion AI and nametag settings, CJ lootchest and minefield placement, drone and vehicle configuration, Terje skill/start/radiation settings, and Inedia infected-AI tuning.
+- Current uncommitted mission/profile work was excluded from the deployed-feature summary. It includes economy edits, CJ lootchest placement, Black Market changes, a large collection-objective cleanup, and new smuggler/support quest files.

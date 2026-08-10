@@ -122,6 +122,8 @@ No confirmed sightings have been made. Operators claim encounters with Apparitio
 
 Mutant dogs are similar to extremely aggressive wolves with a highly toxic bite. They roam in packs, and contact with them appears sufficient to transmit some kind of illness, even without obvious bleeding.
 
+Their melee attacks also have a 35% chance to knock a standing survivor prone by applying a temporary five-second leg break. This does not trigger if the victim already has broken legs, is unconscious, swimming, or inside a vehicle.
+
 
 ### The Livonian Stag
 

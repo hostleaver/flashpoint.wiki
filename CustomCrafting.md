@@ -36,17 +36,17 @@ Components x3 = Screwdriver + any firearm
 
 Metal Wire = Pliers + Components x10
 
-Metal Sheet x40 = Hacksaw + Gasoline Canister
+Metal Scrap x40 = Hacksaw + Gasoline Canister
 
 Nails x20 = Pliers + Metal Wire
 
 Nails x20 = Hammer + Components x10
 
-Empty Metal Can = Pliers + Metal Sheet x4
+Empty Metal Can = Pliers + Metal Scrap x4
 
 Metal Plate = Sledgehammer + car door
 
-Metal Plate = Blowtorch + Metal Sheet x80
+Metal Plate = Blowtorch + Metal Scrap x80
 
 Improved Plastic Explosive = damaged Plastic Explosive + damaged Plastic Explosive
 
@@ -59,6 +59,42 @@ Bulk Cloth = Rags x6 + Fabric x4
 Rags = empty clothing in hands
 
 Small Stones = digging tool + fertile ground
+
+Processing Barrel = empty dry Barrel + Metal Wire
+
+Expansion Lumber x2 = Wooden Log + Hacksaw/Hand Saw/Chainsaw
+
+Wooden Planks x2 = Expansion Lumber + Hacksaw/Hand Saw/Chainsaw
+
+### Wreck Salvage
+
+Use a non-ruined Sledgehammer, Pickaxe, or Firefighter Axe on a supported world wreck. Each successful salvage always produces 5-10 Metal Scrap and one bonus stack:
+
+- 50%: another 5-10 Metal Scrap
+- 25%: 5-10 Plastic Scrap
+- 25%: 5-10 Raw Rubber
+
+Salvaged material has the same condition as the wreck. The tool takes wear after each successful action, and the action is unavailable with a broken leg.
+
+| Wreck size | Normal salvage actions | Total Metal Scrap range |
+| --- | ---: | ---: |
+| Small | 2 | 10-40 |
+| Medium | 3, with a 50% chance for 4 | 15-80 |
+| Large | 4, with a 50% chance for 5 | 20-100 |
+
+These totals are the absolute minimum and maximum from normal salvage. The upper end requires every bonus stack to roll as Metal Scrap.
+
+After normal salvage is exhausted, Mechanics III allows one final salvage with a non-ruined Wrench or Pipe Wrench. This produces one of the following: 1-3 Cabling (30%), 5-10 Metal Scrap (20%), 5-10 Plastic Scrap (15%), 5-10 Raw Rubber (15%), or one badly damaged vehicle part (20%). Wreck size changes the possible vehicle parts, not the material amounts.
+
+A detached car door on the ground uses a separate action with a non-ruined Sledgehammer. The door is destroyed and produces 2-3 pristine stacks of 20-30 Metal Scrap (40-90 total), with a 75% chance for 10-15 Plastic Scrap and a separate 25% chance for 5-10 Raw Rubber. This route does not require Mechanics.
+
+Wreck and car-door salvage do not directly produce Mechanical Components. Those come from separately scrapping supported empty items or vehicle parts with a Screwdriver.
+
+### Processing Barrel
+
+Fill a Processing Barrel with water and place both rotten meat and rotten non-meat food in its cargo. It automatically converts the inputs into Organic Sludge while enough of all three resources remain. Each unit of sludge consumes 50 meat quantity, 100 plant-food quantity, and 100 water; a processing cycle can create up to 10 sludge.
+
+Only rotten edible items count. Fresh, dried, burned, or otherwise non-rotten food is ignored.
 
 
 ## Locks & Base Utilities
@@ -174,6 +210,8 @@ Dnepr Wheel = Lug Wrench + IZH-56 Wheel
 
 IZH-56 Wheel = Lug Wrench + Dnepr Wheel
 
+Packed RF Solar Panel = Wrench/Pipe Wrench + deployed RF Solar Panel with no battery attached
+
 
 ## Boats & Radios
 
@@ -199,9 +237,35 @@ Pelts x6 = Knife*/Bayonet + Bear Pelt
 
 ## Food & Cooking
 
-Canned Goulash = Empty Tin Can containing 1 boiled meat/fish + 1 boiled fruit/vegetable/mushroom
+Canned Stew = pristine/worn Empty Tin Can filled with water + cooked meat/fish + cooked fruit/vegetable/mushroom
 
-To can goulash, place an Empty Tin Can in your hands, put exactly two boiled ingredients inside it, then use the `Can goulash` action. One ingredient must be meat or fish, and the other must be fruit, vegetable, or mushroom.
+To preserve stew, completely fill an Empty Tin Can with water and place at least two supported food items in its cargo. The ingredients must include both meat/fish and fruit/vegetable/mushroom, must total at least 300 food quantity, and may be baked, boiled, or dried. Use the `Preserve Stew` action while holding the can.
+
+Cleaned Empty Can = Worn/Damaged/Badly Damaged Empty Can + Disinfectant Spray/Iodine/Alcohol (20)
+
+Cleaned Sealed Spirit Bottle = Worn/Damaged/Badly Damaged sealed Vodka/Plum Brandy + Disinfectant Spray/Iodine/Alcohol (20)
+
+
+## Cannabis & Cocaine Processing
+
+Bag of Cannabis = Cannabis Buds x2 + Empty Bag
+
+Cocaine Baggie = Cocaine Powder x2 + Empty Bag
+
+Both kinds of filled baggie stack up to 160. The Empty Bag is consumed when a baggie is filled.
+
+The HL Workbench can automate packaging. Install the Vacuum Bagger and supply Empty Bags plus Cannabis Buds or Cocaine Powder to fill baggies. Install the Shrink Wrapper and Plastic Wrap to package 32 loose Cannabis Buds or 32 Cocaine Powder into the matching brick. The workbench also needs sufficient battery power when its battery requirement is enabled.
+
+### Opening Packages
+
+- Ripping open one Bag of Cannabis returns two Cannabis Buds.
+- Unwrapping a Cannabis Brick returns 32 Cannabis Buds.
+- Cutting a Cocaine Brick with a suitable blade or saw returns 32 Cocaine Powder.
+- A Cocaine Baggie cannot be emptied on its own. Combine one with Paper to consume one sheet and create one Cocaine Powder, or combine it with a non-full Cocaine Powder stack to add one quantity to that stack.
+
+Opened baggies are discarded and do not return Empty Bags. A Cocaine Baggie costs two powder to fill but returns only one powder when emptied, so unpacking one loses half its contents.
+
+See [Medicine Skill and Advanced Care](MedicineSkill#cocaine) before consuming cocaine.
 
 
 ## Base Building & Fortifications
@@ -234,6 +298,17 @@ Raised Foxhole = Shovel/Field Shovel + Foxhole
 ## Storage
 
 Assault Backpack = empty Go Bag
+
+
+## Books, Fabric & Cigarettes
+
+Fabric = empty Burlap Sack + cutting tool
+
+Rebound Skillbook = Damaged/Badly Damaged skillbook + Generic Book
+
+Generic Book = skillbook + Rope
+
+Cigarettes can be transferred individually between loose cigarette stacks and supported cigarette packs. Unpacking a Cigarette Carton creates ten full packs plus discarded paper.
 
 
 *A good knife is required, such as a hunting, combat or utility knife or AK or M16 bayonet. You won't be able to craft these with a kitchen or steak knife.

@@ -4,6 +4,8 @@ Flashpoint's Medicine skill works alongside the Inedia Medical System. It adds m
 
 Medicine levels award one perk point each. Reaching a required skill level does not grant a perk automatically: perk points must be spent in the skills interface.
 
+The canonical level thresholds, book rules, perk requirements, and XP values are maintained on [Skills and Perks](Skills#medicine).
+
 ## What Flashpoint Changes
 
 Inedia remains the underlying injury and treatment system. Flashpoint changes how effectively characters can use parts of it:
@@ -12,6 +14,7 @@ Inedia remains the underlying injury and treatment system. Flashpoint changes ho
 - Adds clinical examinations and stethoscope-assisted diagnosis.
 - Reduces untrained surgery success rates, then restores or improves them through specialist perks.
 - Adds surgical-glove hygiene, glove damage, and equipment contamination rules.
+- Allows ordinary and hemostatic bandages to pack an existing open wound as a less damaging follow-up treatment for retained projectiles or internal bleeding.
 - Requires Pharmaceuticals I to assemble or restock Surgical Kits.
 - Changes the later-stage retained-projectile pain floor and internal-bleeding blood-loss handler.
 
@@ -19,48 +22,52 @@ Inedia's injuries, medication requirements, procedure blood loss, bandaging, spl
 
 ## Gaining Medicine Experience
 
-| Action | Medicine XP |
-| --- | ---: |
-| Bandage a deep wound | 5 |
-| Stabilize a fracture | 10 |
-| Attempt deep wound closure | 10 |
-| Successfully close a deep wound | 20 additional |
-| Attempt projectile extraction | 20 |
-| Successfully extract a projectile | 50 additional |
-| Attempt internal bleeding surgery | 20 |
-| Successfully stop internal bleeding | 50 additional |
+Medicine treatment XP has level caps. "Below level 10" means Medicine levels 0-9.
+
+| Action | Completion XP | Success bonus | XP availability |
+| --- | ---: | ---: | --- |
+| Bandage a deep wound | 5 | - | Below Medicine level 5 |
+| Stabilize a fracture | 10 | - | Below Medicine level 10 |
+| Deep-wound closure | 10 | +20 | Completion below 10; success bonus below 15 |
+| Projectile extraction | 20 | +50 | Completion below 10; success bonus below 20 |
+| Internal-bleeding treatment | 20 | +50 | Completion below 10; success bonus below 20 |
+
+Failed surgery still grants completion XP while the character is below its completion cap. Successful deep-wound closure gives 30 XP below level 10 and 20 XP at levels 10-14. Successful projectile extraction or internal-bleeding treatment gives 70 XP below level 10 and 50 XP at levels 10-19.
 
 Death removes 10% of accumulated skill experience.
 
 ### Medical Textbooks
 
-Medical textbooks provide large amounts of Medicine XP when read within their intended level range.
+Medicine uses five textbook tiers across the current 20-level progression.
 
-| Book | Level range | XP |
+| Book | Skill levels | XP |
 | --- | ---: | ---: |
-| IDAP First Aid Guide | 0-10 | 300 |
-| Netter Atlas of Human Anatomy | 8-42 | 500 |
-| Principles of Pathology | 20-30 | 1,200 |
-| Clinical Medicine and Therapeutics | 28-38 | 3,000 |
-| Harrison's Principles of Internal Medicine | 40-50 | 6,000 |
+| IDAP First Aid Guide | 0-5 | 100 |
+| Netter Atlas of Human Anatomy | 4-10 | 200 |
+| Principles of Pathology | 9-15 | 300 |
+| Clinical Medicine and Therapeutics | 14-17 | 500 |
+| Harrison's Principles of Internal Medicine | 17-19 | 1,000 |
 
-Reading requires at least 50% sleep and consumes 40 percentage points of sleep, as well as some food and water. The same title may be read repeatedly, but each successful reading damages the book.
+The fifth book is configured through level 20, but level 20 is already the skill maximum and cannot gain more XP. This final volume is exceptionally rare and can appear only in underground storage or contaminated areas.
 
-Check the book's level range before reading. Attempting a book that is too difficult or too basic still consumes the reading resources.
+Reading takes eight seconds and requires more than 32% sleep. A successful reading consumes 200 hydration, 200 energy, 30% sleep, and 1% general stamina. The Livonia development server allows the same title to be read repeatedly; each successful reading damages the book.
+
+A book that is too difficult, too basic, or unusable at maximum skill gives no XP and does not consume the successful-reading resource costs.
 
 ## Perks
 
 | Perk | Ranks and requirements | Effect |
 | --- | --- | --- |
-| First Aid | I: level 1, 1 point; II: level 5, 2 points; III: level 15, 3 points | Each rank removes one second from deep-wound bandaging and fracture stabilization, to a minimum of one second. Each rank also adds one point of shock recovery after CPR. |
-| Clinical Examination | I: level 1, 1 point; II: level 5, 3 points | Enables examination of other players and improves the basic patient report. |
-| Trauma Assessment | I: level 5, 1 point; II: level 10, 3 points | Detects fractures and deep wounds, then adds retained projectiles, internal bleeding, and treatment status. |
-| Pain Assessment | I: level 5, 1 point; II: level 10, 3 points | Reports pain severity and location, then adds severity by body area and warns when medication may be masking pain. |
-| Infection Screening | I: level 10, 4 points; II: level 15, 8 points | Detects fever and illness signs, then identifies broad categories such as respiratory illness, gastrointestinal illness, wound infection, toxic exposure, or neurological illness. |
-| Pharmaceuticals | I: level 5, 3 points; II: level 10, 5 points; III: level 20, 9 points | Pharmaceuticals I unlocks assembling and restocking surgical kits. |
-| Wound Closure | Levels 5/10/15/20/25; costs 1/2/2/3/3 points | Adds 10 percentage points per rank to deep wound closure success. |
-| Projectile Extraction | Levels 10/15/20/25/30; costs 2/2/3/4/5 points | Adds 10 percentage points per rank to projectile extraction success. |
-| Internal Bleeding Control | Levels 10/15/20/25/30; costs 2/2/3/4/5 points | Adds 10 percentage points per rank to internal bleeding surgery success. |
+| First Aid | Levels 1/5/10; costs 1/1/1 points | Removes 1/2/3 seconds from deep-wound bandaging and fracture stabilization, to a minimum of one second, and adds 1/2/3 shock recovery after CPR. |
+| Clinical Examination | Levels 1/5; costs 1/1 points | Enables examination of other players and improves the basic patient report. |
+| Trauma Assessment | Levels 1/5; costs 1/1 points | Detects fractures and deep wounds, then adds retained projectiles, internal bleeding, and treatment status. |
+| Pain Assessment | Levels 1/5; costs 1/1 points | Reports pain severity and location, then adds severity by body area and warns when medication may be masking pain. |
+| Infection Screening | Levels 1/5; costs 1/1 points | Detects fever and illness signs, then identifies broad categories such as respiratory illness, gastrointestinal illness, wound infection, toxic exposure, or neurological illness. |
+| Nutrition | Level 1; costs 1 point | Displays detailed supported food information and contamination warnings. |
+| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Pharmaceuticals I unlocks assembling and restocking Surgical Kits. |
+| Wound Closure | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to deep-wound closure success. |
+| Projectile Extraction | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to projectile-extraction success. |
+| Internal Bleeding Control | Levels 1/5/10; costs 1/1/1 points | Adds 15/30/50 percentage points to internal-bleeding treatment success. |
 
 At present, the Surgical Kit recipes use **Pharmaceuticals I**. This module does not assign an additional recipe or treatment requirement to Pharmaceuticals II or III.
 
@@ -87,19 +94,36 @@ The report is shown to the examiner:
 
 ## Surgery Success
 
-Surgical perks do not hard-lock Inedia procedures. Flashpoint instead lowers the starting chances and lets trained surgeons improve them by 10 percentage points per relevant perk rank.
+Surgical perks do not hard-lock Inedia procedures. Flashpoint lowers the starting chances and lets trained surgeons add 15/30/50 percentage points with the three ranks of the relevant perk.
 
 The values below are shown as **self treatment / treating another player**:
 
-| Procedure and tool | Standard Inedia | Flashpoint, no perk | Flashpoint, rank V |
+| Procedure and tool | Standard Inedia | Flashpoint, no perk | Flashpoint, rank III |
 | --- | ---: | ---: | ---: |
 | Close deep wound with Sewing Kit | 30% / 40% | 10% / 20% | 60% / 70% |
 | Close deep wound with Surgical Kit | 90% / 100% | 40% / 50% | 90% / 100% |
 | Extract projectile with a supported knife or bayonet | 20% / 30% | 10% / 20% | 60% / 70% |
 | Extract projectile with Surgical Kit | 70% / 80% | 30% / 40% | 80% / 90% |
 | Stop internal bleeding with Surgical Kit | 30% / 40% | 10% / 20% | 60% / 70% |
+| Pack wound with Bandage Dressing | Not available | 10% / 10% | 55% / 60% |
+| Pack wound with Hemostatic Bandage | Not available | 10% / 20% | 60% / 70% |
 
 The displayed action text shows the final success chance when medication tips are enabled.
+
+### Emergency Wound Packing
+
+`BandageDressing` and `TerjeBandageHemostatic` can be used to pack an open deep wound as a follow-up attempt to extract a retained projectile or stop internal bleeding. Tourniquets cannot be used for wound packing.
+
+- Projectile packing requires an open, unbandaged deep wound on the body area containing the selected projectile.
+- Internal-bleeding packing requires an open, unbandaged torso deep wound.
+- A normal operation or knife attempt opens or aggravates the relevant deep wound when it begins, even if that attempt fails. This can make wound packing available afterward.
+- If the initial operation succeeds, no packing is necessary and the packing action will not appear.
+- Packing requires no painkiller effect and causes no additional procedure blood loss or deep-wound aggravation.
+- Each attempt consumes one bandage. A failed attempt otherwise leaves the patient's injuries unchanged.
+- A successful attempt removes the selected projectile or stops the internal bleeding. It does not close or cover the deep wound; bandage the wound normally afterward.
+- Projectile Extraction and Internal Bleeding Control perks improve the corresponding packing success chance normally. Packing attempts and successes also award the usual Medicine XP for those procedures.
+
+The regular Bandage Dressing is configured at 5% self / 10% assisted before modifiers, but Flashpoint's global minimum raises a final chance below 10% to 10%. The Hemostatic Bandage starts at 10% self / 20% assisted. Ordinary or ruined gloves can still reduce the calculated chance by 20 percentage points, subject to the same 10% minimum.
 
 ### Pain Control and Preparation
 
@@ -110,7 +134,7 @@ These are standard Inedia requirements and are not replaced by the Medicine skil
 - Internal bleeding surgery requires a strong painkiller effect.
 - A bandage over the affected area must be removed before surgery.
 
-Failed procedures still consume supplies and cause the procedure's blood loss. Treating another player generally starts with a better chance than treating yourself.
+These painkiller requirements apply to normal procedures, not emergency wound packing. Failed normal procedures still consume supplies and cause the procedure's blood loss. Treating another player generally starts with a better chance than treating yourself.
 
 ### Surgical Hygiene
 
@@ -126,6 +150,8 @@ For the safest operation, begin with a disinfected tool or Surgical Kit and disi
 - Operating with a dirty item causes Inedia blood infection with a 100% chance.
 
 Disinfect both the equipment and a fresh pair of surgical gloves before each operation.
+
+Wound packing is exempt from the surgical-tool contamination cycle: using one bandage does not make the remaining stack dirty and does not damage or contaminate surgical gloves. An already contaminated bandage can still transmit infection through Inedia's normal item-to-wound rules.
 
 ## Preparing Surgical Kits
 
@@ -147,6 +173,29 @@ Combine Medical Tools with a non-full Surgical Kit. The Medical Tools are consum
 | Badly damaged | 10 |
 
 Using dirty Medical Tools or a dirty Sewing Kit contaminates the resulting Surgical Kit.
+
+## Smoking
+
+Smoking can provide short-term pain relief, but it is not safe medical treatment:
+
+- Finishing a cigarette always costs 10 health and 100 hydration. It has a 50% chance to provide the light painkiller effect for four minutes.
+- Finishing a cannabis joint has a 95% chance to provide the light painkiller effect for six minutes. The other 5% of the time, it causes immediate vomiting instead.
+- Joints retain their cannabis effects while being smoked, including visual distortion and possible coughing or laughter.
+
+Pain relief only masks pain and its symptoms. It does not treat the underlying injury or remove the need for proper care.
+
+## Cocaine
+
+Cocaine can be consumed either from a Cocaine Baggie or directly as loose Cocaine Powder:
+
+- Sniffing loose Cocaine Powder consumes three powder quantity.
+- Consuming a Cocaine Baggie consumes one baggie.
+- Either method immediately costs 30 health, 50 shock, and 800 hydration, then keeps stamina filled for five minutes. Repeated use resets the five-minute stimulant duration.
+- Cocaine normally adds heavy-metal contamination. If the character is already above the current high-contamination threshold, the implementation instead removes a small amount.
+
+The health and hydration costs are immediate and can be dangerous. The stimulant effect does not prevent the character from collapsing due to health, shock, dehydration, poisoning, or other injuries.
+
+See [Custom Crafting & Interactions](CustomCrafting#cannabis--cocaine-processing) for packaging and unpacking instructions.
 
 ## Injury Behavior
 

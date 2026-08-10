@@ -16,7 +16,97 @@ The server uses a custom version of Terje's Skills mod. Your character starts we
 
 The skills and perks interface is accessible through the inventory screen while holding an Old Book. Old Books are fairly common in residential locations.
 
+- [Skills, Perks, Exact Effects, and XP Sources](Skills)
+
 [Terje Skills Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3649958397)
+
+## Trapping
+
+Traps can passively produce small game or fish after being placed with suitable bait. Hunting traps require Trapper I to craft, and higher Trapper ranks improve their chance of success.
+
+[Trapping Guide](Trapping)
+
+## Agriculture
+
+Vegetables, cannabis, tobacco, and coca use the same horticulture rules. Biology improves fertilizer, pesticide treatment, and viable-seed recovery; greenhouse beds do not provide a hidden growth bonus.
+
+[Agriculture Guide](Agriculture)
+
+## Lockpicking
+
+Locked loot chests can be opened with the correct key, breached with suitable tools, or picked with a Lockpick. **Lockpicking requires Locksmithing level 1.** Finishing the initial Pick Lock action consumes one Lockpick quantity and opens the minigame.
+
+Press `E` while the moving marker is inside the highlighted section of the circle.
+
+- You may watch the marker loop freely until your first input.
+- The first `E` press commits you to the attempt.
+- After committing, allowing the marker to pass completely through the highlighted section without pressing consumes an attempt.
+- Three successful inputs open the chest immediately.
+- Ending the minigame with one or two successes is a normal failure and leaves the chest locked.
+- Ending the minigame after committing without any successes is a critical failure. The lock jams and that chest can no longer be lockpicked.
+
+At Locksmithing level 1, the minigame provides three attempts. Level 2 provides one extra attempt, and level 3 provides two extra attempts, giving four or five attempts respectively to reach the three required successes.
+
+The minigame has a five-minute timeout. Exiting or timing out before the first input does not jam the chest, although the Lockpick quantity used to begin the action is still consumed. After committing, exiting or timing out without at least one success jams the lock. A jam affects only lockpicking, so the correct key or physical breaching methods can still be used.
+
+Mechanical safes are harder to pick without a usable Stethoscope equipped in the eyewear slot because their lock marker moves 50% faster. An equipped Stethoscope restores normal speed. Card safes are unaffected.
+
+## Suppression
+
+Bullets passing close to a player can cause short-lived visual and audio pressure. Suppression does not deal damage or drain stamina, but sustained near misses can narrow vision, muffle audio, and trigger tinnitus.
+
+[Suppression Guide](Suppression)
+
+## Explosive Disarming
+
+**Disarming mines and explosives requires Demolitions level 1.** Starting a supported disarm action with a suitable tool opens the same timing minigame used for lockpicking.
+
+At Demolitions level 1, the minigame provides three attempts. Level 2 provides one extra attempt, and level 3 provides two extra attempts. The tool is consumed or damaged according to its normal disarming cost.
+
+## Loot Chest Breaching
+
+Locked loot chests can also be opened with physical breaching tools:
+
+- **Force Lock:** Crowbar, Ice Axe, or any Tactical Axe variant. This takes eight seconds.
+- **Break Lock:** Sledgehammer. This takes one second.
+
+Until a chest reaches the automatic-success threshold, every attempt damages a normal chest by 20% of its maximum health or a safe by 10%.
+
+- A pristine non-safe chest has a 50% success chance. The chance increases as the chest loses health.
+- A pristine safe cannot be forced open on the first attempt. Its chance increases after it has been damaged.
+- At 30% health or below, the next physical breach attempt succeeds automatically.
+- Force Lock tools gain a larger success bonus from existing damage and are gentler on the contents.
+- A successful Force Lock breach leaves contents Worn, with a 30% chance for each item to become Damaged.
+- A successful Sledgehammer breach leaves contents Damaged, with a 40% chance for each item to become Badly Damaged.
+
+Every completed attempt also damages the tool, whether the lock opens or holds:
+
+- Crowbar: 50 durability.
+- Ice Axe: 15 durability.
+- Tactical Axe: 15 durability.
+- Sledgehammer: 15 durability.
+
+All physical breach tools consume stamina and sleep energy, create noise, and can injure a tired operator. Force Lock consumes resources at both the start and end of the action. Do not begin repeated attempts while exhausted.
+
+A Blowtorch can weaken a locked chest without opening it. Each one-second cycle removes 2% health from a normal chest or 1% from a safe, stopping at 30%. A physical breaching tool is still needed to finish the breach.
+
+### Explosive Breaching
+
+- A Satchel Charge always opens a supported chest and leaves it at no more than 20% health.
+- Plastic Explosive always opens a non-safe chest. Against a safe it has a 70% chance to open it and leaves the safe at no more than 30% health even on failure.
+- Explosives leave safe contents Worn, with a 30% chance of Damaged. Contents of other chests become Badly Damaged, with a 40% chance of Ruined.
+- Satchel Charges and Plastic Explosives can both unlock and open supported KlimaX security doors.
+
+## Tear Gas
+
+Tear gas causes coughing and shock to unprotected players. Remaining exposed for several seconds can also cause vomiting. Gas landmines emit tear gas for roughly 90 seconds after activation.
+
+## Other Interactions
+
+- A powered Tactical GPS has an `Open Map` action and can be used while inside a vehicle.
+- Surviving a standard or deadly EVR storm awards 100 reputation when Expansion Hardline reputation is enabled.
+- Playing Cards open a local draw-one Klondike Solitaire game. It has no rewards, persistence, item consumption, or server-side state.
+- Cigarette Cartons unpack into ten full packs. Cigarettes can be moved individually into and out of supported packs. Cigarettes and cannabis joints have distinct risks and possible pain-relief effects; see [Medicine Skill and Advanced Care](MedicineSkill#smoking).
 
 ## DayZ Expansion
 

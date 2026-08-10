@@ -35,7 +35,9 @@ To get you started, please consult the following:
 - [Gameplay Systems](GameplaySystems)
 
 ## Custom Features
+- [Skills and Perks](Skills)
 - [Medicine Skill](MedicineSkill)
+- [Technical Skill](TechnicalSkill)
 - [Crafting](CustomCrafting)
 - [Inventory](CustomInventory)
 - [Repairs](CustomRepairs)

@@ -5,7 +5,10 @@
 
 - [Server Rules](ServerRules)
 - [Gameplay Systems](GameplaySystems)
-- [Medicine Skill](MedicineSkill)
+- [Skills and Perks](Skills)
+- [Suppression](Suppression)
+- [Trapping](Trapping)
+- [Agriculture](Agriculture)
 - [Custom Crafting](CustomCrafting)
 - [Custom Inventory](CustomInventory)
 - [Custom Repairs](CustomRepairs)
