@@ -41,7 +41,7 @@ Carcass damage still matters: damaged body zones can reduce recoverable cuts, an
 
 ## Pelts, Leather, and Trophy Heads
 
-Skinning I allows supported pelts to be trimmed into generic pelts. Generic pelts can be tanned with Garden Lime or with Lard through the supported crafting recipes. Higher Skinning ranks improve the minimum condition of recovered pelts.
+Skinning I allows supported pelts to be trimmed into generic pelts. Skinning III also unlocks `Dress Pelt`, which consumes two generic Pelts to restore a Worn supported pelt to Pristine condition. Generic pelts can be tanned with Garden Lime through the standard supported recipe. As an alternative, Fieldcraft I unlocks `Tan Leather With Lard`: combine two generic Pelts with 50 Lard to produce one Tanned Leather. Higher Skinning ranks improve the minimum condition of recovered pelts.
 
 Supported trophy heads require the animal's head to remain pristine. Trophy heads are combined with the appropriate clothing or crafting components; they are not granted automatically by the perk.
 

@@ -228,11 +228,17 @@ Recorded Cassette = Cassette Tape + powered Music Radio (random result if no cas
 
 ## Hunting & Animal Materials
 
+Trimming pelts requires **Skinning I** in the Outdoorsman skill.
+
 Pelts x1 = Knife*/Bayonet + small pelt
 
 Pelts x2 = Knife*/Bayonet + medium pelt
 
 Pelts x6 = Knife*/Bayonet + Bear Pelt
+
+**Skinning III** also unlocks `Dress Pelt`: combine a Worn supported pelt with Pelts x2 to restore the pelt to Pristine condition.
+
+Tanned Leather x1 = Pelts x2 + Lard (50) — requires **Fieldcraft I**
 
 
 ## Food & Cooking

@@ -240,7 +240,7 @@ The speed bonus currently affects:
 | Gathering and extraction | Digging worms; mining rocks; cutting down trees; harvesting bark; cutting bushes with a tool; gathering branches from bushes by hand |
 | Hunting and fishing | Active fishing cycles; skinning and butchering world animal carcasses; preparing dead chickens, rabbits, and foxes; cleaning fish |
 | Fire and traps | Lighting fireplaces or other ignitable items through the standard ignition action; activating placed traps |
-| Crafting | Crafting rabbit snares, small fish traps, fish net traps, fishing rods, hand drill kits, rat traps, bird traps, and whetstones; breaking down rat traps and bird traps; trimming and dressing pelts |
+| Crafting | Crafting rabbit snares, small fish traps, fish net traps, fishing rods, hand drill kits, rat traps, bird traps, and whetstones; breaking down rat traps and bird traps; trimming pelts with Skinning I; dressing pelts with Skinning III |
 
 This is an explicit supported-action list rather than a blanket bonus to anything performed outdoors. Sawing logs or lumber, unrelated workbench recipes, and lighting with a blowtorch are not affected.
 
@@ -253,14 +253,14 @@ Recovered bones have a minimum condition of the greater of 10% or `Outdoorsman l
 | Butcher | Levels 1/5/10; costs 1/1/2 points | Improves fresh meat, fat, and fish recovery and retains 30%/40%/50% when trimming supported rotten food. |
 | Knife Maintenance | Levels 1/5/10; costs 1/1/2 points | Reduces additional knife wear from supported outdoor processing by 20%/40%/70%. |
 | Durable Equipment | Levels 1/5/10; costs 1/1/2 points | Reduces clothing damage by 20%/40%/70% and can save each worn item from ruin 1/2/3 times. |
-| Fieldcraft | Levels 1/5/10; costs 1/1/2 points | Unlocks progressively advanced field recipes and lengthens successfully lit fuel by 1.2x/1.4x/2x. |
+| Fieldcraft | Levels 1/5/10; costs 1/1/2 points | Unlocks progressively advanced field recipes and lengthens successfully lit fuel by 1.2x/1.4x/2x. Rank I also unlocks tanning two generic Pelts with 50 Lard into one Tanned Leather. |
 | Trapper | Levels 1/5/10; costs 1/1/2 points | Multiplies supported trap catch chance by 1.25/1.50/1.75, capped at 100%. |
 | Angler | Levels 1/5/10; costs 1/1/2 points | Makes bites likely earlier, lengthens the bite-input window, and improves the catch-quality roll. |
-| Skinning | Levels 1/5/10; costs 1/1/2 points | Sets minimum pelt condition to Badly Damaged/Damaged/Worn and supports pelt crafting. |
+| Skinning | Levels 1/5/10; costs 1/1/2 points | Rank I unlocks trimming supported pelts; Rank III unlocks dressing Worn supported pelts back to Pristine. The ranks also set minimum recovered-pelt condition to Badly Damaged/Damaged/Worn. |
 | Hunter | Levels 1/5/10; costs 1/1/2 points | Adds 15%/30%/50% firearm damage and 30%/60%/100% melee damage against animals. |
 | Tracking | Levels 1/5/10; costs 1/1/2 points | Highlights mushrooms, then supported moving animal trails. Rank III currently has no additional confirmed effect. |
 
-The Livonia server permits supported basic recipes without their perk. Where implemented, a no-rank result is capped at Damaged condition.
+The Livonia server permits supported basic recipes without their perk. Where implemented, a no-rank result is capped at Damaged condition. This does not bypass explicit recipe gates: pelt trimming requires Skinning I and pelt dressing requires Skinning III.
 
 ### General Outdoorsman XP
 
