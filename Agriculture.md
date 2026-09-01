@@ -105,6 +105,10 @@ Every `0-1` or `1-2` result is an even 50/50 roll. The **Harvest seeds** action 
 
 Normal harvesting remains available and produces the usual Tobacco Leaves, Fresh Cannabis Plant, or Coca Leaves instead of seeds. The two harvest choices are mutually exclusive.
 
+## Exotic Plant Research
+
+Exotic Seeds and Unidentified Seedlings belong to the Laboratory and Botanical Rack production chain rather than ordinary garden plots. Without Biology I they appear as **Unknown Seed** and **Unknown Seedling**. Biology I reveals their identity, while Biology II is required to analyze plant material, germinate an Exotic Seed, and identify a mature seedling. See the [Laboratory Workbench guide](ChemistryWorkbench#exotic-plant-research) for the complete process.
+
 ## Crop-Specific Processing
 
 - **Cannabis:** Harvesting produces one Fresh Cannabis Plant carrying the bud yield shown in the table. Place it on a Cannabis Drying Post and start drying. With the current settings, drying takes 30 seconds and produces the corresponding Cannabis Buds.

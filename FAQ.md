@@ -48,7 +48,7 @@ Check out how it works [here](GameplaySystems).
 Start with the [Inedia Medicine visual guide](https://github.com/ysaroka/InediaInfectedAI/wiki/Inedia-Pain-System-Visual-Guide-EN). A trained player can also perform a [clinical examination](MedicineSkill) to identify trauma, blood loss, pain, and broad illness categories.
 
 ## How do I get rid of the illness icon?
-Use a Blood Test Kit to find out exactly what's wrong with your character and how to fix it.
+Use a Diagnostic Test Kit to find out exactly what's wrong with your character and how to fix it.
 
 ## Why did I get food poisoning from eating packaged food?
 The more damaged a packaged food item is, the more chance it has to make you sick. Only worn and pristine items are completely safe to eat.

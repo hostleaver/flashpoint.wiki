@@ -4,7 +4,7 @@ Traps are passive hunting tools. You place the trap, add bait if the trap accept
 
 Traps do not require a visible animal nearby. The server checks the trap type, the surface it was placed on, the bait attached to it, and what can be caught on the current map.
 
-Supported basic trap recipes may be crafted without a perk but can produce degraded results. Higher Trapper ranks unlock or improve supported traps and increase catch chance. See the [Outdoorsman section](Skills#outdoorsman) for current requirements and bonuses.
+The Small Fish Trap may be crafted without a perk but is capped at Damaged condition until Trapper I is purchased. Higher Trapper ranks unlock other traps and increase catch chance. See [Field Crafting and Wilderness Survival](FieldCrafting#trapper-recipes) for the complete recipe table and the [Outdoorsman section](Skills#outdoorsman) for current progression and bonuses.
 
 ## How Trap Checks Work
 
@@ -61,13 +61,13 @@ The small fish trap is placed in water and accepts worms as bait. On Livonia it 
 
 ### Fish Net Trap
 
-Craft with one Netting and one Metal Wire. This recipe requires Tackle Crafting I in the Fishing skill.
+Craft with one Netting and one Metal Wire. This recipe requires Trapper II in the Outdoorsman skill.
 
 The fish net trap is placed in water and accepts worms as bait. On Livonia it catches Mackerel in sea water and Carp in pond or fresh water.
 
 ### Rat Trap
 
-Craft with two Wooden Planks and one Metal Wire. This recipe requires Trapper I.
+Craft with two Wooden Planks and one Metal Wire. This recipe requires Trapper II.
 
 The rat trap catches rats. It follows the normal trap schedule: a 2.5 to 3.5 minute settling period followed by checks every 30 seconds for about 20 minutes.
 
@@ -77,7 +77,7 @@ The rat trap can work without bait, but bait is much better. Use fruit, vegetabl
 
 ### Bird Trap
 
-Craft with one Long Wooden Stick and one Rope. This recipe requires Trapper I.
+Craft with one Long Wooden Stick and one Rope. This recipe requires Trapper II.
 
 The bird trap catches ravens. It follows the normal trap schedule: a 2.5 to 3.5 minute settling period followed by checks every 30 seconds for about 20 minutes.
 

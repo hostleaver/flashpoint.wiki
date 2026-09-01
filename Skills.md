@@ -303,7 +303,7 @@ Headshots do not provide a separate Outdoorsman XP bonus in the current implemen
 
 Dead chicken-type items award 2 XP when processed, Dead Rabbits award 5, and Dead Foxes award 10. Supported fish award 5 XP when cleaned.
 
-For detailed wilderness mechanics, see [Hunting and Butchering](HuntingSkill), [Fishing](FishingSkill), and the [Trapping Guide](Trapping).
+For detailed wilderness mechanics, see [Field Crafting and Wilderness Survival](FieldCrafting), [Hunting and Butchering](HuntingSkill), [Fishing](FishingSkill), and the [Trapping Guide](Trapping).
 
 ## Medicine
 
@@ -319,7 +319,7 @@ Medicine covers examination, diagnosis, first aid, surgery, food information, an
 | Pain Assessment | Levels 1/5; costs 1/1 points | Adds pain severity/location, then detailed location and medication-masking warnings. |
 | Infection Screening | Levels 1/5; costs 1/1 points | Adds illness signs, then broad illness categories. |
 | Nutrition | Level 1; costs 1 point | Displays detailed supported food information and contamination warnings. |
-| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Pharmaceuticals I unlocks supported Surgical Kit assembly and restocking. |
+| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Rank I unlocks supported Surgical Kit work and, with Biology II, Pathogen Vial preparation; rank II and Biology III unlock Pathogen Vial improvement. |
 | Wound Closure | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to deep-wound closure chance. |
 | Projectile Extraction | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to projectile-extraction chance. |
 | Internal Bleeding Control | Levels 1/5/10; costs 1/1/1 points | Adds 15/30/50 percentage points to internal-bleeding treatment chance. |
@@ -370,7 +370,7 @@ For an output with a pristine quantity of one, the final recovery multiplier is 
 | Fabrication | Levels 1/5/10; costs 1/1/2 points | Gates supported advanced crafting and repair recipes. |
 | Mechanics | Levels 1/5/10; costs 1/1/2 points | Improves vehicle inspection; rank III gates vehicle-component salvage. |
 | Chemistry | Levels 1/5/10; costs 1/1/2 points | Gates supported chemical and ammunition recipes. |
-| Biology | Levels 1/5/10; costs 1/1/2 points | Improves fertilizer efficiency, pesticide outcomes, and viable-seed recovery from food and cash crops; see the progression below. |
+| Biology | Levels 1/5/10; costs 1/1/2 points | Improves fertilizer efficiency, pesticide outcomes, viable-seed recovery, and exotic plant research; also gates Biological Sample and Pathogen Vial procedures at the Laboratory Workbench. |
 | Gunsmithing | Levels 1/5/10; costs 1/1/2 points | Gates supported ammunition and firearm workbench recipes. |
 | Locksmithing | Levels 1/5/10; costs 1/1/2 points | Gates supported lock bypass and provides 3/4/5 minigame attempts. |
 | Electronics | Levels 1/5/10; costs 1/1/2 points | Reserved for supported electrical interactions; no additional broad passive effect. |
@@ -393,6 +393,8 @@ Biology does not restrict planting or ordinary harvesting. It changes fertilizer
 Cash crops planted without Biology begin infested. Below a crop's guaranteed-cure rank, one completed pesticide treatment has a 50% chance to cure it; a failed treatment cannot be repeated on that plant.
 
 Cash-crop seed harvesting is a separate choice at maturity and forfeits the normal crop harvest. Every `0-1` and `1-2` seed result is an even 50/50 roll.
+
+Biology also governs [Laboratory Workbench procedures](ChemistryWorkbench): rank I identifies exotic seeds and seedlings, improves Biological Samples, and permits writing the shared Chemistry Notebook. Rank II unlocks exotic plant research and combines with Pharmaceuticals I to prepare Pathogen Vials. Rank III improves Exotic Seed germination and combines with Pharmaceuticals II to improve Pathogen Vials.
 
 See [Technical Biology](TechnicalSkill#biology) for the perk summary and [Agriculture](Agriculture) for fertilizer quantities, crop yields and times, infestation rules, food eligibility, and seed recovery.
 

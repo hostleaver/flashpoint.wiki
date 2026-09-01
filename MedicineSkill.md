@@ -15,7 +15,7 @@ Inedia remains the underlying injury and treatment system. Flashpoint changes ho
 - Reduces untrained surgery success rates, then restores or improves them through specialist perks.
 - Adds surgical-glove hygiene, glove damage, and equipment contamination rules.
 - Allows ordinary and hemostatic bandages to pack an existing open wound as a less damaging follow-up treatment for retained projectiles or internal bleeding.
-- Requires Pharmaceuticals I to assemble or restock Surgical Kits.
+- Requires Pharmaceuticals I to assemble or restock Surgical Kits and to prepare Pathogen Vials at a Laboratory Workbench.
 - Changes the later-stage retained-projectile pain floor and internal-bleeding blood-loss handler.
 
 Inedia's injuries, medication requirements, procedure blood loss, bandaging, splinting, and infection from an unsterilized surgical item still apply.
@@ -64,12 +64,12 @@ A book that is too difficult, too basic, or unusable at maximum skill gives no X
 | Pain Assessment | Levels 1/5; costs 1/1 points | Reports pain severity and location, then adds severity by body area and warns when medication may be masking pain. |
 | Infection Screening | Levels 1/5; costs 1/1 points | Detects fever and illness signs, then identifies broad categories such as respiratory illness, gastrointestinal illness, wound infection, toxic exposure, or neurological illness. |
 | Nutrition | Level 1; costs 1 point | Displays detailed supported food information and contamination warnings. |
-| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Pharmaceuticals I unlocks assembling and restocking Surgical Kits. |
+| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Pharmaceuticals I unlocks assembling/restocking Surgical Kits and, with Biology II, preparing Pathogen Vials. Pharmaceuticals II and Biology III unlock improving Pathogen Vials. |
 | Wound Closure | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to deep-wound closure success. |
 | Projectile Extraction | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to projectile-extraction success. |
 | Internal Bleeding Control | Levels 1/5/10; costs 1/1/1 points | Adds 15/30/50 percentage points to internal-bleeding treatment success. |
 
-At present, the Surgical Kit recipes use **Pharmaceuticals I**. This module does not assign an additional recipe or treatment requirement to Pharmaceuticals II or III.
+The Surgical Kit recipes use **Pharmaceuticals I**. At the Laboratory Workbench, preparing a Pathogen Vial requires **Pharmaceuticals I + Biology II**, while improving an existing Pathogen Vial requires **Pharmaceuticals II + Biology III**. See [Laboratory Workbench biological procedures](ChemistryWorkbench#biological-procedures).
 
 ## Clinical Examination
 

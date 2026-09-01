@@ -1,10 +1,15 @@
 # Flashpoint Wiki
 
-Flashpoint (previously Balkans Simulator) is a PvE DayZ server built for players who enjoy coop systems and want to play something between Arma 3 and DayZ.
+Flashpoint Operations (previously Balkans Simulator) is a PvE DayZ server built for players who enjoy coop systems and want to play something between Arma 3 and DayZ.
 
 The server alternates maps every major patch or every 2-3 months and loosely follows the actions of the Forward Observations Group, a Private Military Company specializing in ~~looting~~ asset recovery inside collapsed quarantine zones.
 
 The world has not fully collapsed, but it is deteriorating. Containment is failing, states are weakening, and supply chains are strained but not gone. Gear can be traded, allies can be bribed and fortunes can still be made as the world goes one way or the other.
+
+Flashpoint changes how many familiar mods work. Features, balance, and behaviour may differ significantly from what you have experienced elsewhere. Check the server documentation or ask in Discord if you are unsure how something works here.
+
+The information constructed in this wiki has been COMPILED through the use of AI Agents for documentation during development. As such, some pages can be a bit rough.
+While documentation is still ongoing (and it is if you can read this), look for "THIS PAGE WAS WRITTEN BY A HUMAN" notes at the top of a page to know you're definitely not reading hallucinations there. 
 
 
 ## New Player Quick Start
@@ -36,6 +41,10 @@ To get you started, please consult the following:
 
 ## Custom Features
 - [Skills and Perks](Skills)
+- [Crafting Quickstart](CraftingQuickstart)
+- [Workshop Recipes](WorkshopRecipes)
+- [Dismantling Reference](Dismantling)
+- [Field Crafting and Wilderness Survival](FieldCrafting)
 - [Medicine Skill](MedicineSkill)
 - [Technical Skill](TechnicalSkill)
 - [Crafting](CustomCrafting)

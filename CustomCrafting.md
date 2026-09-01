@@ -1,21 +1,32 @@
 # Custom Crafting & Interactions
 
-Most recipes use this format:
+This page covers hand crafting, salvage, maintenance, and other world interactions. Workshop production is listed in the live Workshop menu; use the [Crafting Quickstart](CraftingQuickstart) to build, power, and upgrade one, or check the full [Workshop Recipes](WorkshopRecipes) table.
+
+Most hand recipes use this format:
 
 `Result = Tool or Ingredient + Ingredient`
 
 Some interactions require the tool or target item to be in your hands, nearby, powered, or placed on valid ground.
 
+Outdoorsman recipes, perk requirements, and no-perk wilderness actions are collected separately in [Field Crafting and Wilderness Survival](FieldCrafting).
+
 
 ## Repair Kits & Maintenance
 
-Gun Cleaning Kit = Rag + Components x10
+The five common repair kits are manufactured at a Workshop under **Supplies > Repair Kits**. In the field, the common kits and the EOD Toolkit can be restocked by combining a non-full kit with the listed material to restore 10 quantity:
 
-Leather Sewing Kit = Tanned Leather + Components x5
+| Kit | Restocking material |
+| --- | --- |
+| Weapon Cleaning Kit | Mechanical Components x5 |
+| Sewing Kit | Mechanical Components x5 |
+| Leather Sewing Kit | Mechanical Components x5 |
+| Electronic Repair Kit | Cabling x5 |
+| Tire Repair Kit | Rubber Stock x5 |
+| EOD Toolkit | Mechanical Components x5 |
 
-Sewing Kit = Rags x6 + Components x5
+The kit must have room for the entire 10-point refill.
 
-Sharpening Stone = Stone Knife + Stone Knife
+Sharpening Stone = Stone Knife + Stone Knife — requires **Fieldcraft I**
 
 Repaired Magazine = worn magazine + Screwdriver/Utility Knife
 
@@ -28,19 +39,19 @@ Turret Ammo Box = Screwdriver + Ammo Box
 
 ## Materials & Salvage
 
-Components = Screwdriver + empty magazine/electronics/tools/vehicle parts
+For every item supported by the generic **Scrap** action, see the [Dismantling Reference](Dismantling).
 
-Components = Screwdriver + weapon attachments
+Mechanical Components = Screwdriver + empty magazine/electronics/tools/vehicle parts
 
-Components x3 = Screwdriver + any firearm
+Mechanical Components = Screwdriver + weapon attachments
 
-Metal Wire = Pliers + Components x10
+Mechanical Components x3 = Screwdriver + any firearm
 
 Metal Scrap x40 = Hacksaw + Gasoline Canister
 
 Nails x20 = Pliers + Metal Wire
 
-Nails x20 = Hammer + Components x10
+Nails x20 = Hammer + Mechanical Components x10
 
 Empty Metal Can = Pliers + Metal Scrap x4
 
@@ -52,9 +63,7 @@ Improved Plastic Explosive = damaged Plastic Explosive + damaged Plastic Explosi
 
 Tanned Leather = Knife*/Screwdriver/Bayonet + leather boots
 
-Fabric = Rags x6 + Sewing Kit/Leather Sewing Kit
-
-Bulk Cloth = Rags x6 + Fabric x4
+Cloth = Rags x6 + Sewing Kit/Leather Sewing Kit (10)
 
 Rags = empty clothing in hands
 
@@ -66,13 +75,33 @@ Expansion Lumber x2 = Wooden Log + Hacksaw/Hand Saw/Chainsaw
 
 Wooden Planks x2 = Expansion Lumber + Hacksaw/Hand Saw/Chainsaw
 
+### Wheel and Inner-Tube Dismantling
+
+These actions require Mechanics I and a loose, empty target on the ground. Hold a non-ruined Hacksaw and use **Salvage Wheel** on a supported intact wheel or destroyed shell. Hold a non-ruined knife, machete, or bayonet and use **Cut Inner Tube into Rubber Stock** on a loose inner tube.
+
+| Target | Output |
+| --- | --- |
+| Inner Tube | Rubber Stock x5 |
+| Intact motorcycle wheel | Rubber Stock x8, Metal Scrap x3 |
+| Motorcycle wheel shell | Rubber Stock x3, Metal Scrap x3 |
+| Intact light-car wheel | Rubber Stock x8, Metal Scrap x6 |
+| Light-car wheel shell | Rubber Stock x3, Metal Scrap x6 |
+| Intact off-road wheel | Rubber Stock x9, Metal Scrap x8 |
+| Off-road wheel shell | Rubber Stock x4, Metal Scrap x8 |
+| Intact truck wheel | Rubber Stock x9, Metal Scrap x12 |
+| Truck wheel shell | Rubber Stock x4, Metal Scrap x12 |
+| Intact armored wheel | Rubber Stock x9, Metal Scrap x15 |
+| Armored wheel shell | Rubber Stock x4, Metal Scrap x15 |
+
+Outputs are deterministic and do not scale with target condition. Technical level still speeds up both actions and reduces their tool wear. Directly salvaging an intact wheel includes the same five Rubber Stock available from its inner tube; use a Lug Wrench first when the tube should be preserved for wheel repair instead.
+
 ### Wreck Salvage
 
 Use a non-ruined Sledgehammer, Pickaxe, or Firefighter Axe on a supported world wreck. Each successful salvage always produces 5-10 Metal Scrap and one bonus stack:
 
 - 50%: another 5-10 Metal Scrap
 - 25%: 5-10 Plastic Scrap
-- 25%: 5-10 Raw Rubber
+- 25%: 5-10 Rubber Stock
 
 Salvaged material has the same condition as the wreck. The tool takes wear after each successful action, and the action is unavailable with a broken leg.
 
@@ -84,17 +113,53 @@ Salvaged material has the same condition as the wreck. The tool takes wear after
 
 These totals are the absolute minimum and maximum from normal salvage. The upper end requires every bonus stack to roll as Metal Scrap.
 
-After normal salvage is exhausted, Mechanics III allows one final salvage with a non-ruined Wrench or Pipe Wrench. This produces one of the following: 1-3 Cabling (30%), 5-10 Metal Scrap (20%), 5-10 Plastic Scrap (15%), 5-10 Raw Rubber (15%), or one badly damaged vehicle part (20%). Wreck size changes the possible vehicle parts, not the material amounts.
+After normal salvage is exhausted, Mechanics III allows one final salvage with a non-ruined Wrench or Pipe Wrench. This produces one of the following: 1-3 Cabling (30%), 5-10 Metal Scrap (20%), 5-10 Plastic Scrap (15%), 5-10 Rubber Stock (15%), or one badly damaged vehicle part (20%). Wreck size changes the possible vehicle parts, not the material amounts.
 
-A detached car door on the ground uses a separate action with a non-ruined Sledgehammer. The door is destroyed and produces 2-3 pristine stacks of 20-30 Metal Scrap (40-90 total), with a 75% chance for 10-15 Plastic Scrap and a separate 25% chance for 5-10 Raw Rubber. This route does not require Mechanics.
+A detached car door on the ground uses a separate action with a non-ruined Sledgehammer. The door is destroyed and produces 2-3 pristine stacks of 20-30 Metal Scrap (40-90 total), with a 75% chance for 10-15 Plastic Scrap and a separate 25% chance for 5-10 Rubber Stock. This route does not require Mechanics.
 
 Wreck and car-door salvage do not directly produce Mechanical Components. Those come from separately scrapping supported empty items or vehicle parts with a Screwdriver.
 
+### Thermal Refining
+
+#### Oil Slurry
+
+Place Plastic Scrap in the cargo of an empty, dry Cooking Pot and heat the pot over a fire. The plastic becomes ready for processing at 150 C. Hold the pot, target any non-full Oil Slurry container, and use **Decant Oil Slurry**. The single five-second action processes as much ready plastic as the target can hold.
+
+Every four Plastic Scrap quantity produces one Oil Slurry quantity. The process also leaves Mineral Residue in the pot equal to a random one-eighth to one-quarter of the plastic consumed, rounded to whole quantity. Only complete groups of four are processed; any remainder stays in the pot. Plastic must still be hot and non-ruined when the action finishes.
+
+Hot plastic begins taking damage once it reaches processing temperature, so do not leave it unattended. Ruined plastic cannot be decanted.
+
+As an alternative, a Laboratory Workbench can process 100 Lard and 200 Garden Lime into 10 Oil Slurry per cycle. This route requires the Chemistry Notebook, working stove, Chemistry Scale, and an empty, dry Cooking Pot heated to at least 75 C. If the result slot does not already contain an Oil Slurry container, the first cycle also consumes four Workshop Supplies to provide one.
+
+#### Toxic Plastic Fumes
+
+Plastic in a dry Cooking Pot begins producing dense black fumes at 100 C. The cloud is centred on the pot and follows it if the pot is moved. It stops after the plastic is removed, the pot is filled with liquid or ruined, or the plastic cools below 80 C. Ruined plastic continues producing fumes while it remains hot.
+
+Exposed characters within five metres can cough or vomit, accumulate Heavy Metal Poisoning, and lose enough shock to become unconscious. A mask uses its higher biological or chemical protection rating against each exposure; full protection blocks the fumes completely. Carrying the smoking pot does not protect its carrier.
+
+#### Burning Metal for Mineral Residue
+
+Metal Scrap and Mechanical Components left in the cargo of a burning campfire or another compatible fireplace eventually take fire damage and are destroyed. When a complete stack is destroyed by that fire damage, it leaves Mineral Residue equal to a random one-eighth to one-quarter of the destroyed quantity, rounded to whole quantity.
+
+Residue first combines with a usable Mineral Residue stack already in the fireplace. Otherwise it is created in the fireplace cargo after the destroyed material is removed. If it cannot fit, it drops beside the fireplace.
+
+Only destruction caused by the fireplace produces residue. Ruining the same materials with weapons, tools, or other damage does not. Mineral Residue left inside an active fire can itself continue taking damage, so retrieve it when safe.
+
 ### Processing Barrel
 
-Fill a Processing Barrel with water and place both rotten meat and rotten non-meat food in its cargo. It automatically converts the inputs into Organic Sludge while enough of all three resources remain. Each unit of sludge consumes 50 meat quantity, 100 plant-food quantity, and 100 water; a processing cycle can create up to 10 sludge.
+Fill a Processing Barrel with water and place both meat and non-meat food in its cargo. The barrel works automatically and does not need its lid closed. Non-frozen edible items in a watered barrel become rotten during processing, then the barrel converts the rotten inputs into Organic Sludge while enough meat, non-meat food, and water remain.
 
-Only rotten edible items count. Fresh, dried, burned, or otherwise non-rotten food is ignored.
+Each unit of sludge consumes 50 meat quantity, 100 non-meat food quantity, and 100 water. A processing cycle can create up to 10 sludge.
+
+The same barrel can also produce Chemical Feedstock. Attach a non-ruined Pipe, a Portable Gas Stove with a gas canister, and either an empty MSP plastic water barrel of any colour or a non-full Chemical Feedstock barrel. Add Organic Sludge x100, Mineral Residue x10, at least 5,000 ml water, and a Rag with at least one quantity. Close the lid, switch on the mounted stove, crouch beside the Processing Barrel, target it, and hold **Chemical Feedstock**. A draining sound plays while processing. Each two-second cycle consumes one Rag quantity and produces Chemical Feedstock x5, equivalent to approximately 10 litres. An empty MSP receiver is converted into a pristine Chemical Feedstock barrel during the first successful cycle. The Rag filters the material, so rotten food may remain in the Processing Barrel.
+
+#### Processing Hazards
+
+Once decomposition begins, water remaining in the barrel becomes contaminated and is not safe to drink. Water transferred from the barrel carries that contamination with it.
+
+Wear gloves when removing Organic Sludge or rotten food. Handling these materials with bare hands contaminates your hands; wash them before eating or drinking to avoid food poisoning. Gloves prevent contact contamination, but they do not protect against fumes.
+
+An open contaminated barrel exposes players within two metres once per processing cycle. Both passive exposure and handling its contents have a 15% base chance to cause vomiting. A mask reduces this chance using whichever of its biological or chemical protection ratings is higher; full protection prevents the reaction.
 
 
 ## Locks & Base Utilities
@@ -131,11 +196,7 @@ In hand Rolled Balaclava <=> 3-Hole Balaclava
 
 ## Medical, Biological & NBC
 
-Biological Sample, Improve Quality = Full Biological Sample + Full Biological Sample
-
-Pathogen Vial, Improve Quality = Pristine Biological Sample + Pathogen Vial
-
-Pathogen Vial = Full Pristine Biological Sample + Empty Vial
+Improving Biological Samples, preparing Pathogen Vials, and improving Pathogen Vials are performed at the [Laboratory Workbench](ChemistryWorkbench#biological-procedures) with a Chemistry Notebook and Microscope. These procedures are gated by Biology and Pharmaceuticals rather than Chemistry.
 
 Virus Injector = Pathogen Vial + Epinephrine
 
@@ -278,17 +339,17 @@ See [Medicine Skill and Advanced Care](MedicineSkill#cocaine) before consuming c
 
 Barbed Wire = Metal Wire + Metal Wire
 
-Fabric Sack = Fabric + Sewing Kit/Leather Sewing Kit
+Fabric Sack = Tarp + Sewing Kit/Leather Sewing Kit
 
-Burlap Sack = Fabric + Rope
+Burlap Sack = Tarp + Rope
 
-Hesco Barrier = Fabric x4 + Metal Wire
+Hesco Barrier = Tarp x4 + Metal Wire
 
 Weapons Crate = Wooden Planks x10 + Nails x20
 
 Satchel Charge = Expansion Codelock + empty small bag containing 4 pristine empty Plastic Explosives
 
-Bodybag = Fabric + dead body
+Bodybag = Tarp + dead body
 
 Filled Fabric Sack = Shovel/Field Shovel + Fabric Sack + diggable ground
 
@@ -306,9 +367,9 @@ Raised Foxhole = Shovel/Field Shovel + Foxhole
 Assault Backpack = empty Go Bag
 
 
-## Books, Fabric & Cigarettes
+## Books, Tarps & Cigarettes
 
-Fabric = empty Burlap Sack + cutting tool
+Tarp = empty Burlap Sack + cutting tool
 
 Rebound Skillbook = Damaged/Badly Damaged skillbook + Generic Book
 

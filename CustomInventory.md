@@ -11,7 +11,7 @@ This page lists custom attachment, storage, and compatibility rules that differ 
 - Bandage, Thermometer, and Hemostatic Dressing can go into injector and medical supplies slots.
 - Iodine, Alcohol Tincture, Sewing Kit, and Surgical Kit can go into medical supplies slots.
 - Saline Bag, Saline Bag IV, Blood Bag, and Blood Bag IV can go into medical supplies slots.
-- Blood Test Kit, IV Start Kit, and Empty Blood Bag can go into pill, injector, and medical supplies slots.
+- Diagnostic Test Kit, IV Start Kit, and Empty Blood Bag can go into pill, injector, and medical supplies slots.
 - Specimen Case can attach to left belt or backpack slot, and accepts a battery.
 - Injectors and Emergency Tourniquets can attach to chemlight slots.
 

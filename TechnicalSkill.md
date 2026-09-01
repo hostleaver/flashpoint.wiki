@@ -82,18 +82,31 @@ The tool is consumed or damaged according to the interaction. A successful suppo
 
 ## Biology
 
-Biology improves fertilizer use, pesticide treatment, and recovery of viable seeds without restricting planting or harvesting.
+Biology improves fertilizer use, pesticide treatment, recovery of viable seeds, and exotic plant research without restricting ordinary planting or harvesting. It also gates biological sample work at the Laboratory Workbench.
 
 - No Biology: fertilizer provides half its normal fertility gain. Cash crops begin infested. Eligible food produce has a 50% chance to yield one viable seed; cash-crop seed harvesting is unavailable.
-- Rank I: fertilizer has its normal effect and pesticide guarantees a cure for food crops. Food produce yields one seed; tobacco, cannabis, and coca each yield 0-1.
-- Rank II: fertilizer provides 1.2x its normal fertility gain and pesticide also guarantees cures for tobacco and cannabis. Food produce yields two seeds; tobacco yields 1-2, cannabis yields one, and coca yields 0-1.
-- Rank III: fertilizer provides 1.5x its normal fertility gain and pesticide also guarantees cures for coca. Food produce yields three seeds; tobacco yields 1-2, cannabis yields one, and coca yields 1-2.
+- Rank I: fertilizer has its normal effect and pesticide guarantees a cure for food crops. Food produce yields one seed; tobacco, cannabis, and coca each yield 0-1. It reveals the names of Exotic Seeds and Unidentified Seedlings, unlocks improving two full Biological Samples, and allows writing a Chemistry Notebook.
+- Rank II: fertilizer provides 1.2x its normal fertility gain and pesticide also guarantees cures for tobacco and cannabis. Food produce yields two seeds; tobacco yields 1-2, cannabis yields one, and coca yields 0-1. It unlocks exotic plant research and processing. With Pharmaceuticals I, it also unlocks preparing a Pathogen Vial from a full Pristine Biological Sample and Empty Vial.
+- Rank III: fertilizer provides 1.5x its normal fertility gain and pesticide also guarantees cures for coca. Food produce yields three seeds; tobacco yields 1-2, cannabis yields one, and coca yields 1-2. Exotic Seed germination improves from 50% to 90%. With Pharmaceuticals II, it unlocks improving a damaged Pathogen Vial with a full Pristine Biological Sample.
 
-Below a crop's required Biology rank, a completed pesticide treatment has a 50% cure chance. Food seed recovery consumes the vegetable; cash seed harvesting forfeits the plant's normal harvest even when no viable seed is returned. See [Agriculture](Agriculture) for the complete rules.
+Below a crop's required Biology rank, a completed pesticide treatment has a 50% cure chance. Food seed recovery consumes the vegetable; cash seed harvesting forfeits the plant's normal harvest even when no viable seed is returned. See [Agriculture](Agriculture) for the complete crop rules and the [Laboratory Workbench guide](ChemistryWorkbench) for biological procedures and exotic plant research.
 
 ## Fabrication, Chemistry, and Gunsmithing
 
 These branches gate supported crafting and Workbench recipes. A recipe may require more than one specialty, such as Fabrication plus Chemistry or Gunsmithing.
+
+### Workbench Construction
+
+The Workshop, Laboratory Workbench, and Construction Workbench use the same staged construction process:
+
+1. Combine 5 Metal Sheets with 2 Lumber to craft a Workbench Frame.
+2. Attach exactly 60 Nails, exactly 10 Wooden Planks, and one Furniture Components box to the frame.
+3. Use either **Fabrication II with one attached Schematics item** or **Fabrication III without Schematics**.
+4. Hold a non-ruined Hammer, target the loaded frame, and choose **Build Workshop Kit**, **Build Laboratory Workbench Kit**, or **Build BBP Workbench Kit**.
+
+Fabrication II is always required to craft the empty frame. When completing it, Schematics let a Fabrication II builder follow the plans and are consumed; a Fabrication III builder no longer needs them. If a Fabrication III builder leaves Schematics attached, they are returned to the builder's inventory or dropped beside the frame rather than consumed. The 10-second build action consumes the frame, Nails, Wooden Planks, and Furniture Components, produces the selected deployable kit in its place, and damages the Hammer by 5 condition.
+
+**Chemistry I** identifies unusual **Jagged Stones** as **Minerals** and unlocks processing each Mineral into 10 Mineral Residue with a supported striking tool. Characters without Chemistry I can still use the unidentified stone as a crude Stone Knife, but cannot process it into residue. See [Field Crafting and Wilderness Survival](FieldCrafting#splitting-stones-and-identifying-minerals) for discovery chances and supported tools.
 
 The Homemade Knife requires Fabrication I but does **not** currently award Technical XP. Current Technical-gated crafting generally provides access to the recipe rather than an XP reward.
 

@@ -2,7 +2,7 @@
 
 Hunting and butchering are part of the combined **Outdoorsman** skill. There is no separate Hunting skill or Hunting XP pool on the current server.
 
-For the canonical progression rules, perk requirements, and XP values, see [Skills and Perks](Skills#outdoorsman).
+For the canonical progression rules, perk requirements, and XP values, see [Skills and Perks](Skills#outdoorsman). For complete pelt, leather, trophy, and other wilderness recipes, see [Field Crafting and Wilderness Survival](FieldCrafting).
 
 ## Hunting and Butchering XP
 
