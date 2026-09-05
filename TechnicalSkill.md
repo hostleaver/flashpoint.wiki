@@ -2,9 +2,9 @@
 
 Technical is a shared progression container for fabrication, vehicle work, ammunition, security systems, explosives, electronics, communications, biology, and helicopter operation. Its branches function as separate three-rank subskills, while the main Technical level automatically improves generic item dismantling.
 
-Each Technical level awards one perk point. The nine three-rank specialties cost four points each to complete, and Piloting costs another four points. Buying everything would require 40 points, while the level-20 maximum supplies only 20, so characters must choose their specialties.
+Each Technical level awards one perk point. The ten three-rank specialties cost four points each to complete, and Piloting costs another four points. Buying everything would require 44 points, while the level-20 maximum supplies only 20, so characters must choose their specialties.
 
-The canonical level thresholds, book rules, perk requirements, and XP values are maintained on [Skills and Perks](Skills#technical).
+For a short explanation of every skill and perk, see [Skills and Perks](Skills).
 
 ## Generic Dismantling
 
@@ -27,6 +27,8 @@ A failed recovery roll still consumes the dismantled item and applies tool damag
 
 | Activity | Technical XP |
 | --- | ---: |
+| Scrap an item with the **Scrap** action | 1 |
+| Salvage a detached car door | 1 |
 | Salvage a Mechanics-gated vehicle component | 4 |
 | Successfully bypass a supported lock | 2 |
 | Successfully disarm a supported explosive or UXO | 4 |
@@ -94,6 +96,8 @@ Below a crop's required Biology rank, a completed pesticide treatment has a 50% 
 ## Fabrication, Chemistry, and Gunsmithing
 
 These branches gate supported crafting and Workbench recipes. A recipe may require more than one specialty, such as Fabrication plus Chemistry or Gunsmithing.
+
+Gunsmithing III also gives double-tap reload a 50% chance to clear a jam without holding reload. Normal hold-to-clear time is governed by Combat level instead, falling by 0.15 seconds per level from a five-second baseline.
 
 ### Workbench Construction
 

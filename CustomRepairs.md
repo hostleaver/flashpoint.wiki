@@ -69,4 +69,6 @@ The number in parentheses is the quantity consumed from the repair item.
 
 - Armored Vest <- Ballistic Plate + Worn/Damaged armored vest. Badly Damaged armored vests need to be sewn up first. Consumes 1 Ballistic Plate and restores vest health.
 - LAW Launcher, Repair <- Ruined LAW Launcher + Epoxy Putty. Requires at least 50 Epoxy Putty, consumes 50, and restores some LAW health.
-- Magazine, Tighten Screws <- Worn Magazine + Screwdriver. Improves the magazine condition and slightly damages the screwdriver.
+- Service Magazine <- Worn, empty magazine + Screwdriver. Requires Gunsmithing I, takes 3 seconds, restores the magazine to Pristine, and slightly damages the screwdriver. Loose ammunition is not eligible.
+- Service Weapon Part <- Worn stock, handguard, suppressor, compensator, or muzzle brake + Screwdriver. Requires Gunsmithing I, takes 3 seconds, restores the part to Pristine, and slightly damages the screwdriver.
+- Service Firearm <- Worn, completely unloaded and stripped pistol or rifle + Screwdriver. Requires Gunsmithing II, takes 3 seconds, restores the firearm to Pristine, and damages the screwdriver.

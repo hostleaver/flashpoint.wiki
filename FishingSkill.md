@@ -2,7 +2,7 @@
 
 Fishing is part of the combined **Outdoorsman** skill. There is no separate Fishing skill or Fishing XP pool on the current server.
 
-For the canonical progression rules, perk requirements, and all Outdoorsman XP sources, see [Skills and Perks](Skills#outdoorsman). For rod, hook, trap, and other wilderness recipes, see [Field Crafting and Wilderness Survival](FieldCrafting).
+For a short explanation of every skill and perk, see [Skills and Perks](Skills). For rod, hook, trap, and other wilderness recipes, see [Field Crafting and Wilderness Survival](FieldCrafting).
 
 ## Fishing XP
 

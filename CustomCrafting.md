@@ -59,7 +59,7 @@ Metal Plate = Sledgehammer + car door
 
 Metal Plate = Blowtorch + Metal Scrap x80
 
-Improved Plastic Explosive = damaged Plastic Explosive + damaged Plastic Explosive
+Barrel (random colour) = Blowtorch + Metal Plate x4 (10 sec)
 
 Tanned Leather = Knife*/Screwdriver/Bayonet + leather boots
 
@@ -74,6 +74,8 @@ Processing Barrel = empty dry Barrel + Metal Wire
 Expansion Lumber x2 = Wooden Log + Hacksaw/Hand Saw/Chainsaw
 
 Wooden Planks x2 = Expansion Lumber + Hacksaw/Hand Saw/Chainsaw
+
+Expansion walls, floors, roofs, ramps, and stairs all use the same Expansion Lumber.
 
 ### Wheel and Inner-Tube Dismantling
 
@@ -162,13 +164,22 @@ Wear gloves when removing Organic Sludge or rotten food. Handling these material
 An open contaminated barrel exposes players within two metres once per processing cycle. Both passive exposure and handling its contents have a 15% base chance to cause vomiting. A mask reduces this chance using whichever of its biological or chemical protection ratings is higher; full protection prevents the reaction.
 
 
+## Compressor & Gas Canisters
+
+Place Chemical Reagents in the Compressor's dedicated attachment, connect the Compressor to power, and switch it on. Hold a non-ruined Small, Medium, or Large Gas Canister, target the running Compressor, and hold **Refill Gas Canister**.
+
+The Compressor restores 80 gas units per second and consumes one Chemical Reagent for every 80 units actually restored. Topping off a partly filled canister consumes only the corresponding fraction of a reagent. Refilling stops when the canister is full, the reagents run out, the Compressor stops working, or the action is interrupted. The reagent attachment appears in the Compressor's inventory but has no exterior model.
+
+The Diving Tank retains its original **Fill Tank** action and does not use this Chemical Reagents conversion.
+
+
 ## Locks & Base Utilities
 
 Lockpick = Pliers + Metal Wire/Hook
 
 Lockpick = Knife*/Screwdriver/Bayonet + Metal Wire/Hook
 
-Codelock = Combination Lock + Electronic Repair Kit (50)
+Code Lock = Workshop: Circuit Board x1 + Plastic Parts x5 + Mechanical Components x5
 
 Water Warning Sign Kit = Metal Plates x2 + Spray Paint
 
@@ -214,29 +225,12 @@ Restocked Surgical Kit = non-full Surgical Kit + Medical Tools
 
 Both Surgical Kit recipes require Pharmaceuticals I. Restocking restores 25/20/15/10 quantity from pristine/worn/damaged/badly damaged Medical Tools. Dirty ingredients contaminate the Surgical Kit. See [Medicine Skill and Advanced Care](MedicineSkill) for details.
 
-Diving Tank = Pressurised Tank + Pressurised Tank
 
-NBC Jacket = Raincoat + Sewing Kit/Leather Sewing Kit
-
-NBC Hood = Raincoat + Sewing Kit/Leather Sewing Kit
-
-NBC Pants = Raincoat + Sewing Kit/Leather Sewing Kit
-
-NBC Gloves = Raincoat + Sewing Kit/Leather Sewing Kit
-
-NBC Boots = Raincoat + Sewing Kit/Leather Sewing Kit
+Basic NBC hoods, jackets, pants, gloves, and boots are manufactured at the Workshop under **Supplies > NBC**. Each piece requires Fabrication III, Chemistry II, Biology II, and a Sewing Machine. Gray is the default result, with white and yellow alternatives where available. See [Workshop Recipes](WorkshopRecipes#nbc) for material costs.
 
 NBC Bag = Raincoat/Waterproof Bag + Sewing Kit/Leather Sewing Kit
 
-Enhanced NBC Pants = NBC Pants + Firefighter Pants
-
-Enhanced NBC Jacket = NBC Jacket + Firefighter Jacket
-
-Enhanced NBC Hood = NBC Hood + NBC Hood
-
-Enhanced NBC Gloves = NBC Gloves + Working Gloves
-
-Enhanced NBC Boots = NBC Boots + Wellies
+Enhanced NBC hoods, jackets, pants, gloves, and boots are upgraded from the matching basic NBC piece at the Workshop under **Supplies > NBC**. Each upgrade requires Fabrication III, Chemistry III, Biology III, and a Sewing Machine. See [Workshop Recipes](WorkshopRecipes#nbc) for the additional reinforcement materials.
 
 
 ## Vehicles & Recovery

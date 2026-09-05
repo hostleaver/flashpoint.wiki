@@ -2,115 +2,192 @@
 
 This page lists every item currently accepted by the generic **Scrap** action. Cosmetic variants with identical tools and results are grouped together.
 
-Place the target on the ground, remove all attachments, and empty its cargo or ammunition. Hold the listed non-ruined tool, look at the item, and select **Scrap**. The target is destroyed when the action completes.
+Place the target on the ground, remove all attachments, and empty its cargo, ammunition, gas, or liquid contents. Tents must also be packed. Explosive charges and mines must be inactive, and grenades must still be pinned. Hold the listed non-ruined tool, look at the item, and select **Scrap**. The target is destroyed when the action completes; stacked Metal Plates are instead consumed one plate per action.
 
-The results below are the maximum recovery from a Pristine item. Damage reduces recovery, while a higher Technical level improves recovery, action speed, and tool wear. Actual returns can vary slightly.
+The results below are the maximum recovery from a Pristine item. Damage reduces recovery, while a higher Technical level improves recovery, action speed, and tool wear. Actual returns can vary slightly. Each completed Scrap action awards 1 Technical experience. The separate **Salvage Car Door** action also awards 1 Technical experience.
 
 
 ## Electronics and Communications
 
-| Item | Tool | Maximum results |
-| --- | --- | --- |
-| Personal Radio | Screwdriver | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
-| Field Transceiver | Screwdriver | Metal Scrap x20<br>Cabling x3<br>Mechanical Components x3<br>Circuit Boards x1<br>Electronic Control Unit x1 |
-| Tape Recorder (all variants) | Screwdriver | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2 |
-| Earphones (both variants) | Screwdriver | Plastic Scrap x10<br>Cabling x2 |
-| Commercial Radio | Screwdriver | Plastic Scrap x10<br>Circuit Boards x1<br>Mechanical Components x3 |
-| Megaphone | Screwdriver | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
-| Flashlight | Screwdriver | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
-| Head Torch (black or grey) | Screwdriver | Plastic Scrap x10<br>Rags x2<br>Cabling x1 |
-| Handheld Searchlight | Screwdriver | Metal Scrap x10<br>Plastic Scrap x20<br>Cabling x2<br>Mechanical Components x1 |
-| Spotlight | Screwdriver | Cabling x2<br>Metal Scrap x20<br>Mechanical Components x4 |
-| GPS Receiver | Screwdriver | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
-| Rangefinder | Screwdriver | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
-| Night Vision Goggles | Screwdriver | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x2<br>Tarsier Optical Module x1 |
-| Tactical Navigation Unit (all variants) | Screwdriver | Plastic Scrap x10<br>Circuit Boards x1<br>High-End CPU x1<br>High-End RAM Stick x1 |
-| Tactical Satellite Radio | Screwdriver | Plastic Scrap x10<br>High-End CPU x1<br>Circuit Boards x1 |
-| Code Lock | Screwdriver | Plastic Scrap x10<br>Metal Scrap x10<br>Circuit Boards x1 |
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Personal Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
+| Field Transceiver | Screwdriver or Pliers | None | Metal Scrap x20<br>Cabling x3<br>Mechanical Components x3<br>Circuit Boards x1<br>Electronic Control Unit x1 |
+| Tape Recorder (all variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2 |
+| Earphones (both variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2 |
+| Commercial Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>Circuit Boards x1<br>Mechanical Components x3 |
+| Megaphone | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
+| Flashlight | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
+| Head Torch (black or grey) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Rags x2<br>Cabling x1 |
+| Handheld Searchlight | Screwdriver or Pliers | None | Metal Scrap x10<br>Plastic Scrap x20<br>Cabling x2<br>Mechanical Components x1 |
+| Spotlight | Screwdriver or Pliers | None | Cabling x2<br>Metal Scrap x20<br>Mechanical Components x4 |
+| GPS Receiver | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
+| Rangefinder | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
+| Night Vision Goggles | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x2<br>Tarsier Optical Module x1 |
+| Tactical Navigation Unit (all variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Circuit Boards x1<br>High-End CPU x1<br>High-End RAM Stick x1 |
+| Tactical Satellite Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>High-End CPU x1<br>Circuit Boards x1 |
+| Code Lock | Screwdriver or Pliers | None | Circuit Boards x1<br>Plastic Parts x2<br>Mechanical Components x2 |
 
 
 ## General Equipment
 
-| Item | Tool | Maximum results |
-| --- | --- | --- |
-| Cooking Tripod | Wrench | Metal Scrap x10<br>Mechanical Components x4 |
-| Frying Pan | Wrench | Metal Scrap x10<br>Mechanical Components x1 |
-| Portable Gas Stove | Wrench | Metal Scrap x10<br>Mechanical Components x3 |
-| Portable Gas Lamp | Pliers | Metal Scrap x10<br>Mechanical Components x3 |
-| Compass | Screwdriver | Metal Scrap x10<br>Mechanical Components x2 |
-| Orienteering Compass | Screwdriver | Plastic Parts x2<br>Mechanical Components x1 |
-| Binoculars | Screwdriver | Plastic Scrap x10<br>Mechanical Components x4<br>Rubber Stock x5 |
-| Tackle Box (both variants) | Screwdriver | Plastic Scrap x20<br>Metal Scrap x5<br>Mechanical Components x2 |
-| Alarm Clock (all colors) | Screwdriver | Plastic Scrap x10<br>Mechanical Components x2 |
-| Kitchen Timer | Screwdriver | Plastic Scrap x10<br>Mechanical Components x2 |
-| Bear Trap | Wrench | Metal Scrap x20<br>Mechanical Components x2 |
-| Cooking Pot | Hacksaw | Metal Scrap x10<br>Mechanical Components x1 |
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Cooking Tripod | Wrench or Screwdriver | None | Metal Scrap x10<br>Mechanical Components x4 |
+| Frying Pan | Wrench or Hacksaw | None | Metal Scrap x10<br>Mechanical Components x1 |
+| Portable Gas Stove | Wrench or Screwdriver | None | Metal Scrap x10<br>Mechanical Components x3 |
+| Portable Gas Lamp | Pliers or Screwdriver | None | Metal Scrap x10<br>Mechanical Components x3 |
+| Compass | Screwdriver or Pliers | None | Metal Scrap x10<br>Mechanical Components x2 |
+| Orienteering Compass | Screwdriver or Pliers | None | Plastic Parts x2<br>Mechanical Components x1 |
+| Binoculars | Screwdriver or Pliers | None | Plastic Scrap x10<br>Mechanical Components x4<br>Rubber Stock x5 |
+| Tackle Box (both variants) | Screwdriver or Pliers | None | Plastic Scrap x20<br>Metal Scrap x5<br>Mechanical Components x2 |
+| Alarm Clock (all colors) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Mechanical Components x2 |
+| Kitchen Timer | Screwdriver or Pliers | None | Plastic Scrap x10<br>Mechanical Components x2 |
+| Bear Trap | Wrench or Pliers | None | Metal Scrap x20<br>Mechanical Components x2 |
+| Cooking Pot | Hacksaw or Pliers | None | Metal Scrap x10<br>Mechanical Components x1 |
+| IDAP Box (all variants) | Crowbar or Axe or Knife | None | Paper x10 |
+| Barrel (all colors, intact or holed) | Hacksaw or Axe | None | Metal Scrap x160 |
+| Pipe | Hacksaw or Wrench | None | Metal Scrap x40 |
+| Infrastructure Pipes | Hacksaw or Wrench | None | Metal Scrap x200<br>Pipe x1 |
+| Small Gas Canister | Wrench or Hacksaw | None | Metal Scrap x20<br>Mechanical Components x1<br>Rubber Stock x1 |
+| Medium Gas Canister | Wrench or Hacksaw | None | Metal Scrap x40<br>Mechanical Components x1<br>Rubber Stock x2 |
+| Large Gas Canister | Wrench or Hacksaw | None | Metal Scrap x40<br>Mechanical Components x2<br>Rubber Stock x3 |
+| Gasoline Canister | Hacksaw or Wrench | None | Metal Scrap x60<br>Mechanical Components x2<br>Rubber Stock x3 |
+| Metal Plate | Hacksaw or Axe | None | Metal Scrap x50 |
+| Water Bottle | Pliers or Hacksaw or Screwdriver or Knife | None | Plastic Scrap x5 |
+
+
+## Furniture
+
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Wall Shelf (wood or plastic) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Room Divider | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Modern Wardrobe (all colors) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Wooden Chair | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Wooden Table | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Antique Dresser | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Bed | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Large Drawer Cabinet | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Bookshelf | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Dining Chair | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Dining Table | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Decorative Room Divider (all designs) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Side Table (both finishes) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Sofa (all finishes) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Victorian Table (both finishes) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Wooden Wardrobe | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Large Wooden Shelf (both finishes) | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Small Wooden Shelf | Screwdriver or Crowbar | None | Furniture Components x1 |
+| Party Tent (all variants) | Hacksaw or Pliers | None | Fabric x6<br>Metal Bar x4<br>Cooking Tripod x1<br>Rope x2 |
 
 
 ## Electrical and Vehicle Parts
 
-| Item | Tool | Maximum results |
-| --- | --- | --- |
-| Electronic Control Unit | Screwdriver | Plastic Parts x5<br>Circuit Boards x1<br>Cabling x5 |
-| Cable Reel | Pliers | Cabling x10<br>Plastic Parts x2<br>Mechanical Components x2 |
-| Battery Charger | Screwdriver | Plastic Parts x10<br>Mechanical Components x5<br>Cabling x10<br>Electronic Control Unit x1 |
-| Power Generator | Wrench | Motor x1<br>Electronic Control Unit x1<br>Mechanical Components x5 |
-| Car Battery | Wrench | Plastic Parts x5<br>Mineral Residue x10 |
-| Truck Battery | Wrench | Plastic Parts x10<br>Mineral Residue x20 |
-| Car Radiator | Wrench | Metal Plate x1<br>Mechanical Components x5<br>Plastic Parts x2<br>Rubber Stock x5 |
-| H7 Headlight Bulb | Screwdriver | Mechanical Components x1<br>Mineral Residue x3 |
-| Spark Plug | Screwdriver | Mechanical Components x2<br>Mineral Residue x1 |
-| Glow Plug | Screwdriver | Mechanical Components x2<br>Mineral Residue x1<br>Cabling x1 |
-| Hydraulic Jack | Wrench | Metal Scrap x15<br>Mechanical Components x5<br>Rubber Stock x2 |
-| 9V Battery | Screwdriver | Plastic Parts x1<br>Mineral Residue x1 |
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Electronic Control Unit | Screwdriver or Pliers | None | Plastic Parts x5<br>Circuit Boards x1<br>Cabling x5 |
+| Cable Reel | Pliers or Screwdriver | None | Cabling x10<br>Plastic Parts x2<br>Mechanical Components x2 |
+| Battery Charger | Screwdriver or Pliers | None | Plastic Parts x10<br>Mechanical Components x5<br>Cabling x10<br>Electronic Control Unit x1 |
+| Power Generator | Wrench or Screwdriver | None | Motor x1<br>Electronic Control Unit x1<br>Mechanical Components x5 |
+| Car Battery | Wrench or Pliers | None | Plastic Parts x5<br>Mineral Residue x10 |
+| Truck Battery | Wrench or Pliers | None | Plastic Parts x10<br>Mineral Residue x20 |
+| Car Radiator | Wrench or Screwdriver | None | Metal Plate x1<br>Mechanical Components x5<br>Plastic Parts x2<br>Rubber Stock x5 |
+| H7 Headlight Bulb | Screwdriver or Pliers | None | Mechanical Components x1<br>Mineral Residue x3 |
+| Spark Plug | Screwdriver or Wrench | None | Mechanical Components x2<br>Mineral Residue x1 |
+| Glow Plug | Screwdriver or Wrench | None | Mechanical Components x2<br>Mineral Residue x1<br>Cabling x1 |
+| Hydraulic Jack | Wrench or Screwdriver | None | Metal Scrap x15<br>Mechanical Components x5<br>Rubber Stock x2 |
+| 9V Battery | Screwdriver or Pliers | None | Plastic Parts x1<br>Mineral Residue x1 |
 
 
 ## Workshop Equipment and Components
 
-| Item | Tool | Maximum results |
-| --- | --- | --- |
-| Vice | Wrench | Metal Scrap x10<br>Mechanical Components x7<br>Rubber Stock x2 |
-| Soldering Station | Screwdriver | Mechanical Components x2<br>Plastic Parts x2<br>Circuit Boards x1<br>Cabling x5 |
-| Sewing Machine | Screwdriver | Motor x1<br>Plastic Parts x5 |
-| Welding Station | Wrench | Metal Plate x4<br>Electronic Control Unit x1<br>Cabling x5 |
-| Grinder | Wrench | Motor x1<br>Mechanical Components x10 |
-| Drill Press | Wrench | Motor x1<br>Metal Scrap x10<br>Mechanical Components x10 |
-| Table Saw | Wrench | Furniture Components x1<br>Motor x1<br>Metal Plate x5 |
-| Saw Blade | Hacksaw | Metal Plate x1 |
-| Ammunition Cleaner | Screwdriver | Motor x1<br>Electronic Control Unit x1<br>Plastic Parts x10 |
-| Vehicle Car Lift | Wrench | Metal Plate x20<br>Motor x2<br>Mechanical Components x25<br>Electronic Control Unit x1 |
-| Vehicle Diagnostic Notebook | Screwdriver | Plastic Parts x10<br>Circuit Boards x2<br>High-End CPU x1<br>High-End RAM Stick x2 |
-| Furniture Components | Screwdriver | Wooden Planks x2<br>Mechanical Components x2<br>Plastic Parts x2<br>Nails x10 |
-| Motor | Wrench | Mechanical Components x6<br>Cabling x10<br>Rubber Stock x5 |
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Vice | Wrench or Pliers | None | Metal Scrap x10<br>Mechanical Components x7<br>Rubber Stock x2 |
+| Soldering Station | Screwdriver or Pliers | None | Mechanical Components x2<br>Plastic Parts x2<br>Circuit Boards x1<br>Cabling x5 |
+| Sewing Machine | Screwdriver or Pliers | None | Motor x1<br>Plastic Parts x5 |
+| Welding Station | Wrench or Screwdriver | None | Metal Plate x4<br>Electronic Control Unit x1<br>Cabling x5 |
+| Grinder | Wrench or Screwdriver | None | Motor x1<br>Mechanical Components x10 |
+| Drill Press | Wrench or Screwdriver | None | Motor x1<br>Metal Scrap x10<br>Mechanical Components x10 |
+| Table Saw | Wrench or Screwdriver | None | Furniture Components x1<br>Motor x1<br>Metal Plate x5 |
+| Saw Blade | Hacksaw | None | Metal Plate x1 |
+| Ammunition Cleaner | Screwdriver or Pliers | None | Motor x1<br>Electronic Control Unit x1<br>Plastic Parts x10 |
+| Vehicle Car Lift | Wrench or Screwdriver | None | Metal Plate x20<br>Motor x2<br>Mechanical Components x25<br>Electronic Control Unit x1 |
+| Vehicle Diagnostic Notebook | Screwdriver or Pliers | None | Plastic Parts x10<br>Circuit Boards x2<br>High-End CPU x1<br>High-End RAM Stick x2 |
+| Furniture Components | Screwdriver or Crowbar | None | Wooden Planks x2<br>Mechanical Components x2<br>Plastic Parts x2<br>Nails x10 |
+| Motor | Wrench or Screwdriver | None | Mechanical Components x6<br>Cabling x10<br>Rubber Stock x5 |
+| Cement Mixer | Wrench or Screwdriver | None | Metal Plate x4<br>Metal Bar x1<br>Motor x1<br>Mechanical Components x5 |
+| Compressor | Wrench or Screwdriver | None | Motor x1<br>Metal Plate x2<br>Mechanical Components x10<br>Rubber Stock x10 |
+| Cultivation Grow Light | Screwdriver or Pliers | None | Plastic Parts x5<br>Cabling x5<br>Mechanical Components x2<br>H7 Headlight Bulb x1 |
+| Botanical Rack | Wrench or Screwdriver | None | Electronic Control Unit x1<br>Metal Bar x2<br>Motor x1<br>Rubber Stock x10 |
+| Pressurised Tank | Wrench or Hacksaw | None | Metal Plate x1<br>Mechanical Components x2<br>Rubber Stock x5 |
+| Diving Tank | Wrench or Hacksaw | None | Pressurised Tank x1<br>Fabric x1<br>Rubber Stock x10 |
+
+
+## Explosives
+
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| F1 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
+| M67 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
+| RGD-5 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
+| Plastic Explosive | Screwdriver | Demolitions I | Blasting Compound x30<br>Chemical Reagents x5 |
+| Land Mine | Screwdriver | Demolitions I | Metal Scrap x25<br>Mechanical Components x1<br>Blasting Compound x15 |
+| Claymore Mine | Screwdriver | Demolitions I | Metal Scrap x20<br>Mechanical Components x2<br>Blasting Compound x30<br>Chemical Reagents x5 |
 
 
 ## Tools
 
-| Item | Tool | Maximum results |
-| --- | --- | --- |
-| Screwdriver | Pliers | Mechanical Components x1<br>Plastic Parts x1 |
-| Pliers | Screwdriver | Mechanical Components x2<br>Rubber Stock x1 |
-| Wrench | Hacksaw | Metal Scrap x10 |
-| Lug Wrench | Hacksaw | Metal Scrap x10 |
-| Hammer | Hacksaw | Mechanical Components x1 |
-| Crowbar | Hacksaw | Metal Scrap x10 |
-| Hacksaw | Screwdriver | Mechanical Components x2<br>Plastic Parts x1 |
-| Hand Saw | Screwdriver | Metal Scrap x10<br>Plastic Parts x1 |
-| Pickaxe | Hacksaw | Metal Scrap x10<br>Mechanical Components x3 |
-| Shovel | Hacksaw | Metal Scrap x10<br>Mechanical Components x2 |
-| Field Shovel | Hacksaw | Metal Scrap x10<br>Mechanical Components x3<br>Rubber Stock x2 |
-| Sledgehammer | Hacksaw | Metal Scrap x20<br>Mechanical Components x4 |
-| Blowtorch | Screwdriver | Mechanical Components x2<br>Plastic Parts x2<br>Rubber Stock x2 |
-| Black Firefighter Axe | Hacksaw | Metal Scrap x10<br>Mechanical Components x4<br>Rubber Stock x2 |
-| Workshop Knife | Hacksaw | Metal Scrap x10 |
-| Hunting Knife | Hacksaw | Metal Scrap x10<br>Mechanical Components x1 |
-| Machete | Hacksaw | Metal Scrap x10<br>Mechanical Components x1 |
-| Bolt Cutters | Wrench | Metal Scrap x10<br>Mechanical Components x3<br>Rubber Stock x2 |
-| Fishing Rod | Screwdriver | Mechanical Components x4<br>Rubber Stock x2 |
-| Fishing Hook | Pliers | Mechanical Components x1 |
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Screwdriver | Pliers or Hacksaw | None | Mechanical Components x1<br>Plastic Parts x1 |
+| Pliers | Screwdriver or Hacksaw | None | Mechanical Components x2<br>Rubber Stock x1 |
+| Wrench | Hacksaw | None | Metal Scrap x10 |
+| Lug Wrench | Hacksaw | None | Metal Scrap x10 |
+| Hammer | Hacksaw or Hammer | None | Mechanical Components x1 |
+| Crowbar | Hacksaw | None | Metal Scrap x10 |
+| Hacksaw | Screwdriver or Pliers | None | Mechanical Components x2<br>Plastic Parts x1 |
+| Hand Saw | Screwdriver or Pliers | None | Metal Scrap x10<br>Plastic Parts x1 |
+| Pickaxe | Hacksaw or Hammer | None | Metal Scrap x10<br>Mechanical Components x3 |
+| Shovel | Hacksaw or Hammer | None | Metal Scrap x10<br>Mechanical Components x2 |
+| Field Shovel | Hacksaw or Wrench | None | Metal Scrap x10<br>Mechanical Components x3<br>Rubber Stock x2 |
+| Sledgehammer | Hacksaw or Hammer | None | Metal Scrap x20<br>Mechanical Components x4 |
+| Blowtorch | Screwdriver or Pliers | None | Mechanical Components x2<br>Plastic Parts x2<br>Rubber Stock x2 |
+| Black Firefighter Axe | Hacksaw or Hammer | None | Metal Scrap x10<br>Mechanical Components x4<br>Rubber Stock x2 |
+| Workshop Knife | Hacksaw | None | Metal Scrap x10 |
+| Hunting Knife | Hacksaw | None | Metal Scrap x10<br>Mechanical Components x1 |
+| Machete | Hacksaw | None | Metal Scrap x10<br>Mechanical Components x1 |
+| Bolt Cutters | Wrench or Hacksaw | None | Metal Scrap x10<br>Mechanical Components x3<br>Rubber Stock x2 |
+| Fishing Rod | Screwdriver or Pliers | None | Mechanical Components x4<br>Rubber Stock x2 |
+| Fishing Hook | Pliers | None | Mechanical Components x1 |
+
+
+## Firearms and Weapon Attachments
+
+| Item | Tool | Required skill | Maximum results |
+| --- | --- | --- | --- |
+| Pistols | Screwdriver | None | Mechanical Components x1 |
+| Rifles, carbines, shotguns, and launchers | Screwdriver | None | Mechanical Components x3 |
+| Standard magazines | Screwdriver or Pliers | None | Mechanical Components x1 |
+| Standard weapon optics | Screwdriver or Pliers | None | Mechanical Components x1<br>Plastic Parts x1 |
+| Purpose-built suppressors | Screwdriver or Pliers | None | Mechanical Components x1 |
+| SMGs | Screwdriver | None | Mechanical Components x2 |
+| Drum magazines | Screwdriver or Pliers | None | Mechanical Components x2 |
+| Polymer stocks, handguards, and pistol grips | Screwdriver or Pliers | None | Plastic Parts x1 |
+| Wooden or metal stocks and handguards | Screwdriver or Pliers | None | Mechanical Components x1 |
+| Bipods | Screwdriver or Pliers | None | Mechanical Components x2 |
+| Muzzle devices, adapters, and bayonets | Screwdriver or Pliers | None | Mechanical Components x1 |
+| Iron sights and carry handles | Screwdriver or Pliers | None | Mechanical Components x1 |
+| Advanced electronic optics | Screwdriver or Pliers | None | Mechanical Components x1<br>Plastic Parts x1<br>Circuit Boards x1 |
+| Weapon lights | Screwdriver or Pliers | None | Mechanical Components x1<br>Plastic Parts x1 |
+| Electronic weapon modules | Screwdriver or Pliers | None | Mechanical Components x1<br>Plastic Parts x1<br>Circuit Boards x1 |
+| Improvised suppressor | Screwdriver or Pliers | None | Plastic Scrap x1 |
 
 
 ## Other Salvage
 
-Wheels, inner tubes, wrecks, car doors, firearms, weapon attachments, clothing, containers, and ammunition use separate actions or combination recipes. See [Custom Crafting and Interactions](CustomCrafting#materials--salvage) for those routes.
+Some wheels, inner tubes, wrecks, car doors, clothing, containers, and ammunition use separate actions or Workshop recipes. See [Custom Crafting and Interactions](CustomCrafting#materials--salvage) for those routes.
+
+Ordinary cartridge teardown uses Pliers. The existing 40 mm ammunition teardown instead uses a separate Screwdriver **Break Down** action; neither route is part of the generic Scrap table above.
 

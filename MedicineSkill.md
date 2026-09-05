@@ -4,7 +4,7 @@ Flashpoint's Medicine skill works alongside the Inedia Medical System. It adds m
 
 Medicine levels award one perk point each. Reaching a required skill level does not grant a perk automatically: perk points must be spent in the skills interface.
 
-The canonical level thresholds, book rules, perk requirements, and XP values are maintained on [Skills and Perks](Skills#medicine).
+For a short explanation of every skill and perk, see [Skills and Perks](Skills).
 
 ## What Flashpoint Changes
 

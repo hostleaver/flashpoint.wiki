@@ -72,7 +72,7 @@ Medicinal Extract and Ground Coffee consume Workshop Supplies x4 only when the L
 
 *Model preview of a Botanical Rack equipped with its grow light, water barrel, feed, battery, and three plants.*
 
-The Botanical Rack Kit and Cultivation Grow Light are extremely rare underground industrial finds. Deploy the rack **under a roof**, then attach up to three cultivated plants, the Grow Light, Plant Material, and a plastic water barrel containing clean water. Power the light from an attached Car or Truck Battery or a valid external electrical source, then use **Turn On**.
+The Botanical Rack Kit and Cultivation Grow Light can be manufactured at the Workshop and also remain extremely rare underground industrial finds. Deploy the rack **under a roof**, then attach up to three cultivated plants, the Grow Light, Plant Material, and a plastic water barrel containing clean water. Power the light from an attached Car or Truck Battery or a valid external electrical source, then use **Turn On**.
 
 Every five minutes, each healthy plant can gain up to 5 quantity. Each point of growth consumes one Plant Material and 200 ml of water. A newly germinated seedling therefore needs at least 75 Plant Material, 15 litres of water, and 75 minutes of uninterrupted cultivation to reach the 80 quantity required for analysis. Cultivated plants outside a working rack lose 1 quantity every five minutes, so do not leave them unattended.
 

@@ -36,13 +36,15 @@ Each completed cycle produces one result:
 | Result | Chance | Details |
 | --- | ---: | --- |
 | Worm | 30% | Useful as fishing bait |
-| Small Stone | 32% | Used for Stone Knives |
+| Small Stone | 28% | Used for Stone Knives |
 | Jagged Stone / Mineral | 3% | Identified as a Mineral with Chemistry I |
 | Stone | 10% | Can be used as the striking surface for a Stone or Bone Knife |
 | Bone | 5% | One Bone |
 | Seeds | 6% | Tomato 2%, Pepper 2%, Pumpkin 1%, or Zucchini 1% |
 | Berries | 6% | Rosehips 3% or Elderberries 3%; 15-20 quantity |
 | Mushrooms | 8% | One of eight mushroom types; 30-40 quantity |
+| Fruit | 3% | Plum 1%, Apple 1%, or Pear 1% |
+| Unknown Seed / Exotic Seed | 1% | Identified as an Exotic Seed with Biology I |
 
 Gathered berries and mushrooms have a 70% chance to be Pristine, 20% to be Worn, and 10% to be Damaged. Digging requires room in front of you, works only on fertile terrain while you are on the ground, and wears the held item. It has no perk requirement; Outdoorsman levels only make it faster.
 

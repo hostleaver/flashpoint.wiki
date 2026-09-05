@@ -49,6 +49,38 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | T-Shirt x1 (choice of 6 colors) | Cloth x2<br>Colored variants also require Chemical Reagents x1 | None | Sewing Machine | 15 sec | 10 |
+| Raincoat x1 | Fabric x2<br>Rubber Stock x20<br>Chemical Reagents x3 | Fabrication II<br>Chemistry I | Sewing Machine | 1 min | 10 |
+| Wellies x1 | Fabric x1<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication II<br>Chemistry I | Vice<br>Sewing Machine | 1 min | 10 |
+
+### NBC
+
+| Output | Ingredients | Required skills | Modules | Time | Power |
+| --- | --- | --- | --- | ---: | ---: |
+| NBC Hood x1 (choice of gray, white, or yellow) | Fabric x2<br>Rubber Stock x10<br>Chemical Reagents x4 | Fabrication III<br>Chemistry II<br>Biology II | Sewing Machine | 45 sec | 10 |
+| NBC Jacket x1 (choice of gray, white, or yellow) | Fabric x4<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication III<br>Chemistry II<br>Biology II | Sewing Machine | 1 min 30 sec | 20 |
+| NBC Pants x1 (choice of gray, white, or yellow) | Fabric x3<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication III<br>Chemistry II<br>Biology II | Sewing Machine | 1 min 15 sec | 20 |
+| NBC Gloves x1 (choice of gray or yellow) | Fabric x2<br>Rubber Stock x10<br>Chemical Reagents x4 | Fabrication III<br>Chemistry II<br>Biology II | Sewing Machine | 45 sec | 10 |
+| NBC Boots x1 (choice of gray, white, or yellow) | Fabric x1<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication III<br>Chemistry II<br>Biology II | Sewing Machine | 1 min | 10 |
+| Enhanced NBC Hood x1 | Gray NBC Hood x1 or White NBC Hood x1 or Yellow NBC Hood x1<br>Fabric x2<br>Chemical Reagents x5 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min | 10 |
+| Enhanced NBC Jacket x1 | Gray NBC Jacket x1 or White NBC Jacket x1 or Yellow NBC Jacket x1<br>Raincoat x1<br>Chemical Reagents x10 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 2 min | 20 |
+| Enhanced NBC Pants x1 | Gray NBC Pants x1 or White NBC Pants x1 or Yellow NBC Pants x1<br>Fabric x3<br>Chemical Reagents x10 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min 30 sec | 20 |
+| Enhanced NBC Gloves x1 | Gray NBC Gloves x1 or Yellow NBC Gloves x1<br>Rubber Stock x10<br>Chemical Reagents x5 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min | 10 |
+| Enhanced NBC Boots x1 | Gray NBC Boots x1 or White NBC Boots x1 or Yellow NBC Boots x1<br>Wellies x1<br>Chemical Reagents x10 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min 30 sec | 20 |
+
+### Diving
+
+| Output | Ingredients | Required skills | Modules | Time | Power |
+| --- | --- | --- | --- | ---: | ---: |
+| Diving Tank (empty) | Pressurised Tank x2<br>Fabric x2<br>Rubber Stock x20 | Fabrication III | Vice<br>Sewing Machine | 1 min | 10 |
+
+### Fuel
+
+| Output | Ingredients | Required skills | Modules | Time | Power |
+| --- | --- | --- | --- | ---: | ---: |
+| Small Gas Canister x2 (empty) | Metal Plate x1<br>Mechanical Components x4<br>Rubber Stock x4 | Fabrication II | Vice<br>Welding Station | 45 sec | 100 |
+| Medium Gas Canister (empty) | Metal Plate x1<br>Mechanical Components x3<br>Rubber Stock x4 | Fabrication II | Vice<br>Welding Station | 1 min | 100 |
+| Large Gas Canister (empty)<br>Metal Scrap x40 | Metal Plate x2<br>Mechanical Components x4<br>Rubber Stock x6 | Fabrication II | Vice<br>Welding Station | 1 min | 100 |
+| Gasoline Canister (empty)<br>Metal Scrap x20 | Metal Plate x2<br>Mechanical Components x4<br>Rubber Stock x6 | Fabrication II | Vice<br>Welding Station | 1 min | 100 |
 
 ### Navigation
 
@@ -91,6 +123,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Saw Blade x1 | Metal Plate x1<br>Chemical Reagents x2 | Fabrication II | Grinder<br>Drill Press | 45 sec | 50 |
 | Furniture Components x1 | Wooden Planks x5<br>Mechanical Components x4<br>Plastic Parts x5<br>Nails x20 | Fabrication II | None | 45 sec | 0 |
 | Plastic Parts x5 | Plastic Scrap x50<br>Chemical Reagents x5 | Fabrication II | Vice<br>Grinder | 1 min | 30 |
+| Pressurised Tank x1 | Metal Plate x2<br>Mechanical Components x5<br>Rubber Stock x10 | Fabrication II | Vice<br>Welding Station | 1 min 30 sec | 200 |
 
 ### Electrical
 
@@ -100,6 +133,8 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Vehicle Diagnostic Notebook x1 | Plastic Parts x20<br>Circuit Boards x3<br>High-End CPU x1<br>High-End RAM Stick x2 | Electrical Engineering III<br>Computers III | Vice<br>Soldering Station | 2 min | 20 |
 | 9V Battery (empty) | Plastic Parts x2<br>Chemical Reagents x5<br>Mineral Residue x3 | Fabrication I<br>Electrical Engineering I<br>Chemistry I | Vice<br>Soldering Station | 45 sec | 10 |
 | Battery Charger x1 | Plastic Parts x20<br>Mechanical Components x10<br>Cabling x20<br>Electronic Control Unit x1 | Fabrication II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
+| Code Lock x1 | Circuit Board x1<br>Plastic Parts x5<br>Mechanical Components x5 | Fabrication II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min | 10 |
+| Cultivation Grow Light x1 | Plastic Parts x10<br>Cabling x10<br>Mechanical Components x4<br>H7 Headlight Bulbs x3 | Fabrication III<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
 | Power Generator x1 | Motor x1<br>Electronic Control Unit x1<br>Mechanical Components x10 | Fabrication II<br>Mechanics II<br>Electrical Engineering II | Welding Station<br>Soldering Station | 2 min | 220 |
 
 ### Machinery
@@ -108,6 +143,9 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | --- | --- | --- | --- | ---: | ---: |
 | Table Saw Kit x1 | Furniture Components x2<br>Motor x1<br>Metal Plate x10 | Fabrication III<br>Mechanics II | Welding Station<br>Drill Press<br>Soldering Station | 2 min | 260 |
 | Ammunition Cleaner x1 | Motor x1<br>Electronic Control Unit x1<br>Plastic Parts x20 | Gunsmithing I<br>Electrical Engineering II<br>Fabrication III | Vice<br>Soldering Station | 1 min 30 sec | 20 |
+| Cement Mixer Kit x1 | Metal Plate x8<br>Metal Bar x2<br>Motor x1<br>Mechanical Components x10 | Fabrication III | Welding Station<br>Grinder | 2 min | 260 |
+| Compressor x1 | Motor x1<br>Metal Plate x4<br>Mechanical Components x20<br>Rubber Stock x20 | Fabrication III<br>Electrical Engineering I | Welding Station<br>Soldering Station | 2 min | 220 |
+| Botanical Rack Kit x1 | Electronic Control Unit x1<br>Metal Bars x4<br>Motor x1<br>Rubber Stock x20 | Fabrication III<br>Electrical Engineering II | Welding Station<br>Soldering Station | 2 min | 220 |
 | Moonshine Still Kit x1 | Furniture Components x2<br>Metal Plate x8<br>Pipe x2 | Fabrication II<br>Chemistry I | Welding Station<br>Soldering Station | 1 min 30 sec | 220 |
 
 ### Modules
@@ -186,6 +224,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Wooden Wardrobe x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
 | Large Wooden Shelf x1 (choice of 2 finishes) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
 | Small Wooden Shelf x1 | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
+| Party Tent x1 (choice of brown, green, blue, Lunapark, or medical) | Fabric x12<br>Metal Bar x8<br>Cooking Tripod x2<br>Rope x4<br>Green and Blue also require Chemical Reagents x10; Lunapark and Medical require Chemical Reagents x20 | Fabrication III | Vice<br>Sewing Machine | 2 min | 20 |
 
 
 ## Armory
@@ -218,14 +257,24 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | 12ga Slug Shells x10 | Shell Casings x10<br>Propellant Powder x10<br>Mechanical Components x3 | Gunsmithing I | None | 10 sec | 0 |
 | .338 Lapua Magnum Rounds x8 | Heavy Casings x8<br>Propellant Powder x24<br>Mechanical Components x4 | Gunsmithing II | None | 10 sec | 0 |
 | 20mm Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4 | Gunsmithing II<br>Fabrication I | None | 10 sec | 0 |
-| 20mm HE Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4<br>Blasting Compound x30 | Gunsmithing II<br>Fabrication I | None | 10 sec | 0 |
+| 20mm HE Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4<br>Blasting Compound x30 | Gunsmithing II<br>Fabrication I<br>Demolitions II | None | 10 sec | 0 |
 
 ### Firearms
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| MK II Pistol x1<br>Metal Scrap x20 | Metal Bar x1<br>Mechanical Components x5 | Gunsmithing I | Vice<br>Grinder<br>Drill Press | 1 min | 50 |
-| MK II Magazine (empty) | Mechanical Components x4 | Gunsmithing I | Vice | 30 sec | 0 |
+| MK II Pistol x1<br>Metal Scrap x20 | Metal Bar x1<br>Mechanical Components x3 | Gunsmithing I | Vice<br>Grinder<br>Drill Press | 1 min | 50 |
+| MK II Magazine (empty) | Mechanical Components x1<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
+| Bastard SMG x1 (choice of .380 ACP, 9x19mm, or .45 ACP) | Metal Bar x1<br>Mechanical Components x3<br>Plastic Parts x2 | Gunsmithing I<br>Fabrication I | Vice<br>Grinder<br>Drill Press | 1 min 15 sec | 100 |
+| Bastard SMG Magazine (empty) (choice of .380 ACP x25 or x15, 9x19mm x20, or .45 ACP x15) | Metal Scrap x5<br>25- and 20-round variants also require Mechanical Components x2; 15-round variants require Mechanical Components x1 | Gunsmithing I | Vice | 30 sec | 0 |
+| Bastard x1 | Bastard SMG x1 or Bastard SMG (9x19mm) x1 or Bastard SMG (.45 ACP) x1<br>Metal Bar x1<br>Mechanical Components x2 | Gunsmithing II<br>Fabrication II | Vice<br>Grinder<br>Drill Press | 1 min 30 sec | 100 |
+| 30rd AKM Mag (empty) | Mechanical Components x1<br>Metal Scrap x10 | Gunsmithing I | Vice | 30 sec | 0 |
+| 75rd KA-M Drum Mag (empty) | Mechanical Components x3<br>Metal Plate x1 | Gunsmithing II | Vice | 1 min | 0 |
+| Bastard Barrel Extension x1 | Metal Bar x1<br>Mechanical Components x1 | Gunsmithing II<br>Fabrication II | Vice<br>Grinder<br>Drill Press | 1 min | 50 |
+| SVAL x1 | Bastard x1<br>Bastard Barrel Extension x1<br>Mechanical Components x2 | Gunsmithing II<br>Fabrication III | Vice<br>Grinder<br>Drill Press<br>Welding Station | 2 min | 300 |
+| 10rd VSS Mag (empty) | Mechanical Components x1<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
+| 20rd SVAL Mag (empty) | Mechanical Components x2<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
+| 30rd Vikhr Mag (empty) | Mechanical Components x2<br>Metal Scrap x10 | Gunsmithing I | Vice | 30 sec | 0 |
 
 ### Armor
 
@@ -237,7 +286,11 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| 40mm Explosive Grenade x1 | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x2<br>Blasting Compound x10 | Demolitions II<br>Fabrication I | None | 10 sec | 0 |
+| 40mm Explosive Grenade x1 | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Blasting Compound x10 | Demolitions II<br>Fabrication I | None | 10 sec | 0 |
+| F1 Grenade x1 | Metal Scrap x20<br>Mechanical Components x2<br>Blasting Compound x20 | Fabrication II<br>Demolitions III | Welding Station<br>Drill Press | 1 min | 120 |
+| Plastic Explosive x1 | Blasting Compound x60<br>Chemical Reagents x10 | Fabrication II<br>Demolitions III | Vice | 1 min | 0 |
+| Land Mine x1 | Metal Plate x1<br>Mechanical Components x2<br>Blasting Compound x30 | Fabrication II<br>Demolitions III | Welding Station<br>Drill Press | 1 min 30 sec | 240 |
+| Claymore Mine x1 | Plastic Explosive x1<br>Metal Scrap x40<br>Mechanical Components x4 | Fabrication III<br>Demolitions III | Welding Station<br>Drill Press<br>Soldering Station | 2 min | 260 |
 
 ### Signaling
 

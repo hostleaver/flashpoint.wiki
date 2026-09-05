@@ -27,6 +27,7 @@ This page lists custom attachment, storage, and compatibility rules that differ 
 ## Crates & Bulky Storage
 
 - Wooden Crate, Cooler boxes, Tackle boxes, IDAP boxes, weapon crates, bulk cloth, ladders, and other bulky items can usually be mounted in sea chest and truck barrel-style slots, as well as wooden chest slots.
+- MSP Plastic Water Barrels, including all colour variants, can be mounted in RaG Barrel Storage.
 - Secure Containment Units, Bodybags, Infrastructure Pipes, Large Cargo Crates, and pallet storage can usually fit some truck crate/barrel slots.
 - Cooler Box fits truck crate slots and sea chest slot.
 
