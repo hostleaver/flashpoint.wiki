@@ -53,6 +53,9 @@ Use a Diagnostic Test Kit to find out exactly what's wrong with your character a
 ## Why did I get food poisoning from eating packaged food?
 The more damaged a packaged food item is, the more chance it has to make you sick. Only worn and pristine items are completely safe to eat.
 
+## Why did drawing blood or giving an IV fail and hurt the patient?
+You missed the vein. Blood collection and blood or saline IV placement have a 40% success chance without First Aid, rising to 60%/80%/100% at ranks I/II/III. A miss costs the patient 2 health and adds 10 percentage points of arm pain, but keeps the supplies intact so you can retry. A conscious patient gives a hurt sound and a brief flinch where their stance allows it. This also applies when treating yourself. Completing the procedure gives the operator 5 Medicine XP; failed or partial procedures give none. See [Blood Collection and IV Placement](MedicineSkill#blood-collection-and-iv-placement).
+
 ## Why is my filled blood bag ruined?
 Blood spoils if not refrigerated.
 

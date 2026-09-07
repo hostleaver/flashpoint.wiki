@@ -12,6 +12,7 @@ Inedia remains the underlying injury and treatment system. Flashpoint changes ho
 
 - Adds the Medicine skill, medical textbooks, perk progression, and Medicine XP.
 - Adds clinical examinations and stethoscope-assisted diagnosis.
+- Makes blood collection and IV placement depend on First Aid training, with retryable missed-vein attempts and XP for completed procedures.
 - Reduces untrained surgery success rates, then restores or improves them through specialist perks.
 - Adds surgical-glove hygiene, glove damage, and equipment contamination rules.
 - Allows ordinary and hemostatic bandages to pack an existing open wound as a less damaging follow-up treatment for retained projectiles or internal bleeding.
@@ -22,10 +23,11 @@ Inedia's injuries, medication requirements, procedure blood loss, bandaging, spl
 
 ## Gaining Medicine Experience
 
-Medicine treatment XP has level caps. "Below level 10" means Medicine levels 0-9.
+The wound and surgery XP rewards below have level caps. "Below level 10" means Medicine levels 0-9.
 
 | Action | Completion XP | Success bonus | XP availability |
 | --- | ---: | ---: | --- |
+| Complete blood collection, blood transfusion or saline treatment | 5 | - | No additional level cap |
 | Bandage a deep wound | 5 | - | Below Medicine level 5 |
 | Stabilize a fracture | 10 | - | Below Medicine level 10 |
 | Deep-wound closure | 10 | +20 | Completion below 10; success bonus below 15 |
@@ -54,20 +56,30 @@ Reading takes eight seconds and requires more than 32% sleep. A successful readi
 
 A book that is too difficult, too basic, or unusable at maximum skill gives no XP and does not consume the successful-reading resource costs.
 
+## Blood Collection and IV Placement
+
+Drawing blood into a bag, giving blood, and administering saline each require a successful needle-placement attempt. The person performing the action has a 40% success chance without First Aid, rising to 60%, 80% and 100% with First Aid I, II and III. Self-treatment uses the same chances.
+
+A missed vein ends the attempt, costs the patient 2 health and adds 10 percentage points of arm pain. A conscious patient gives a hurt sound and briefly flinches, subject to the normal stance restrictions on hit animations. The supplies remain intact and can be used to try again. Once placement succeeds, the procedure proceeds normally, including existing blood compatibility and contamination rules.
+
+Completing the procedure awards the operator 5 Medicine XP, including during self-treatment. A full blood collection, an emptied transfusion bag or completed saline administration qualifies. Failed placement, partial procedures and cancellations award no XP. Normal XP modifiers apply.
+
 ## Perks
 
 | Perk | Ranks and requirements | Effect |
 | --- | --- | --- |
-| First Aid | Levels 1/5/10; costs 1/1/1 points | Removes 1/2/3 seconds from deep-wound bandaging and fracture stabilization, to a minimum of one second, and adds 1/2/3 shock recovery after CPR. |
+| First Aid | Levels 1/5/10; costs 1/1/1 points | Removes 1/2/3 seconds from deep-wound bandaging and fracture stabilization, to a minimum of one second, and adds 1/2/3 shock recovery after CPR. Blood collection and blood/saline IV placement succeed at 60%/80%/100%, versus 40% without First Aid. |
 | Clinical Examination | Levels 1/5; costs 1/1 points | Enables examination of other players and improves the basic patient report. |
 | Trauma Assessment | Levels 1/5; costs 1/1 points | Detects fractures and deep wounds, then adds retained projectiles, internal bleeding, and treatment status. |
 | Pain Assessment | Levels 1/5; costs 1/1 points | Reports pain severity and location, then adds severity by body area and warns when medication may be masking pain. |
 | Infection Screening | Levels 1/5; costs 1/1 points | Detects fever and illness signs, then identifies broad categories such as respiratory illness, gastrointestinal illness, wound infection, toxic exposure, or neurological illness. |
 | Nutrition | Level 1; costs 1 point | Displays detailed supported food information and contamination warnings. |
-| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Pharmaceuticals I unlocks assembling/restocking Surgical Kits and, with Biology II, preparing Pathogen Vials. Pharmaceuticals II and Biology III unlock improving Pathogen Vials. |
+| Pharmaceuticals | Levels 1/5/10; costs 1/2/3 points | Unlocks Workshop medical production, including Diagnostic Test Kits at II and Antibiotics at III. Rank I also unlocks assembling/restocking Surgical Kits and, with Biology II, preparing Pathogen Vials. Rank II and Biology III unlock improving Pathogen Vials. |
 | Wound Closure | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to deep-wound closure success. |
 | Projectile Extraction | Levels 1/5/10; costs 1/1/2 points | Adds 15/30/50 percentage points to projectile-extraction success. |
 | Internal Bleeding Control | Levels 1/5/10; costs 1/1/1 points | Adds 15/30/50 percentage points to internal-bleeding treatment success. |
+
+Workshop production requires **Pharmaceuticals I** for Bandage Dressing, **II** for Diagnostic Test Kits, and **III** for Antibiotics and Morphine. Empty Auto-Injectors require **Fabrication I**. See [Workshop medical recipes](WorkshopRecipes#medical) for the full ingredient, perk, module and power requirements.
 
 The Surgical Kit recipes use **Pharmaceuticals I**. At the Laboratory Workbench, preparing a Pathogen Vial requires **Pharmaceuticals I + Biology II**, while improving an existing Pathogen Vial requires **Pharmaceuticals II + Biology III**. See [Laboratory Workbench biological procedures](ChemistryWorkbench#biological-procedures).
 

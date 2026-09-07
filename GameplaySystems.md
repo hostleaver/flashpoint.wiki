@@ -106,7 +106,7 @@ Tear gas causes coughing and shock to unprotected players. Remaining exposed for
 - A powered Tactical GPS has an `Open Map` action and can be used while inside a vehicle.
 - Surviving a standard or deadly EVR storm awards 100 reputation when Expansion Hardline reputation is enabled.
 - Playing Cards open a local draw-one Klondike Solitaire game. It has no rewards, persistence, item consumption, or server-side state.
-- Cigarette Cartons unpack into ten full packs. Cigarettes can be moved individually into and out of supported packs. Cigarettes and cannabis joints have distinct risks and possible pain-relief effects; see [Medicine Skill and Advanced Care](MedicineSkill#smoking).
+- Cigarette Cartons unpack into five full packs. Cigarettes can be moved individually into and out of supported packs. Cigarettes and cannabis joints have distinct risks and possible pain-relief effects; see [Medicine Skill and Advanced Care](MedicineSkill#smoking).
 
 ## DayZ Expansion
 

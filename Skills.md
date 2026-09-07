@@ -69,13 +69,13 @@ See [Hunting and Butchering](HuntingSkill), [Fishing](FishingSkill), [Trapping](
 
 ## Medicine
 
-Gain Medicine experience by treating deep wounds and fractures and by performing surgery. Suitable medical books also provide experience.
+Gain Medicine experience by treating deep wounds and fractures, completing blood collection and blood or saline IV treatment, and performing surgery. Suitable medical books also provide experience.
 
 All Medicine perk ranks above I require Technical: Biology. Rank II requires Biology I, and rank III requires Biology II. Pharmaceuticals also requires Chemistry I for rank II and Chemistry II for rank III.
 
 | Perk | What it does |
 | --- | --- |
-| **First Aid** | Speeds up deep-wound bandaging and fracture stabilization and improves CPR recovery. |
+| **First Aid** | Speeds up deep-wound bandaging and fracture stabilization, improves CPR recovery, and raises blood collection and IV placement success from 40% untrained to 60%/80%/100%. |
 | **Clinical Examination** | Allows you to examine another player. Rank II provides more detailed vital information. A stethoscope makes examinations faster and more precise. |
 | **Trauma Assessment** | Adds fractures and deep wounds to examination reports, then adds retained projectiles and internal bleeding. |
 | **Pain Assessment** | Adds pain severity and location to examination reports, then adds body-area detail and warnings when medication may be masking pain. |

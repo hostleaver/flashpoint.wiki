@@ -6,13 +6,17 @@ Place the target on the ground, remove all attachments, and empty its cargo, amm
 
 The results below are the maximum recovery from a Pristine item. Damage reduces recovery, while a higher Technical level improves recovery, action speed, and tool wear. Actual returns can vary slightly. Each completed Scrap action awards 1 Technical experience. The separate **Salvage Car Door** action also awards 1 Technical experience.
 
+Ruined targets are still eligible for Scrap when their other requirements are met. Their recovery is reduced and may produce no usable materials. The held tool must be non-ruined.
+
 
 ## Electronics and Communications
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
-| Personal Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
-| Field Transceiver | Screwdriver or Pliers | None | Metal Scrap x20<br>Cabling x3<br>Mechanical Components x3<br>Circuit Boards x1<br>Electronic Control Unit x1 |
+| Laptop | Screwdriver | Computers II | High-End RAM Stick x1<br>Circuit Boards x2<br>Plastic Parts x4<br>Mechanical Components x2 |
+| Camera | Screwdriver | None | Circuit Boards x1<br>Plastic Parts x2<br>Mechanical Components x2 |
+| Personal Radio | Screwdriver or Pliers | Electronics I | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
+| Field Transceiver | Screwdriver or Pliers | Electronics I | Metal Scrap x20<br>Cabling x3<br>Mechanical Components x3<br>Circuit Boards x1<br>Electronic Control Unit x1 |
 | Tape Recorder (all variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2 |
 | Earphones (both variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2 |
 | Commercial Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>Circuit Boards x1<br>Mechanical Components x3 |
@@ -23,10 +27,10 @@ The results below are the maximum recovery from a Pristine item. Damage reduces 
 | Spotlight | Screwdriver or Pliers | None | Cabling x2<br>Metal Scrap x20<br>Mechanical Components x4 |
 | GPS Receiver | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
 | Rangefinder | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2<br>Circuit Boards x1 |
-| Night Vision Goggles | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x2<br>Tarsier Optical Module x1 |
-| Tactical Navigation Unit (all variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Circuit Boards x1<br>High-End CPU x1<br>High-End RAM Stick x1 |
-| Tactical Satellite Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>High-End CPU x1<br>Circuit Boards x1 |
-| Code Lock | Screwdriver or Pliers | None | Circuit Boards x1<br>Plastic Parts x2<br>Mechanical Components x2 |
+| Night Vision Goggles | Screwdriver or Pliers | Electronics II | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x2<br>Tarsier Optical Module x1 |
+| Tactical Navigation Unit (all variants) | Screwdriver or Pliers | Computers II | Plastic Scrap x10<br>Circuit Boards x1<br>High-End CPU x1<br>High-End RAM Stick x1 |
+| Tactical Satellite Radio | Screwdriver or Pliers | Electronics II | Plastic Scrap x10<br>High-End CPU x1<br>Circuit Boards x1 |
+| Code Lock | Screwdriver or Pliers | None | Circuit Boards x2<br>Plastic Parts x2<br>Mechanical Components x2 |
 
 
 ## General Equipment
@@ -88,7 +92,7 @@ The results below are the maximum recovery from a Pristine item. Damage reduces 
 | --- | --- | --- | --- |
 | Electronic Control Unit | Screwdriver or Pliers | None | Plastic Parts x5<br>Circuit Boards x1<br>Cabling x5 |
 | Cable Reel | Pliers or Screwdriver | None | Cabling x10<br>Plastic Parts x2<br>Mechanical Components x2 |
-| Battery Charger | Screwdriver or Pliers | None | Plastic Parts x10<br>Mechanical Components x5<br>Cabling x10<br>Electronic Control Unit x1 |
+| Battery Charger | Screwdriver or Pliers | Electronics I | Plastic Parts x10<br>Mechanical Components x5<br>Cabling x10<br>Electronic Control Unit x1 |
 | Power Generator | Wrench or Screwdriver | None | Motor x1<br>Electronic Control Unit x1<br>Mechanical Components x5 |
 | Car Battery | Wrench or Pliers | None | Plastic Parts x5<br>Mineral Residue x10 |
 | Truck Battery | Wrench or Pliers | None | Plastic Parts x10<br>Mineral Residue x20 |
@@ -105,16 +109,16 @@ The results below are the maximum recovery from a Pristine item. Damage reduces 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
 | Vice | Wrench or Pliers | None | Metal Scrap x10<br>Mechanical Components x7<br>Rubber Stock x2 |
-| Soldering Station | Screwdriver or Pliers | None | Mechanical Components x2<br>Plastic Parts x2<br>Circuit Boards x1<br>Cabling x5 |
+| Soldering Station | Screwdriver or Pliers | None | Mechanical Components x2<br>Plastic Parts x2<br>Circuit Boards x3<br>Cabling x5 |
 | Sewing Machine | Screwdriver or Pliers | None | Motor x1<br>Plastic Parts x5 |
-| Welding Station | Wrench or Screwdriver | None | Metal Plate x4<br>Electronic Control Unit x1<br>Cabling x5 |
+| Welding Station | Wrench or Screwdriver | Electronics I | Metal Plate x4<br>Electronic Control Unit x1<br>Cabling x5 |
 | Grinder | Wrench or Screwdriver | None | Motor x1<br>Mechanical Components x10 |
 | Drill Press | Wrench or Screwdriver | None | Motor x1<br>Metal Scrap x10<br>Mechanical Components x10 |
 | Table Saw | Wrench or Screwdriver | None | Furniture Components x1<br>Motor x1<br>Metal Plate x5 |
 | Saw Blade | Hacksaw | None | Metal Plate x1 |
 | Ammunition Cleaner | Screwdriver or Pliers | None | Motor x1<br>Electronic Control Unit x1<br>Plastic Parts x10 |
 | Vehicle Car Lift | Wrench or Screwdriver | None | Metal Plate x20<br>Motor x2<br>Mechanical Components x25<br>Electronic Control Unit x1 |
-| Vehicle Diagnostic Notebook | Screwdriver or Pliers | None | Plastic Parts x10<br>Circuit Boards x2<br>High-End CPU x1<br>High-End RAM Stick x2 |
+| Vehicle Diagnostic Notebook | Screwdriver | Computers II | Plastic Parts x10<br>Circuit Boards x2<br>High-End CPU x1<br>High-End RAM Stick x2 |
 | Furniture Components | Screwdriver or Crowbar | None | Wooden Planks x2<br>Mechanical Components x2<br>Plastic Parts x2<br>Nails x10 |
 | Motor | Wrench or Screwdriver | None | Mechanical Components x6<br>Cabling x10<br>Rubber Stock x5 |
 | Cement Mixer | Wrench or Screwdriver | None | Metal Plate x4<br>Metal Bar x1<br>Motor x1<br>Mechanical Components x5 |
@@ -129,12 +133,13 @@ The results below are the maximum recovery from a Pristine item. Damage reduces 
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
+| HE Payload | Screwdriver | Demolitions II | Blasting Compound x25<br>Metal Scrap x5<br>Mechanical Components x1 |
 | F1 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
 | M67 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
 | RGD-5 Grenade | Screwdriver | Demolitions I | Metal Scrap x10<br>Mechanical Components x1<br>Blasting Compound x10 |
 | Plastic Explosive | Screwdriver | Demolitions I | Blasting Compound x30<br>Chemical Reagents x5 |
 | Land Mine | Screwdriver | Demolitions I | Metal Scrap x25<br>Mechanical Components x1<br>Blasting Compound x15 |
-| Claymore Mine | Screwdriver | Demolitions I | Metal Scrap x20<br>Mechanical Components x2<br>Blasting Compound x30<br>Chemical Reagents x5 |
+| Claymore Mine | Screwdriver | Demolitions I | Mechanical Components x2<br>Blasting Compound x30<br>Chemical Reagents x5<br>Tarp x1<br>Remote Detonator Receiver x1 |
 
 
 ## Tools
@@ -189,5 +194,5 @@ The results below are the maximum recovery from a Pristine item. Damage reduces 
 
 Some wheels, inner tubes, wrecks, car doors, clothing, containers, and ammunition use separate actions or Workshop recipes. See [Custom Crafting and Interactions](CustomCrafting#materials--salvage) for those routes.
 
-Ordinary cartridge teardown uses Pliers. The existing 40 mm ammunition teardown instead uses a separate Screwdriver **Break Down** action; neither route is part of the generic Scrap table above.
+Full stacks of supported cartridges can be pulled apart with Pliers and Gunsmithing I. Single 40 mm HE/smoke rounds use a Screwdriver and Demolitions II. See [Ammunition Teardown](AmmoDismantling) for supported rounds and fixed recovery amounts.
 

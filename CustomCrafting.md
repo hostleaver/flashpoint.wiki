@@ -11,6 +11,18 @@ Some interactions require the tool or target item to be in your hands, nearby, p
 Outdoorsman recipes, perk requirements, and no-perk wilderness actions are collected separately in [Field Crafting and Wilderness Survival](FieldCrafting).
 
 
+## IDAP Supplies
+
+Hold an **IDAP Supplies** box and choose **Sort into Workshop Supplies**. After 2 seconds, the shipment is consumed and a Workshop Supplies box with **50 charges** is placed at your feet. No tool, perk, or existing Workshop Supplies are required. The new box retains the shipment's condition; ruined shipments cannot be converted.
+
+This replaces the old random-loot opening. Keep the shipment intact if you intend to sell or deliver it.
+
+## Remote Detonation Units
+
+Combine one non-ruined **Remote Detonation Trigger** with one non-ruined, loose **Remote Detonation Receiver** and select **Pair Detonation Unit**. This requires **Electronics I** (labelled **Electrical Engineering I** in the Workshop), takes 10 seconds, and consumes both parts to produce one complete **Remote Detonation Unit**. The result inherits their average condition. The trigger must be unpaired; attached receivers cannot be used. No tool, Workshop, power, or Workshop Supplies are required.
+
+Both halves can be manufactured separately at the Workshop under **Industrial > Electrical**, requiring Electronics II / Electrical Engineering II and a Soldering Station. There is no Workshop recipe for the complete unit.
+
 ## Repair Kits & Maintenance
 
 The five common repair kits are manufactured at a Workshop under **Supplies > Repair Kits**. In the field, the common kits and the EOD Toolkit can be restocked by combining a non-full kit with the listed material to restore 10 quantity:
@@ -26,7 +38,7 @@ The five common repair kits are manufactured at a Workshop under **Supplies > Re
 
 The kit must have room for the entire 10-point refill.
 
-Sharpening Stone = Stone Knife + Stone Knife — requires **Fieldcraft I**
+Sharpening Stone = Stone Knife + Stone Knife â€” requires **Fieldcraft I**
 
 Repaired Magazine = worn magazine + Screwdriver/Utility Knife
 
@@ -179,7 +191,7 @@ Lockpick = Pliers + Metal Wire/Hook
 
 Lockpick = Knife*/Screwdriver/Bayonet + Metal Wire/Hook
 
-Code Lock = Workshop: Circuit Board x1 + Plastic Parts x5 + Mechanical Components x5
+Code Lock = Workshop: Circuit Boards x2 + Plastic Parts x5 + Mechanical Components x5
 
 Water Warning Sign Kit = Metal Plates x2 + Spray Paint
 
@@ -293,7 +305,7 @@ Pelts x6 = Knife*/Bayonet + Bear Pelt
 
 **Skinning III** also unlocks `Dress Pelt`: combine a Worn supported pelt with Pelts x2 to restore the pelt to Pristine condition.
 
-Tanned Leather x1 = Pelts x2 + Lard (50) — requires **Fieldcraft I**
+Tanned Leather x1 = Pelts x2 + Lard (50) â€” requires **Fieldcraft I**
 
 
 ## Food & Cooking
@@ -361,6 +373,43 @@ Raised Foxhole = Shovel/Field Shovel + Foxhole
 Assault Backpack = empty Go Bag
 
 
+## Tabletop Games
+
+### Dice and Playing Cards
+
+All dice-making routes produce the same **Dice** item:
+
+| Route | Materials | Requirement |
+| --- | --- | --- |
+| Hand crafting | Bones x2 + supported knife; consumes both bones and wears the knife | Fieldcraft II |
+| Workshop | Plastic Parts x1 | Vice; no perk |
+| 3D printer | Yellow Filament 2%; 20 seconds | Built-in recipe; no USB |
+
+The hand recipe accepts Kitchen, Steak, Hunting, Combat, Kukri, Fange, Stone, and Bone Knives, plus AK, M9A1, Mosin, and SKS Bayonets. Both ingredients must be non-ruined.
+
+**Playing Cards** are printed at the Workshop from **Paper x20 + Chemical Reagents x5**, requiring **Computers I** and both **Laptop and Printer** attachments. This printing recipe does not consume Workshop Supplies.
+
+### Chess Sets and Replacement Parts
+
+Craft chess equipment under **Supplies > Leisure** at the Workshop. The complete set, replacement board, and individual pieces all require **Fabrication III**, a **Drill Press**, and a **Grinder**.
+
+| Output | Materials |
+| --- | --- |
+| Chess Set | Planks x3 + Chemical Reagents x12 + Mechanical Components x2 |
+| Chessboard without pieces | Planks x2 + Chemical Reagents x5 + Mechanical Components x2 |
+| One chess piece | Firewood x1 + Chemical Reagents x1 |
+
+Choose Pawn, Rook, Knight, Bishop, Queen, or King, then select the white or black variant. Making a complete set together is more economical than making every part separately. Boards and pieces cannot be crafted by hand. Workshop dice and chess recipes also consume the usual one Workshop Supplies charge; see [Workshop Recipes](WorkshopRecipes#leisure) for times and power costs.
+
+### Packing and Unpacking
+
+Hold a **Chess Set** and select **Unpack Chess Set** to place a playable board with all 32 pieces in its storage. To pack it again, return every piece to the board's storage, remove all pieces from the playing squares, hold the board, and select **Pack Chess Set**.
+
+Each colour must contain **8 pawns, 2 rooks, 2 knights, 2 bishops, 1 queen, and 1 king**. Missing pieces, extra pieces, incorrect duplicates, or a ruined board/piece prevent packing. Static public chessboards cannot be packed.
+
+Packing and unpacking require **no tools or perks**. They preserve the board's and pieces' condition, including across a server restart while packed. Traders and Creature Comforts accept the **packed complete Chess Set**; a bare board does not qualify.
+
+
 ## Books, Tarps & Cigarettes
 
 Tarp = empty Burlap Sack + cutting tool
@@ -369,7 +418,7 @@ Rebound Skillbook = Damaged/Badly Damaged skillbook + Generic Book
 
 Generic Book = skillbook + Rope
 
-Cigarettes can be transferred individually between loose cigarette stacks and supported cigarette packs. Unpacking a Cigarette Carton creates ten full packs plus discarded paper.
+Cigarettes can be transferred individually between loose cigarette stacks and supported cigarette packs. Unpacking a Cigarette Carton creates five full packs plus discarded paper.
 
 
 *A good knife is required, such as a hunting, combat or utility knife or AK or M16 bayonet. You won't be able to craft these with a kitchen or steak knife.

@@ -2,9 +2,11 @@
 
 This is the complete initial-release Workshop catalogue. The live Workshop menu remains the final authority if a recipe changes between documentation updates.
 
-Every completed craft consumes **Workshop Supplies x1**, including each craft in a batch. The Map and Blank Paperwork recipes that use both a Printer and Laptop are the only exceptions. Output and ingredient quantities are uses, rounds, stack quantity, or separate items as appropriate.
+Every completed craft consumes **Workshop Supplies x1**, including each craft in a batch. Printing recipes that require both a Printer and Laptop (Map, Blank Paperwork, and Playing Cards), and crafting Workshop Supplies themselves, are exempt. Output and ingredient quantities are uses, rounds, stack quantity, or separate items as appropriate.
 
 Map is currently listed in both the Navigation and Documents sections of the Workshop menu.
+
+Leisure recipes cover Dice, Playing Cards, Chess Sets, and replacement chessboards and pieces. See [Tabletop Games](CustomCrafting#tabletop-games) for the other dice-making routes and packing a complete chess set.
 
 Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, storage, power, module progression, and cooperative crafting.
 
@@ -15,24 +17,25 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| Bandage Dressing x4 | Cloth x2<br>Disinfectant Alcohol x8 | Pharmaceuticals I | None | 20 sec | 0 |
-| Packing Bandage x8 | Bandage Dressing x8<br>Medicinal Extract x8<br>Mineral Salts x8 | Pharmaceuticals II | None | 45 sec | 0 |
-| Activated Charcoal x20 | Charcoal x1<br>Chemical Reagents x20 | Pharmaceuticals I | None | 25 sec | 0 |
-| Vitamin Syrup x50 | Medicinal Extract x10<br>Mineral Salts x10<br>Vegetable Seeds x20 or Zucchini Seeds x20 or Pepper Seeds x20 or Tomato Seeds x20 | Pharmaceuticals I | None | 35 sec | 0 |
-| Antibiotics x20 | Microbial Culture x100<br>Chemical Reagents x20 | Pharmaceuticals II | None | 45 sec | 0 |
-| Painkillers x20 | Medicinal Extract x10<br>Chemical Reagents x20 | Pharmaceuticals II | None | 35 sec | 0 |
-| Hemostatic Tablets x20 | Medicinal Extract x10<br>Mineral Salts x10 | Pharmaceuticals II | None | 35 sec | 0 |
-| Chelating Tablets x20 | Chemical Reagents x20<br>Mineral Salts x10 | Pharmaceuticals II | None | 40 sec | 0 |
-| Diagnostic Test Kit x1 | Chemical Reagents x2<br>Microbial Culture x20 | Pharmaceuticals I | None | 30 sec | 0 |
-| Heat Pack (full) | Mineral Salts x10<br>Chemical Reagents x5 | Chemistry I | None | 20 sec | 0 |
-| Cold Pack (full) | Mineral Salts x15<br>Chemical Reagents x5 | Chemistry I | None | 20 sec | 0 |
-| Epinephrine Auto-Injector x1 | Empty Auto-Injector x1<br>Chemical Reagents x3<br>Mineral Salts x3 | Pharmaceuticals II | None | 45 sec | 0 |
-| Antivenom Injector x1 | Empty Auto-Injector x1<br>Microbial Culture x100<br>Medicinal Extract x10 | Pharmaceuticals III | None | 1 min | 0 |
-| Morphine Auto-Injector x1 | Empty Auto-Injector x1<br>Medicinal Extract x3<br>Chemical Reagents x3 | Pharmaceuticals III | None | 1 min | 0 |
-| Anti-Chem Injector x1 | Empty Auto-Injector x1<br>Microbial Culture x50<br>Chemical Reagents x5 | Pharmaceuticals III | None | 1 min | 0 |
-| Iodine Tincture (full) | Disinfectant Alcohol x100<br>Mineral Salts x20<br>Chemical Reagents x5 | Pharmaceuticals I | None | 30 sec | 0 |
-| Disinfectant Spray (full) | Disinfectant Alcohol x80<br>Chemical Reagents x20 | Chemistry I | None | 30 sec | 0 |
-| Empty Auto-Injector x1 | Plastic Parts x2<br>Mechanical Components x1<br>Disinfectant Alcohol x5 | Pharmaceuticals I | Drill Press | 10 sec | 20 |
+| Bandage Dressing x4 | Cloth x2<br>Disinfectant Alcohol x8 | Pharmaceuticals I | Sewing Machine | 20 sec | 10 |
+| Packing Bandage x8 | Bandage Dressing x8<br>Medicinal Extract x8<br>Mineral Salts x8 | Pharmaceuticals II | Drill Press | 45 sec | 20 |
+| Activated Charcoal x20 | Charcoal x1<br>Chemical Reagents x20 | Pharmaceuticals I | Drill Press | 25 sec | 20 |
+| Vitamin Syrup x50 | Medicinal Extract x10<br>Mineral Salts x10<br>Vegetable Seeds x20 or Zucchini Seeds x20 or Pepper Seeds x20 or Tomato Seeds x20 | Pharmaceuticals I | Drill Press | 35 sec | 20 |
+| Antibiotics x20 | Microbial Culture x100<br>Chemical Reagents x20 | Pharmaceuticals III | Drill Press | 45 sec | 20 |
+| Painkillers x20 | Medicinal Extract x10<br>Chemical Reagents x20 | Pharmaceuticals II | Drill Press | 35 sec | 20 |
+| Hemostatic Tablets x20 | Medicinal Extract x10<br>Mineral Salts x10 | Pharmaceuticals II | Drill Press | 35 sec | 20 |
+| Chelating Tablets x20 | Chemical Reagents x20<br>Mineral Salts x10 | Pharmaceuticals II | Drill Press | 40 sec | 20 |
+| Diagnostic Test Kit x1 | Chemical Reagents x2<br>Microbial Culture x20 | Pharmaceuticals II | Drill Press | 30 sec | 20 |
+| Heat Pack (full) | Mineral Salts x10<br>Chemical Reagents x5 | Chemistry I | Drill Press | 20 sec | 20 |
+| Cold Pack (full) | Mineral Salts x15<br>Chemical Reagents x5 | Chemistry I | Drill Press | 20 sec | 20 |
+| Epinephrine Auto-Injector x1 | Empty Auto-Injector x1<br>Chemical Reagents x3<br>Mineral Salts x3 | Pharmaceuticals II | Drill Press | 45 sec | 20 |
+| Antivenom Injector x1 | Empty Auto-Injector x1<br>Microbial Culture x100<br>Medicinal Extract x10 | Pharmaceuticals III | Drill Press | 1 min | 20 |
+| Morphine Auto-Injector x1 | Empty Auto-Injector x1<br>Medicinal Extract x3<br>Chemical Reagents x3 | Pharmaceuticals III | Drill Press | 1 min | 20 |
+| Anti-Chem Injector x1 | Empty Auto-Injector x1<br>Microbial Culture x50<br>Chemical Reagents x5 | Pharmaceuticals III | Drill Press | 1 min | 20 |
+| Iodine Tincture (full) | Disinfectant Alcohol x100<br>Mineral Salts x20<br>Chemical Reagents x5 | Pharmaceuticals I | Drill Press | 30 sec | 20 |
+| Disinfectant Spray (full) | Disinfectant Alcohol x80<br>Chemical Reagents x20 | Chemistry I | Drill Press | 30 sec | 20 |
+| Empty Auto-Injector x1 | Plastic Parts x2<br>Mechanical Components x1<br>Disinfectant Alcohol x5 | Fabrication I | Drill Press | 10 sec | 20 |
+| First Aid Kit x1 | Tarp x2<br>Cloth x2<br>Mechanical Components x1 | Fabrication I | Sewing Machine | 45 sec | 10 |
 
 ### Repair Kits
 
@@ -41,7 +44,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Weapon Cleaning Kit x100 | Lumber x1<br>Mechanical Components x20<br>Chemical Reagents x10<br>Rags x6 | Gunsmithing I | Vice | 1 min | 0 |
 | Sewing Kit x100 | Cloth x2<br>Mechanical Components x10<br>Plastic Parts x10 | Fabrication I | Sewing Machine | 45 sec | 10 |
 | Leather Sewing Kit x100 | Tanned Leather x20<br>Mechanical Components x10 | Fabrication II | Sewing Machine | 1 min | 10 |
-| Electronic Repair Kit x100 | Cabling x10<br>Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x2 | Electrical Engineering I | Soldering Station | 1 min 15 sec | 20 |
+| Electronic Repair Kit x100 | Cabling x10<br>Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x3 | Electrical Engineering I | Soldering Station | 1 min 15 sec | 20 |
 | Tire Repair Kit x100 | Rubber Stock x80<br>Plastic Parts x10<br>Mechanical Components x10 | Mechanics I | Vice | 1 min 15 sec | 0 |
 
 ### Apparel
@@ -51,6 +54,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | T-Shirt x1 (choice of 6 colors) | Cloth x2<br>Colored variants also require Chemical Reagents x1 | None | Sewing Machine | 15 sec | 10 |
 | Raincoat x1 | Fabric x2<br>Rubber Stock x20<br>Chemical Reagents x3 | Fabrication II<br>Chemistry I | Sewing Machine | 1 min | 10 |
 | Wellies x1 | Fabric x1<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication II<br>Chemistry I | Vice<br>Sewing Machine | 1 min | 10 |
+| Reinforced Pouch x1 | First Aid Kit (empty) x1<br>Tarp x1<br>Mechanical Components x2 | Fabrication II | Sewing Machine | 1 min | 10 |
 
 ### NBC
 
@@ -96,6 +100,21 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Map x1 | Paper x4 | Computers I | Printer<br>Laptop | 5 sec | 15 |
 | Blank Paperwork x1 | Paper x1 | Computers I | Printer<br>Laptop | 5 sec | 15 |
 
+### Leisure
+
+| Output | Ingredients | Required skills | Modules | Time | Power |
+| --- | --- | --- | --- | ---: | ---: |
+| Dice x1 | Plastic Parts x1 | None | Vice | 20 sec | 0 |
+| Playing Cards x1 | Paper x20<br>Chemical Reagents x5 | Computers I | Laptop<br>Printer | 30 sec | 15 |
+| Chess Set x1 | Planks x3<br>Chemical Reagents x12<br>Mechanical Components x2 | Fabrication III | Drill Press<br>Grinder | 2 min | 100 |
+| Chessboard x1 | Planks x2<br>Chemical Reagents x5<br>Mechanical Components x2 | Fabrication III | Drill Press<br>Grinder | 1 min | 50 |
+| Chess Pawn x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess Rook x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess Knight x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess Bishop x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess Queen x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess King x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+
 
 ## Industrial
 
@@ -117,11 +136,11 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| Mechanical Components x5 | Metal Scrap x50<br>Chemical Reagents x10 | Fabrication II | None | 30 sec | 0 |
+| Mechanical Components x5 | Metal Scrap x50<br>Chemical Reagents x10 | Fabrication II | Drill Press<br>Grinder | 30 sec | 50 |
 | Electronic Control Unit x1 | Plastic Parts x10<br>Circuit Boards x2<br>Cabling x10 | Electrical Engineering II | Soldering Station | 1 min | 10 |
 | Motor x1 | Mechanical Components x12<br>Cabling x20<br>Rubber Stock x10 | Mechanics II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min 30 sec | 20 |
 | Saw Blade x1 | Metal Plate x1<br>Chemical Reagents x2 | Fabrication II | Grinder<br>Drill Press | 45 sec | 50 |
-| Furniture Components x1 | Wooden Planks x5<br>Mechanical Components x4<br>Plastic Parts x5<br>Nails x20 | Fabrication II | None | 45 sec | 0 |
+| Furniture Components x1 | Wooden Planks x5<br>Mechanical Components x4<br>Plastic Parts x5<br>Nails x20 | Fabrication II | Vice<br>Grinder | 45 sec | 30 |
 | Plastic Parts x5 | Plastic Scrap x50<br>Chemical Reagents x5 | Fabrication II | Vice<br>Grinder | 1 min | 30 |
 | Pressurised Tank x1 | Metal Plate x2<br>Mechanical Components x5<br>Rubber Stock x10 | Fabrication II | Vice<br>Welding Station | 1 min 30 sec | 200 |
 
@@ -130,12 +149,14 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Cable Reel x1 | Cabling x20<br>Plastic Parts x4<br>Mechanical Components x4 | Electrical Engineering I | Soldering Station | 30 sec | 10 |
-| Vehicle Diagnostic Notebook x1 | Plastic Parts x20<br>Circuit Boards x3<br>High-End CPU x1<br>High-End RAM Stick x2 | Electrical Engineering III<br>Computers III | Vice<br>Soldering Station | 2 min | 20 |
+| Vehicle Diagnostic Notebook x1 | Plastic Parts x20<br>Circuit Boards x5<br>High-End CPU x1<br>High-End RAM Stick x2 | Electrical Engineering III<br>Computers III | Vice<br>Soldering Station | 2 min | 20 |
 | 9V Battery (empty) | Plastic Parts x2<br>Chemical Reagents x5<br>Mineral Residue x3 | Fabrication I<br>Electrical Engineering I<br>Chemistry I | Vice<br>Soldering Station | 45 sec | 10 |
 | Battery Charger x1 | Plastic Parts x20<br>Mechanical Components x10<br>Cabling x20<br>Electronic Control Unit x1 | Fabrication II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
-| Code Lock x1 | Circuit Board x1<br>Plastic Parts x5<br>Mechanical Components x5 | Fabrication II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min | 10 |
+| Code Lock x1 | Circuit Boards x2<br>Plastic Parts x5<br>Mechanical Components x5 | Fabrication II<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min | 10 |
 | Cultivation Grow Light x1 | Plastic Parts x10<br>Cabling x10<br>Mechanical Components x4<br>H7 Headlight Bulbs x3 | Fabrication III<br>Electrical Engineering II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
 | Power Generator x1 | Motor x1<br>Electronic Control Unit x1<br>Mechanical Components x10 | Fabrication II<br>Mechanics II<br>Electrical Engineering II | Welding Station<br>Soldering Station | 2 min | 220 |
+| Remote Detonation Receiver x1 | Circuit Boards x1<br>Cabling x2<br>Plastic Parts x2<br>Mechanical Components x1<br>9V Battery x1<br>9V Battery may have any charge, including empty; the whole battery is consumed | Electrical Engineering II | Soldering Station | 45 sec | 10 |
+| Remote Detonation Trigger x1 | Circuit Boards x1<br>Cabling x2<br>Plastic Parts x2<br>Mechanical Components x1<br>9V Battery x1<br>9V Battery may have any charge, including empty; the whole battery is consumed | Electrical Engineering II | Soldering Station | 45 sec | 10 |
 
 ### Machinery
 
@@ -153,7 +174,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Vice x1 | Metal Bar x1<br>Mechanical Components x15<br>Rubber Stock x5 | Fabrication II | None | 45 sec | 0 |
-| Soldering Station x1 | Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x1<br>Cabling x10 | Electrical Engineering II | Vice | 1 min | 0 |
+| Soldering Station x1 | Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x3<br>Cabling x10 | Electrical Engineering II | Vice | 1 min | 0 |
 | Sewing Machine x1 | Motor x1<br>Plastic Parts x10 | Fabrication III<br>Mechanics II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
 | Welding Station x1 | Metal Plate x8<br>Electronic Control Unit x1<br>Cabling x10<br>Blowtorch x1 | Fabrication II<br>Electrical Engineering III | Vice<br>Soldering Station | 1 min 30 sec | 20 |
 | Grinder x1 | Motor x1<br>Mechanical Components x20 | Fabrication II<br>Mechanics II | Vice<br>Welding Station | 1 min 30 sec | 200 |
@@ -206,24 +227,24 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| Wall Shelf x1 (choice of wood or plastic) | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
-| Room Divider x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Modern Wardrobe x1 (choice of 3 colors) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Wooden Chair x1 | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
-| Wooden Table x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Antique Dresser x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Bed x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Large Drawer Cabinet x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Bookshelf x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Dining Chair x1 | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
-| Dining Table x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Decorative Room Divider x1 (choice of 7 designs) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Side Table x1 (choice of 2 finishes) | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
-| Sofa x1 (choice of fabric, brown leather, or black leather) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Victorian Table x1 (choice of 2 finishes) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Wooden Wardrobe x1 | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Large Wooden Shelf x1 (choice of 2 finishes) | Furniture Components x2 | Fabrication II | None | 30 sec | 0 |
-| Small Wooden Shelf x1 | Furniture Components x1 | Fabrication I | None | 30 sec | 0 |
+| Wall Shelf x1 (choice of wood or plastic) | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
+| Room Divider x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Modern Wardrobe x1 (choice of 3 colors) | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Wooden Chair x1 | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
+| Wooden Table x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Antique Dresser x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Bed x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Large Drawer Cabinet x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Bookshelf x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Dining Chair x1 | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
+| Dining Table x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Decorative Room Divider x1 (choice of 7 designs) | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Side Table x1 (choice of 2 finishes) | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
+| Sofa x1 (choice of fabric, brown leather, or black leather) | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Victorian Table x1 (choice of 2 finishes) | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Wooden Wardrobe x1 | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Large Wooden Shelf x1 (choice of 2 finishes) | Furniture Components x2 | Fabrication II | Vice<br>Grinder | 30 sec | 30 |
+| Small Wooden Shelf x1 | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
 | Party Tent x1 (choice of brown, green, blue, Lunapark, or medical) | Fabric x12<br>Metal Bar x8<br>Cooking Tripod x2<br>Rope x4<br>Green and Blue also require Chemical Reagents x10; Lunapark and Medical require Chemical Reagents x20 | Fabrication III | Vice<br>Sewing Machine | 2 min | 20 |
 
 
@@ -233,31 +254,31 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| .22 LR Rounds x10 | Pistol Casings x10<br>Propellant Powder x3<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| .380 ACP Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| 9x19mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| 9x19mm AP Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x2 | Gunsmithing II | None | 10 sec | 0 |
-| .45 ACP Rounds x8 | Pistol Casings x8<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| .357 Magnum Rounds x5 | Pistol Casings x5<br>Propellant Powder x7<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 4.6x30mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x7<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| 5.7x28mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x7<br>Mechanical Components x1 | Gunsmithing I | None | 10 sec | 0 |
-| 5.45x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 5.45x39mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | None | 10 sec | 0 |
-| 5.56x45mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 5.56x45mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | None | 10 sec | 0 |
-| 7.62x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 7.62x39mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | None | 10 sec | 0 |
-| 9x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 9x39mm AP Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x4 | Gunsmithing II | None | 10 sec | 0 |
-| .308 Winchester Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3 | Gunsmithing II | None | 10 sec | 0 |
-| .308 Winchester Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3<br>Chemical Reagents x2 | Gunsmithing II | None | 10 sec | 0 |
-| 7.62x54mmR Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3 | Gunsmithing II | None | 10 sec | 0 |
-| 7.62x54mmR Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3<br>Chemical Reagents x2 | Gunsmithing II | None | 10 sec | 0 |
-| 12ga Buckshot Shells x10 | Shell Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | None | 10 sec | 0 |
-| 12ga Slug Shells x10 | Shell Casings x10<br>Propellant Powder x10<br>Mechanical Components x3 | Gunsmithing I | None | 10 sec | 0 |
-| .338 Lapua Magnum Rounds x8 | Heavy Casings x8<br>Propellant Powder x24<br>Mechanical Components x4 | Gunsmithing II | None | 10 sec | 0 |
-| 20mm Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4 | Gunsmithing II<br>Fabrication I | None | 10 sec | 0 |
-| 20mm HE Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4<br>Blasting Compound x30 | Gunsmithing II<br>Fabrication I<br>Demolitions II | None | 10 sec | 0 |
+| .22 LR Rounds x10 | Pistol Casings x10<br>Propellant Powder x3<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| .380 ACP Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 9x19mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 9x19mm AP Rounds x10 | Pistol Casings x10<br>Propellant Powder x4<br>Mechanical Components x2 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| .45 ACP Rounds x8 | Pistol Casings x8<br>Propellant Powder x4<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| .357 Magnum Rounds x5 | Pistol Casings x5<br>Propellant Powder x7<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 4.6x30mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x7<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 5.7x28mm Rounds x10 | Pistol Casings x10<br>Propellant Powder x7<br>Mechanical Components x1 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 5.45x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 5.45x39mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 5.56x45mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 5.56x45mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 7.62x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 7.62x39mm Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2<br>Chemical Reagents x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 9x39mm Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 9x39mm AP Rounds x10 | Rifle Casings x10<br>Propellant Powder x10<br>Mechanical Components x4 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| .308 Winchester Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| .308 Winchester Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3<br>Chemical Reagents x2 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| 7.62x54mmR Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| 7.62x54mmR Tracer Rounds x10 | Rifle Casings x10<br>Propellant Powder x20<br>Mechanical Components x3<br>Chemical Reagents x2 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| 12ga Buckshot Shells x10 | Shell Casings x10<br>Propellant Powder x10<br>Mechanical Components x2 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| 12ga Slug Shells x10 | Shell Casings x10<br>Propellant Powder x10<br>Mechanical Components x3 | Gunsmithing I | Drill Press | 10 sec | 20 |
+| .338 Lapua Magnum Rounds x8 | Heavy Casings x8<br>Propellant Powder x24<br>Mechanical Components x4 | Gunsmithing II | Drill Press | 10 sec | 20 |
+| 20mm Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4 | Gunsmithing II<br>Fabrication I | Drill Press | 10 sec | 20 |
+| 20mm HE Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4<br>Blasting Compound x30 | Gunsmithing II<br>Fabrication I<br>Demolitions II | Drill Press | 10 sec | 20 |
 
 ### Firearms
 
@@ -267,7 +288,7 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | MK II Magazine (empty) | Mechanical Components x1<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
 | Bastard SMG x1 (choice of .380 ACP, 9x19mm, or .45 ACP) | Metal Bar x1<br>Mechanical Components x3<br>Plastic Parts x2 | Gunsmithing I<br>Fabrication I | Vice<br>Grinder<br>Drill Press | 1 min 15 sec | 100 |
 | Bastard SMG Magazine (empty) (choice of .380 ACP x25 or x15, 9x19mm x20, or .45 ACP x15) | Metal Scrap x5<br>25- and 20-round variants also require Mechanical Components x2; 15-round variants require Mechanical Components x1 | Gunsmithing I | Vice | 30 sec | 0 |
-| Bastard x1 | Bastard SMG x1 or Bastard SMG (9x19mm) x1 or Bastard SMG (.45 ACP) x1<br>Metal Bar x1<br>Mechanical Components x2 | Gunsmithing II<br>Fabrication II | Vice<br>Grinder<br>Drill Press | 1 min 30 sec | 100 |
+| Bastard x1 | Bastard SMG x1 or Bastard SMG (9x19mm) x1 or Bastard SMG (.45 ACP) x1<br>Metal Bar x1<br>Mechanical Components x2<br>Vaiga Lightweight Buttstock x1 | Gunsmithing II<br>Fabrication II | Vice<br>Grinder<br>Drill Press | 1 min 30 sec | 100 |
 | 30rd AKM Mag (empty) | Mechanical Components x1<br>Metal Scrap x10 | Gunsmithing I | Vice | 30 sec | 0 |
 | 75rd KA-M Drum Mag (empty) | Mechanical Components x3<br>Metal Plate x1 | Gunsmithing II | Vice | 1 min | 0 |
 | Bastard Barrel Extension x1 | Metal Bar x1<br>Mechanical Components x1 | Gunsmithing II<br>Fabrication II | Vice<br>Grinder<br>Drill Press | 1 min | 50 |
@@ -275,6 +296,8 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | 10rd VSS Mag (empty) | Mechanical Components x1<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
 | 20rd SVAL Mag (empty) | Mechanical Components x2<br>Metal Scrap x5 | Gunsmithing I | Vice | 30 sec | 0 |
 | 30rd Vikhr Mag (empty) | Mechanical Components x2<br>Metal Scrap x10 | Gunsmithing I | Vice | 30 sec | 0 |
+| BK-133 x1 (empty; wooden 3.3 kg or black 2.4 kg) | Metal Bar x1<br>Mechanical Components x4<br>Wooden: Lumber x1; Black: Rubber Stock x10 and Plastic Parts x4 instead of Lumber | Gunsmithing II<br>Fabrication I | Vice<br>Grinder<br>Drill Press | 1 min 30 sec | 100 |
+| Vaiga Lightweight Buttstock x1 (choice of Vaiga, LAR, KAS-74U light, or KA folding stock) | Metal Bar x1<br>Vaiga/LAR: Mechanical Components x2 and Rubber Stock x2; KAS-74U light: Mechanical Components x2, no rubber; KA folding: Mechanical Components x3, no rubber | Gunsmithing II | Drill Press<br>Grinder | 1 min | 50 |
 
 ### Armor
 
@@ -286,15 +309,16 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| 40mm Explosive Grenade x1 | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Blasting Compound x10 | Demolitions II<br>Fabrication I | None | 10 sec | 0 |
+| 40mm Explosive Grenade x1 | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Blasting Compound x10 | Demolitions II<br>Fabrication I | Drill Press | 10 sec | 20 |
+| HE Payload x1 | RGD-5 Grenade (pinned) x1 or M67 Grenade (pinned) x1 or F1 Grenade (pinned) x1<br>Cabling x1<br>Blasting Compound x50<br>Paper x1 | Demolitions II | Vice | 1 min | 0 |
 | F1 Grenade x1 | Metal Scrap x20<br>Mechanical Components x2<br>Blasting Compound x20 | Fabrication II<br>Demolitions III | Welding Station<br>Drill Press | 1 min | 120 |
-| Plastic Explosive x1 | Blasting Compound x60<br>Chemical Reagents x10 | Fabrication II<br>Demolitions III | Vice | 1 min | 0 |
+| Plastic Explosive x1 | Blasting Compound x60<br>Chemical Reagents x10<br>Paper x1 | Fabrication II<br>Demolitions III | Vice | 1 min | 0 |
 | Land Mine x1 | Metal Plate x1<br>Mechanical Components x2<br>Blasting Compound x30 | Fabrication II<br>Demolitions III | Welding Station<br>Drill Press | 1 min 30 sec | 240 |
-| Claymore Mine x1 | Plastic Explosive x1<br>Metal Scrap x40<br>Mechanical Components x4 | Fabrication III<br>Demolitions III | Welding Station<br>Drill Press<br>Soldering Station | 2 min | 260 |
+| Claymore Mine x1 | Plastic Explosive x1<br>Remote Detonation Unit x1<br>First Aid Kit (empty) x1 or Reinforced Pouch (empty) x1<br>Mechanical Components x4 | Fabrication III<br>Demolitions III | Welding Station<br>Drill Press<br>Soldering Station | 2 min | 260 |
 
 ### Signaling
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
-| Flare Rounds x5 (choice of green, white, blue, or red) | Shell Casings x5<br>Propellant Powder x5<br>Chemical Reagents x15 | Chemistry I | None | 10 sec | 0 |
-| 40mm Smoke Grenade x1 (choice of green, black, red, or white) | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Chemical Reagents x3 | Chemistry I<br>Fabrication I | None | 10 sec | 0 |
+| Flare Rounds x5 (choice of green, white, blue, or red) | Shell Casings x5<br>Propellant Powder x5<br>Chemical Reagents x15 | Chemistry I | Drill Press | 10 sec | 20 |
+| 40mm Smoke Grenade x1 (choice of green, black, red, or white) | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Chemical Reagents x3 | Chemistry I<br>Fabrication I | Drill Press | 10 sec | 20 |

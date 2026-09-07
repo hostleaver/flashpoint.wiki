@@ -109,6 +109,9 @@ Two Leather Sack variants are currently registered. The standard recipe consumes
 | --- | --- |
 | Water Pouch | Tanned Leather x2 + Leather Sewing Kit (10) |
 | Leather Gloves | Tanned Leather x1 + Leather Sewing Kit (10) |
+| Dice | Bones x2 + supported knife; both bones are consumed and the knife takes wear |
+
+Dice can also be made at the Workshop or 3D printer. All routes produce the same item; see [Tabletop Games](CustomCrafting#tabletop-games).
 
 ### Fieldcraft III
 

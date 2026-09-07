@@ -38,8 +38,9 @@ The same frame can produce the Laboratory and Construction workbench kits, so ch
 
 ## Using the Workshop
 
-- Attach a box of **Workshop Supplies**. Almost every completed craft consumes one charge, including each craft in a batch. A full box contains 100 charges.
+- Attach a box of **Workshop Supplies**. Almost every completed craft consumes one charge, including each craft in a batch. A full box contains 100 charges. Printing recipes requiring both Laptop and Printer (Map, Blank Paperwork, and Playing Cards), and crafting Workshop Supplies themselves, do not require or consume Workshop Supplies.
 - Put ingredients in the shared **Workshop Storage** or in supported Workshop attachments. Finished items return to Workshop Storage, so intermediate parts can feed the next recipe without being moved.
+- Ingredients and Workshop Supplies must be **non-ruined**. Worn, damaged and badly damaged items are accepted. Ruined items do not count toward recipes; eligible items can still be recovered through **Scrap**.
 - Install every physical module shown by the recipe. Having the module nearby or in storage is not enough.
 - Check the recipe's perk ranks.
 - Check the power line in the recipe. Bare-Workshop and Vice-only work is unpowered, while powered modules consume the amount shown when the job is submitted.
@@ -47,7 +48,7 @@ The same frame can produce the Laboratory and Construction workbench kits, so ch
 
 If a valid recipe will not start, check Workshop Supplies first, then ingredients, modules, perks, available output space, and power.
 
-Workshop Supplies are operating overhead, so they may not appear among a recipe's normal ingredients. The Workshop Supplies recipe also uses one existing charge; found supplies provide the initial bootstrap.
+Workshop Supplies are operating overhead, so they may not appear among a recipe's normal ingredients. The Workshop Supplies recipe needs no existing supplies charge, so you can make your first box from its listed ingredients. Alternatively, hold an IDAP Supplies box and choose **Sort into Workshop Supplies** to convert it into **50 charges** in 2 seconds, without tools or perks.
 
 
 ## Materials That Are Not Interchangeable
