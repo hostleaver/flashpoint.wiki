@@ -1,24 +1,36 @@
-# Dismantling Reference
+# Dismantling
 
-This page lists every item currently accepted by the generic **Scrap** action. Cosmetic variants with identical tools and results are grouped together.
+**Scrapping destroys the target.** Use the action's target name to check which item you are about to scrap.
 
-Place the target on the ground, remove all attachments, and empty its cargo, ammunition, gas, or liquid contents. Tents must also be packed. Explosive charges and mines must be inactive, and grenades must still be pinned. Hold the listed non-ruined tool, look at the item, and select **Scrap**. The target is destroyed when the action completes; stacked Metal Plates are instead consumed one plate per action.
+1. Empty its cargo, ammunition, gas, or liquids and remove removable attachments.
+2. Hold the listed tool and target the item on the ground, or combine the tool and loose item in your own inventory.
+3. Choose **Interact**, then hold **Scrap**. Materials appear on the ground.
 
-The results below are the maximum recovery from a Pristine item. Damage reduces recovery, while a higher Technical level improves recovery, action speed, and tool wear. Actual returns can vary slightly. Each completed Scrap action awards 1 Technical experience. The separate **Salvage Car Door** action also awards 1 Technical experience.
+Equipped items and fitted attachments cannot be scrapped. Packed tents, inactive explosives, and pinned grenades are required where applicable. Ruined targets can be scrapped, but the tool must be usable.
 
-Ruined targets are still eligible for Scrap when their other requirements are met. Their recovery is reduced and may produce no usable materials. The held tool must be non-ruined.
+Tables show **maximum Pristine returns**. Damage reduces recovery; higher Technical levels improve recovery, speed, and tool wear. A ruined item may give nothing. Each completed Scrap action gives **1 Technical XP**.
 
+<details>
+<summary>Built-in parts and stacked Metal Plates</summary>
+
+The SSG 82 and scoped AUG may retain their built-in optics, the Magnum its cylinder and ejector, and the M79 its built-in sight. Other removable attachments must come off. Stacked Metal Plates are consumed one plate per action; ordinary targets are destroyed completely.
+
+</details>
 
 ## Electronics and Communications
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
 | Laptop | Screwdriver | Computers II | High-End RAM Stick x1<br>Circuit Boards x2<br>Plastic Parts x4<br>Mechanical Components x2 |
 | Camera | Screwdriver | None | Circuit Boards x1<br>Plastic Parts x2<br>Mechanical Components x2 |
 | Personal Radio | Screwdriver or Pliers | Electronics I | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
+| M32 and COMTAC3 Headsets (all variants) | Screwdriver or Pliers | Electronics I | Plastic Scrap x10<br>Cabling x2<br>Circuit Boards x1 |
 | Field Transceiver | Screwdriver or Pliers | Electronics I | Metal Scrap x20<br>Cabling x3<br>Mechanical Components x3<br>Circuit Boards x1<br>Electronic Control Unit x1 |
 | Tape Recorder (all variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2<br>Mechanical Components x2 |
-| Earphones (both variants) | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2 |
+| Headphones | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x2 |
 | Commercial Radio | Screwdriver or Pliers | None | Plastic Scrap x10<br>Circuit Boards x1<br>Mechanical Components x3 |
 | Megaphone | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
 | Flashlight | Screwdriver or Pliers | None | Plastic Scrap x10<br>Cabling x1<br>Mechanical Components x1 |
@@ -32,8 +44,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Tactical Satellite Radio | Screwdriver or Pliers | Electronics II | Plastic Scrap x10<br>High-End CPU x1<br>Circuit Boards x1 |
 | Code Lock | Screwdriver or Pliers | None | Circuit Boards x2<br>Plastic Parts x2<br>Mechanical Components x2 |
 
+</details>
+
 
 ## General Equipment
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -60,8 +77,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Metal Plate | Hacksaw or Axe | None | Metal Scrap x50 |
 | Water Bottle | Pliers or Hacksaw or Screwdriver or Knife | None | Plastic Scrap x5 |
 
+</details>
+
 
 ## Furniture
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -85,8 +107,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Small Wooden Shelf | Screwdriver or Crowbar | None | Furniture Components x1 |
 | Party Tent (all variants) | Hacksaw or Pliers | None | Fabric x6<br>Metal Bar x4<br>Cooking Tripod x1<br>Rope x2 |
 
+</details>
+
 
 ## Electrical and Vehicle Parts
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -103,8 +130,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Hydraulic Jack | Wrench or Screwdriver | None | Metal Scrap x15<br>Mechanical Components x5<br>Rubber Stock x2 |
 | 9V Battery | Screwdriver or Pliers | None | Plastic Parts x1<br>Mineral Residue x1 |
 
+</details>
+
 
 ## Workshop Equipment and Components
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -128,8 +160,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Pressurised Tank | Wrench or Hacksaw | None | Metal Plate x1<br>Mechanical Components x2<br>Rubber Stock x5 |
 | Diving Tank | Wrench or Hacksaw | None | Pressurised Tank x1<br>Fabric x1<br>Rubber Stock x10 |
 
+</details>
+
 
 ## Explosives
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -141,8 +178,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Land Mine | Screwdriver | Demolitions I | Metal Scrap x25<br>Mechanical Components x1<br>Blasting Compound x15 |
 | Claymore Mine | Screwdriver | Demolitions I | Mechanical Components x2<br>Blasting Compound x30<br>Chemical Reagents x5<br>Tarp x1<br>Remote Detonator Receiver x1 |
 
+</details>
+
 
 ## Tools
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -167,8 +209,13 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Fishing Rod | Screwdriver or Pliers | None | Mechanical Components x4<br>Rubber Stock x2 |
 | Fishing Hook | Pliers | None | Mechanical Components x1 |
 
+</details>
+
 
 ## Firearms and Weapon Attachments
+
+<details>
+<summary>Show table</summary>
 
 | Item | Tool | Required skill | Maximum results |
 | --- | --- | --- | --- |
@@ -189,10 +236,11 @@ Ruined targets are still eligible for Scrap when their other requirements are me
 | Electronic weapon modules | Screwdriver or Pliers | None | Mechanical Components x1<br>Plastic Parts x1<br>Circuit Boards x1 |
 | Improvised suppressor | Screwdriver or Pliers | None | Plastic Scrap x1 |
 
+</details>
+
 
 ## Other Salvage
 
 Some wheels, inner tubes, wrecks, car doors, clothing, containers, and ammunition use separate actions or Workshop recipes. See [Custom Crafting and Interactions](CustomCrafting#materials--salvage) for those routes.
 
 Full stacks of supported cartridges can be pulled apart with Pliers and Gunsmithing I. Single 40 mm HE/smoke rounds use a Screwdriver and Demolitions II. See [Ammunition Teardown](AmmoDismantling) for supported rounds and fixed recovery amounts.
-

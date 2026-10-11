@@ -1,8 +1,8 @@
 # Outdoorsman: Fishing
 
-Fishing is part of the combined **Outdoorsman** skill. There is no separate Fishing skill or Fishing XP pool on the current server.
+Fishing trains **Outdoorsman**. Use a rod, hook, and bait; worms can be found with **Dig around** on fertile ground. An improvised rod is enough to get started.
 
-For a short explanation of every skill and perk, see [Skills and Perks](Skills). For rod, hook, trap, and other wilderness recipes, see [Field Crafting and Wilderness Survival](FieldCrafting).
+See [field recipes](FieldCrafting#no-perk-field-recipes) for rods and hooks, or [Trapping](Trapping) for passive fish traps.
 
 ## Fishing XP
 
@@ -22,6 +22,14 @@ Proper and improvised rods use the same configured XP awards. Gear, hooks, bait,
 - **Butcher** improves fish yield and allows supported rotten fish to be trimmed.
 - **Knife Maintenance** reduces additional knife wear from cleaning fish.
 - **Fieldcraft** and **Trapper** gate or improve supported fishing-gear and fish-trap recipes.
+
+Ranks I / II / III require Outdoorsman levels 1 / 5 / 10 and cost 1 / 1 / 2 additional points.
+
+Angler improves bite timing, reaction time, and catch quality. It does not guarantee a catch. See [Outdoorsman perks](Skills#outdoorsman) for exact rank effects.
+
+Without Butcher, supported fillets contain 70% of their normal rolled quantity. Butcher I / II / III gives about 100% / 110% / 120%, capped by each fillet's maximum quantity. Rotten fish trimming recovers 30% / 40% / 50% at those ranks.
+
+Outdoorsman levels speed up fish cleaning. Knife Maintenance reduces extra knife wear from processing; other wear can still apply.
 
 Fish traps do not award XP merely for catching a fish. Crafting an eligible skill-aware trap or fishing item can award the normal 1 crafting XP.
 

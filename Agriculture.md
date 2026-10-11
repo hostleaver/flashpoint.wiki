@@ -6,74 +6,69 @@ Agriculture remains available to everyone, but the Technical [**Biology** perk](
 
 ## Starting a Garden
 
-1. Use a Shovel, Field Shovel, Pickaxe, or Farming Hoe to dig a garden plot on fertile ground. The same tools can prepare the soil inside a greenhouse or polytunnel.
-2. Fertilize each empty slot if desired. Do this before the seed is watered and becomes a plant.
-3. Plant one loose seed in each slot.
-4. Water the slot until it becomes wet, or wait for sufficient rain.
-5. Watch the plant for infestation while it grows.
-6. Harvest it after it reaches maturity, then remove the spent plant before reusing the slot.
+1. Dig a plot on fertile ground with a **Shovel, Field Shovel, Pickaxe, or Farming Hoe**, or prepare a greenhouse bed.
+2. Fertilize the empty slots if you want a larger harvest.
+3. Add one seed per slot, then water until the soil is wet. Rain can do this too.
+4. Watch for infestation and treat it while the plant grows.
+5. Harvest within **four hours of maturity**, then remove the spent plant.
 
-An outdoor garden plot and a greenhouse bed each have nine planting slots. A polytunnel bed has thirteen. Greenhouses and polytunnels provide convenient fixed beds, but they do not alter growth time, yield, water use, or infestation.
-
-Plants do not check sunlight, time of day, or temperature. Plot placement still requires suitable ground or a supported greenhouse or polytunnel.
+Outdoor plots and greenhouse beds have nine slots; polytunnel beds have thirteen. Covered beds do not give a growth or yield bonus.
 
 ## Fertilizer
 
-Every ordinary garden slot starts at 0.5 fertility. Fertilizer changes the number of crops produced; it does **not** make plants grow faster.
+**Fertilizer increases yield, not growth speed.** Add it before the seed germinates. Garden Lime gives a larger harvest than Plant Material.
 
-| Biology rank | Fertilizer effect |
-| --- | ---: |
-| None | x0.5 |
-| I | x1.0 |
-| II | x1.2 |
-| III | x1.5 |
+| Treatment | Quantity per slot | Effect at Biology I |
+| --- | ---: | --- |
+| None | - | Half the base crop count, rounded up |
+| Plant Material | 100 | Normal crop count |
+| Garden Lime | 250 | 1.5 times the crop count, rounded up |
 
-The Biology multiplier changes only the fertility gained from fertilizer. It does not change the quantity consumed, action time, or an unfertilized plot's yield.
-
-| Treatment | Quantity used | Final fertility at Biology I | Yield multiplier |
-| --- | ---: | ---: | ---: |
-| None | - | 0.5 | x0.5, rounded up |
-| Plant Material | 100 | 1.0 | x1 |
-| Garden Lime | 250 | 1.5 | x1.5, rounded up |
-
-Garden Lime therefore gives the largest harvest. Plant Material is still useful when lime is scarce. Neither fertilizer changes crop quality, seed recovery, infestation risk, or the four-hour harvesting window.
-
-Fertilizer cannot be added after the seed has germinated into a plant. Fertilizing the empty slot first is the safest order.
+Biology changes the fertility gained from fertilizer: **half strength untrained**, normal at **I**, **1.2x at II**, and **1.5x at III**. It does not change the quantity used or an unfertilized plot's yield.
 
 ## Crop Times and Harvests
 
-Growth time receives a random adjustment of between one minute shorter and almost three minutes longer. The table shows both the nominal time and the complete possible range. The fertilizer harvest columns show Biology I, where fertilizer has its normal effect; no-fertilizer yields are the same at every Biology rank.
+Allow a few extra minutes: growth varies by roughly one minute below to three minutes above these times. Harvest quantities below assume Biology I when fertilizer is used.
 
-| Crop | Harvest product | Base crop count | Nominal growth time | Possible growth time | No fertilizer | Plant Material at Biology I | Garden Lime at Biology I |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Zucchini | Zucchini | 1 | 22m 30s | 21m 30s to 25m 29s | 1 | 1 | 2 |
-| Tomato | Tomato | 4 | 27m 30s | 26m 30s to 30m 29s | 2 | 4 | 6 |
-| Tobacco | Tobacco Leaf | 4 | 30m | 29m to 32m 59s | 2 | 4 | 6 |
-| Green Bell Pepper | Green Bell Pepper | 3 | 37m 30s | 36m 30s to 40m 29s | 2 | 3 | 5 |
-| Potato | Seed Potato | 3 | 47m 30s | 46m 30s to 50m 29s | 2 | 3 | 5 |
-| Pumpkin | Pumpkin | 1 | 47m 30s | 46m 30s to 50m 29s | 1 | 1 | 2 |
-| Cannabis | Cannabis Buds after drying | 2 | 40m | 39m to 42m 59s | 1 | 2 | 3 |
-| Coca | Coca Leaves | 1 | 50m | 49m to 52m 59s | 1 | 1 | 2 |
+| Crop | About | No fertilizer | Plant Material | Garden Lime |
+| --- | ---: | ---: | ---: | ---: |
+| Zucchini | 23 min | 1 | 1 | 2 |
+| Tomato | 28 min | 2 | 4 | 6 |
+| Tobacco | 30 min | 2 | 4 | 6 |
+| Green Bell Pepper | 38 min | 2 | 3 | 5 |
+| Cannabis | 40 min | 1 | 2 | 3 |
+| Potato | 48 min | 2 | 3 | 5 |
+| Pumpkin | 48 min | 1 | 1 | 2 |
+| Coca | 50 min | 1 | 1 | 2 |
 
-The crop count is decided when the watered seed becomes a plant. Adding fertilizer later is not possible and would not change an existing plant's yield.
-
-Once mature, a healthy plant remains harvestable for four hours. It then spoils and can no longer be harvested. Each plant produces one harvest and does not regrow.
+Cannabis quantities refer to buds recovered after drying. Other crops produce their usual fruit, leaves, or seed potatoes. Plants give **one harvest** and do not regrow.
 
 ## Water and Rain
 
-A seed will not begin growing until its slot has enough water. You only need to establish the wet slot once; the current system does not continuously drain water while the plant grows. Rain can fill garden slots automatically.
-
-If a seed was placed in dry soil, it can be removed again before watering. Once watering creates the plant, the seed has been consumed.
+Water the soil once to start growth; it does not need continuous topping up. A seed can be removed while the soil is still dry. Once it germinates, that seed is consumed.
 
 ## Infestation
 
-Every crop can become infested during growth. Cannabis, tobacco, and coca planted by a player without Biology are immediately infested; ordinary food crops are not.
+Infestation can destroy the whole harvest. Cannabis, tobacco, and coca planted without Biology start infested; food crops can become infested during growth.
 
-An infested plant that reaches the end of its growth cycle dries out instead of becoming harvestable, causing a complete crop failure. Apply Anti-Pests Spray while the plant is still growing, from its second visible growth stage onward. A plant accepts one full five-unit treatment only.
+Use **Anti-Pests Spray** while the plant is growing, from its second visible stage. Bring at least **5 quantity** for a treatment.
 
-Biology determines whether that treatment succeeds. Food crops are guaranteed at Biology I; tobacco and cannabis at Biology II; coca at Biology III. Below the required rank, treatment has a 50% cure chance. A failed treatment leaves the plant infested and cannot be repeated. A successful treatment clears infestation and prevents it returning on that plant.
+| Crop | Biology rank for a guaranteed cure |
+| --- | --- |
+| Food crops | I |
+| Tobacco and cannabis | II |
+| Coca | III |
+
+Below the required rank, treatment has a **50% chance**. **A failed treatment cannot be repeated on that plant.** A successful treatment prevents infestation returning.
 
 ## Seeds and Seed Recovery
+
+Pristine seed packs contain ten seeds; damaged packs give fewer. Cutting suitable produce can recover vegetable seeds. Cash crops instead have a **Harvest seeds** action from Biology I.
+
+**Harvesting cash-crop seeds sacrifices the normal harvest**, even if no seed is recovered.
+
+<details>
+<summary>Seed quantities and eligible produce</summary>
 
 Each planting consumes one seed.
 
@@ -104,6 +99,8 @@ At maturity, a cash crop can be harvested normally or sacrificed through the sep
 Every `0-1` or `1-2` result is an even 50/50 roll. The **Harvest seeds** action is available from Biology I onward; without Biology its result is zero and the action is hidden.
 
 Normal harvesting remains available and produces the usual Tobacco Leaves, Fresh Cannabis Plant, or Coca Leaves instead of seeds. The two harvest choices are mutually exclusive.
+
+</details>
 
 ## Exotic Plant Research
 

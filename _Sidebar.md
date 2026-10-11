@@ -1,32 +1,30 @@
 [Home](Home)
 
+**Start here**
 
-**Server**
-
-- [Server Rules](ServerRules)
-- [Gameplay Systems](GameplaySystems)
-- [Skills and Perks](Skills)
-- [Crafting Quickstart](CraftingQuickstart)
-- [Workshop Recipes](WorkshopRecipes)
-- [Dismantling Reference](Dismantling)
-- [Field Crafting](FieldCrafting)
-- [Suppression](Suppression)
-- [Trapping](Trapping)
-- [Agriculture](Agriculture)
-- [Custom Crafting](CustomCrafting)
-- [Laboratory Workbench](ChemistryWorkbench)
-- [Custom Inventory](CustomInventory)
-- [Custom Repairs](CustomRepairs)
-- [Custom Infected](CustomInfected)
-
-
-**Questions**
-
+- [Rules](ServerRules)
 - [FAQ](FAQ)
-- [Discord](https://discord.gg/S3JynAjQCk)
+- [Gameplay guide](GameplaySystems)
+- [Skills and perks](Skills)
 
+**Survival and combat**
 
-**Showcase**
+- [Medicine](MedicineSkill)
+- [Infected and mutants](CustomInfected)
+- [Suppression and hearing](Suppression)
+- [Hunting](HuntingSkill) / [Fishing](FishingSkill)
+- [Trapping](Trapping) / [Gardening](Agriculture)
 
-- [Clips](https://www.youtube.com/@hostleaver/shorts)
-- [Discord](https://discord.gg/S3JynAjQCk)
+**Crafting and equipment**
+
+- [Crafting quickstart](CraftingQuickstart)
+- [Workshop recipes](WorkshopRecipes)
+- [Hand crafting](CustomCrafting)
+- [Field crafting](FieldCrafting)
+- [Dismantling](Dismantling)
+- [Ammunition teardown](AmmoDismantling)
+- [Laboratory](ChemistryWorkbench)
+- [Technical skill](TechnicalSkill)
+- [Inventory](CustomInventory) / [Repairs](CustomRepairs)
+
+[Discord](https://discord.gg/S3JynAjQCk) | [Clips](https://www.youtube.com/@hostleaver/shorts)

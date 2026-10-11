@@ -1,4 +1,9 @@
-# Updates
+# Historical Development Notes
+
+This is an archive of older development changes, not a current player guide. Start with [Home](Home) or [Gameplay](GameplaySystems) for current instructions.
+
+<details>
+<summary>Read archived development changes</summary>
 
 ## 2026-05-01 01:28:21 +03:00
 
@@ -228,3 +233,5 @@ Commit window: `DayZServer` commits `a16b15a` through `16488dd`, the relevant mi
 - Added Spetsnaz NBC loadouts and broadly reorganized active versus unused Expansion AI loadouts.
 - Updated FOG and Black Market inventories/prices, Expansion AI and nametag settings, CJ lootchest and minefield placement, drone and vehicle configuration, Terje skill/start/radiation settings, and Inedia infected-AI tuning.
 - Current uncommitted mission/profile work was excluded from the deployed-feature summary. It includes economy edits, CJ lootchest placement, Black Market changes, a large collection-objective cleanup, and new smuggler/support quest files.
+
+</details>

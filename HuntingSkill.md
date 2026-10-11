@@ -1,10 +1,13 @@
 # Outdoorsman: Hunting and Butchering
 
-Hunting and butchering are part of the combined **Outdoorsman** skill. There is no separate Hunting skill or Hunting XP pool on the current server.
+Hunting and butchering train **Outdoorsman**. Bring a usable cutting tool and choose your shots carefully: carcass damage reduces what you recover.
 
-For a short explanation of every skill and perk, see [Skills and Perks](Skills). For complete pelt, leather, trophy, and other wilderness recipes, see [Field Crafting and Wilderness Survival](FieldCrafting).
+See [Outdoorsman perks](Skills#outdoorsman) for rank effects and [Field Crafting](FieldCrafting) for pelt, leather, and trophy recipes.
 
 ## Hunting and Butchering XP
+
+<details>
+<summary>XP by animal</summary>
 
 | Animal | Kill XP | Butchering XP |
 | --- | ---: | ---: |
@@ -18,6 +21,7 @@ For a short explanation of every skill and perk, see [Skills and Perks](Skills).
 | Fox | 10 | 10 |
 | Male or female goat | 10 | 10 |
 | Wolf | 10 | 10 |
+| Tushkano | 1 | 1 |
 | Domestic pig | 5 | 5 |
 | Male or female sheep | 5 | 5 |
 | Rabbit | 5 | 5 |
@@ -27,6 +31,8 @@ For a short explanation of every skill and perk, see [Skills and Perks](Skills).
 
 Headshots do not award separate Outdoorsman XP. The butchering tool does not multiply XP, although tool type and perks still affect processing time, durability loss, and recovered resources.
 
+</details>
+
 ## Relevant Outdoorsman Benefits
 
 - Every Outdoorsman level speeds up supported carcass processing.
@@ -34,10 +40,18 @@ Headshots do not award separate Outdoorsman XP. The butchering tool does not mul
 - **Knife Maintenance** reduces additional tool wear from supported processing.
 - **Skinning** raises the minimum condition of recovered pelts and supports pelt crafting.
 - **Hunter** increases firearm and melee damage against animals.
-- **Tracking** highlights supported forage and moving animal trails.
+- **Tracking** highlights supported mushrooms and moving animals.
 - **Fieldcraft** unlocks leatherworking and other wilderness recipes.
 
 Carcass damage still matters: damaged body zones can reduce recoverable cuts, and a damaged head can prevent a trophy head from being recovered.
+
+## Perk Ranks
+
+Buy ranks I / II / III at Outdoorsman levels **1 / 5 / 10**, for **1 / 1 / 2 points**. See the [Outdoorsman perk table](Skills#outdoorsman) before choosing.
+
+Without Butcher, supported fresh meat and fat contain 70% of the normal rolled quantity. Butcher I restores normal yield; higher ranks improve it further. Skinning improves the condition of recovered pelts but does not guarantee a pelt or trophy.
+
+Tracking highlights supported moving animals; it does not leave a permanent footprint trail.
 
 ## Pelts, Leather, and Trophy Heads
 

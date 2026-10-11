@@ -1,62 +1,31 @@
 # Flashpoint Wiki
 
-Flashpoint Operations (previously Balkans Simulator) is a PvE DayZ server built for players who enjoy coop systems and want to play something between Arma 3 and DayZ.
+Flashpoint Operations is a cooperative PvE DayZ server about surviving the quarantine zone, taking contracts, and building up your equipment. Familiar items and mods often work differently here.
 
-The server alternates maps every major patch or every 2-3 months and loosely follows the actions of the Forward Observations Group, a Private Military Company specializing in ~~looting~~ asset recovery inside collapsed quarantine zones.
+## Your first session
 
-The world has not fully collapsed, but it is deteriorating. Containment is failing, states are weakening, and supply chains are strained but not gone. Gear can be traded, allies can be bribed and fortunes can still be made as the world goes one way or the other.
+1. **Read the [server rules](ServerRules).** Treat an area as PvE unless it is clearly marked otherwise.
+2. **Find the FOG Outpost.** Follow your starting task: use a radio to request coordinates, or find the camp and report directly to the Coordinator.
+3. **Get terminal access.** Help the Coordinator with the camp generator, then complete the task to unlock the Outpost terminals.
+4. **Place your sleeping bag.** The arrival task gives you one. Set it up as a personal respawn point; it has a 30-minute cooldown.
+5. **Start with camp work.** The Quartermaster offers supply jobs. Follow nearby contacts and take field assignments as your equipment improves.
 
-Flashpoint changes how many familiar mods work. Features, balance, and behaviour may differ significantly from what you have experienced elsewhere. Check the server documentation or ask in Discord if you are unsure how something works here.
+**Keep an Old Book:** hold it and open your inventory to access skills and spend perk points. Death costs **500 reputation and 10% of your skill XP**.
 
-The information constructed in this wiki has been COMPILED through the use of AI Agents for documentation during development. As such, some pages can be a bit rough.
-While documentation is still ongoing (and it is if you can read this), look for "THIS PAGE WAS WRITTEN BY A HUMAN" notes at the top of a page to know you're definitely not reading hallucinations there. 
+## Find what you need
 
+| I want to... | Start here |
+| --- | --- |
+| Understand travel, locks, capture, and death | [Gameplay guide](GameplaySystems) |
+| Solve a common problem | [FAQ](FAQ) |
+| Choose skills and perks | [Skills](Skills) |
+| Build and use a Workshop | [Crafting quickstart](CraftingQuickstart) |
+| Make something or recover materials | [Hand crafting](CustomCrafting), [Workshop recipes](WorkshopRecipes), [dismantling](Dismantling) |
+| Treat an injury | [Medicine](MedicineSkill) |
+| Find food and live off the land | [Field crafting](FieldCrafting), [hunting](HuntingSkill), [fishing](FishingSkill), [gardening](Agriculture) |
+| Prepare for tougher enemies | [Infected and mutants](CustomInfected), [suppression and hearing](Suppression) |
+| Check equipment compatibility | [Inventory](CustomInventory), [repairs](CustomRepairs) |
 
-## New Player Quick Start
+Police stations and industrial areas are useful early stops. Approach military sites and unfamiliar infected cautiously, and leave room for supplies on the way home.
 
-You have recently arrived in the quarantine zone as a contractor associated with the Forward Observations Group. Your first priority is to establish contact with the local FOG Outpost and get registered.
-
-1. Read the [Server Rules](ServerRules). Flashpoint is PvE outside the marked PvP areas, so do not attack or damage other players in normal PvE space.
-2. Follow your initial task to locate the FOG Outpost. Radioing in will reveal its exact coordinates, but this is optional: you can find the Outpost yourself and report directly to the Coordinator.
-3. Help the Coordinator restore the camp generator and sign you up in their system. This unlocks the Outpost terminals, where you can buy equipment. The camp NPCs provide tasks and will defend you as long as you are not hostile to them or other players.
-4. Deploy the sleeping bag you receive at the Outpost. It can be selected as a personal respawn point after death, subject to a 30-minute cooldown.
-5. Start earning money and reputation. The Quartermaster offers relatively safe camp chores involving materials, provisions, and paperwork. Other NPCs provide field assignments with greater risks and rewards.
-6. Protect your reputation. Death costs 500 reputation. The Coordinator also handles weekly compensation claims: $2,000 Base Pay, a $5,000 Risk Bonus at 500 reputation, and $10,000 Overtime at 1,000 reputation. Claiming these payments deducts 100, 500, and 1,000 reputation respectively.
-7. Ask the Outpost staff about local contacts. They can point you toward nearby smugglers, whose work eventually unlocks weapons and ammunition trading.
-
-### Early Loot and Transport
-
-- Police stations are good early stops for weapons and locked safes or loot chests.
-- Bicycles can be found in most settlements. Motorbikes and scooters are less common but make excellent early transportation.
-- Fire stations often contain useful tools and may have an ATV. Firefighter infected are dangerous, and those carrying pressurized tanks can explode when killed.
-- Military locations contain better loot chests, but they are considerably more dangerous and should be approached only when prepared.
-
-For more detail, read the [FAQ](FAQ), [gameplay systems](GameplaySystems), and [infected guide](CustomInfected). Ask in [Discord](https://discord.gg/S3JynAjQCk) if something is still unclear.
-
-
-## Overview
-To get you started, please consult the following:
-- [Server Rules](ServerRules)
-- [Gameplay Systems](GameplaySystems)
-
-## Custom Features
-- [Skills and Perks](Skills)
-- [Crafting Quickstart](CraftingQuickstart)
-- [Workshop Recipes](WorkshopRecipes)
-- [Dismantling Reference](Dismantling)
-- [Field Crafting and Wilderness Survival](FieldCrafting)
-- [Medicine Skill](MedicineSkill)
-- [Technical Skill](TechnicalSkill)
-- [Crafting](CustomCrafting)
-- [Inventory](CustomInventory)
-- [Repairs](CustomRepairs)
-- [Infected](CustomInfected)
-
-## Questions
-If something feels unclear, feel free to ask in Discord or check the FAQ.
-- [FAQ](FAQ)
-- [Discord](https://discord.gg/S3JynAjQCk)
-
-## Showcase
-Have a look at some of the stuff we got going on the server:
-- [Clips](https://www.youtube.com/@hostleaver/shorts)
+Need help? Ask in [Discord](https://discord.gg/S3JynAjQCk). You can also watch [server clips](https://www.youtube.com/@hostleaver/shorts).

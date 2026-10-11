@@ -1,19 +1,19 @@
 # Workshop Recipes
 
-This is the complete initial-release Workshop catalogue. The live Workshop menu remains the final authority if a recipe changes between documentation updates.
+Find your category below, then expand its table. New to the Workshop? Read the [crafting quickstart](CraftingQuickstart). The in-game recipe menu shows the current requirements.
 
-Every completed craft consumes **Workshop Supplies x1**, including each craft in a batch. Printing recipes that require both a Printer and Laptop (Map, Blank Paperwork, and Playing Cards), and crafting Workshop Supplies themselves, are exempt. Output and ingredient quantities are uses, rounds, stack quantity, or separate items as appropriate.
+[Supplies](#supplies) | [Industrial](#industrial) | [Furniture](#furniture) | [Armory](#armory)
 
-Map is currently listed in both the Navigation and Documents sections of the Workshop menu.
+Most crafts cost **one Workshop Supplies charge per job**, including each craft in a batch. Recipes requiring both Laptop and Printer, and crafting Workshop Supplies themselves, are exempt. Quantities mean item count, rounds, or container quantity as appropriate.
 
-Leisure recipes cover Dice, Playing Cards, Chess Sets, and replacement chessboards and pieces. See [Tabletop Games](CustomCrafting#tabletop-games) for the other dice-making routes and packing a complete chess set.
-
-Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, storage, power, module progression, and cooperative crafting.
-
+Choose a variant in the menu when a recipe offers colours or alternate outputs; some variants change the ingredients. See [Tabletop Games](CustomCrafting#tabletop-games) for playing and packing chess sets.
 
 ## Supplies
 
 ### Medical
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -37,7 +37,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Empty Auto-Injector x1 | Plastic Parts x2<br>Mechanical Components x1<br>Disinfectant Alcohol x5 | Fabrication I | Drill Press | 10 sec | 20 |
 | First Aid Kit x1 | Tarp x2<br>Cloth x2<br>Mechanical Components x1 | Fabrication I | Sewing Machine | 45 sec | 10 |
 
+</details>
+
 ### Repair Kits
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -47,7 +52,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Electronic Repair Kit x100 | Cabling x10<br>Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x3 | Electrical Engineering I | Soldering Station | 1 min 15 sec | 20 |
 | Tire Repair Kit x100 | Rubber Stock x80<br>Plastic Parts x10<br>Mechanical Components x10 | Mechanics I | Vice | 1 min 15 sec | 0 |
 
+</details>
+
 ### Apparel
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -56,7 +66,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Wellies x1 | Fabric x1<br>Rubber Stock x20<br>Chemical Reagents x5 | Fabrication II<br>Chemistry I | Vice<br>Sewing Machine | 1 min | 10 |
 | Reinforced Pouch x1 | First Aid Kit (empty) x1<br>Tarp x1<br>Mechanical Components x2 | Fabrication II | Sewing Machine | 1 min | 10 |
 
+</details>
+
 ### NBC
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -71,13 +86,23 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Enhanced NBC Gloves x1 | Gray NBC Gloves x1 or Yellow NBC Gloves x1<br>Rubber Stock x10<br>Chemical Reagents x5 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min | 10 |
 | Enhanced NBC Boots x1 | Gray NBC Boots x1 or White NBC Boots x1 or Yellow NBC Boots x1<br>Wellies x1<br>Chemical Reagents x10 | Fabrication III<br>Chemistry III<br>Biology III | Sewing Machine | 1 min 30 sec | 20 |
 
+</details>
+
 ### Diving
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Diving Tank (empty) | Pressurised Tank x2<br>Fabric x2<br>Rubber Stock x20 | Fabrication III | Vice<br>Sewing Machine | 1 min | 10 |
 
+</details>
+
 ### Fuel
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -86,39 +111,53 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Large Gas Canister (empty)<br>Metal Scrap x40 | Metal Plate x2<br>Mechanical Components x4<br>Rubber Stock x6 | Fabrication II | Vice<br>Welding Station | 1 min | 100 |
 | Gasoline Canister (empty)<br>Metal Scrap x20 | Metal Plate x2<br>Mechanical Components x4<br>Rubber Stock x6 | Fabrication II | Vice<br>Welding Station | 1 min | 100 |
 
+</details>
+
 ### Navigation
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Compass x1 | Plastic Parts x4<br>Mechanical Components x2<br>Chemical Reagents x2 | Fabrication II | Vice | 45 sec | 0 |
 | Map x1 | Paper x4 | Computers I | Printer<br>Laptop | 5 sec | 15 |
 
+</details>
+
 ### Documents
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Map x1 | Paper x4 | Computers I | Printer<br>Laptop | 5 sec | 15 |
 | Blank Paperwork x1 | Paper x1 | Computers I | Printer<br>Laptop | 5 sec | 15 |
 
+</details>
+
 ### Leisure
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Dice x1 | Plastic Parts x1 | None | Vice | 20 sec | 0 |
 | Playing Cards x1 | Paper x20<br>Chemical Reagents x5 | Computers I | Laptop<br>Printer | 30 sec | 15 |
-| Chess Set x1 | Planks x3<br>Chemical Reagents x12<br>Mechanical Components x2 | Fabrication III | Drill Press<br>Grinder | 2 min | 100 |
-| Chessboard x1 | Planks x2<br>Chemical Reagents x5<br>Mechanical Components x2 | Fabrication III | Drill Press<br>Grinder | 1 min | 50 |
-| Chess Pawn x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
-| Chess Rook x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
-| Chess Knight x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
-| Chess Bishop x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
-| Chess Queen x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
-| Chess King x1 | Firewood x1<br>Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 15 sec | 50 |
+| Chess Set x1 (choose complete set, empty board, or any white/black piece) | Set: Planks x3 + Chemical Reagents x12 + Mechanical Components x2<br>Board: Planks x2 + Chemical Reagents x5 + Mechanical Components x2<br>One piece: Firewood x1 + Chemical Reagents x1 | Fabrication III | Drill Press<br>Grinder | 2 min | 100 |
+| Cigarette Pack x1 | Cigarettes x20<br>Paper x4<br>Chemical Reagents x2 | Computers I | Laptop<br>Printer | 30 sec | 15 |
+
+</details>
 
 
 ## Industrial
 
 ### Resources
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -132,7 +171,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Pipe x1 | Metal Plate x1<br>Chemical Reagents x5 | Fabrication II | Vice<br>Welding Station | 45 sec | 100 |
 | Metal Bar x1 | Metal Scrap x80<br>Chemical Reagents x5 | Fabrication II | Welding Station<br>Grinder | 1 min | 130 |
 
+</details>
+
 ### Components
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -144,7 +188,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Plastic Parts x5 | Plastic Scrap x50<br>Chemical Reagents x5 | Fabrication II | Vice<br>Grinder | 1 min | 30 |
 | Pressurised Tank x1 | Metal Plate x2<br>Mechanical Components x5<br>Rubber Stock x10 | Fabrication II | Vice<br>Welding Station | 1 min 30 sec | 200 |
 
+</details>
+
 ### Electrical
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -158,7 +207,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Remote Detonation Receiver x1 | Circuit Boards x1<br>Cabling x2<br>Plastic Parts x2<br>Mechanical Components x1<br>9V Battery x1<br>9V Battery may have any charge, including empty; the whole battery is consumed | Electrical Engineering II | Soldering Station | 45 sec | 10 |
 | Remote Detonation Trigger x1 | Circuit Boards x1<br>Cabling x2<br>Plastic Parts x2<br>Mechanical Components x1<br>9V Battery x1<br>9V Battery may have any charge, including empty; the whole battery is consumed | Electrical Engineering II | Soldering Station | 45 sec | 10 |
 
+</details>
+
 ### Machinery
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -169,18 +223,30 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Botanical Rack Kit x1 | Electronic Control Unit x1<br>Metal Bars x4<br>Motor x1<br>Rubber Stock x20 | Fabrication III<br>Electrical Engineering II | Welding Station<br>Soldering Station | 2 min | 220 |
 | Moonshine Still Kit x1 | Furniture Components x2<br>Metal Plate x8<br>Pipe x2 | Fabrication II<br>Chemistry I | Welding Station<br>Soldering Station | 1 min 30 sec | 220 |
 
+</details>
+
 ### Modules
+
+The Welding Station consumes one whole Blowtorch; no gas is required. Detach any gas canister you want to keep before crafting.
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Vice x1 | Metal Bar x1<br>Mechanical Components x15<br>Rubber Stock x5 | Fabrication II | None | 45 sec | 0 |
 | Soldering Station x1 | Mechanical Components x5<br>Plastic Parts x5<br>Circuit Boards x3<br>Cabling x10 | Electrical Engineering II | Vice | 1 min | 0 |
 | Sewing Machine x1 | Motor x1<br>Plastic Parts x10 | Fabrication III<br>Mechanics II | Vice<br>Soldering Station | 1 min 15 sec | 20 |
-| Welding Station x1 | Metal Plate x8<br>Electronic Control Unit x1<br>Cabling x10<br>Blowtorch x1 | Fabrication II<br>Electrical Engineering III | Vice<br>Soldering Station | 1 min 30 sec | 20 |
+| Welding Station x1 | Metal Plate x8<br>Electronic Control Unit x1<br>Cabling x10<br>Blowtorch x1 (whole tool; no gas required) | Fabrication II<br>Electrical Engineering III | Vice<br>Soldering Station | 1 min 30 sec | 20 |
 | Grinder x1 | Motor x1<br>Mechanical Components x20 | Fabrication II<br>Mechanics II | Vice<br>Welding Station | 1 min 30 sec | 200 |
 | Drill Press x1 | Motor x1<br>Metal Bar x1<br>Mechanical Components x20 | Fabrication III<br>Mechanics II | Vice<br>Welding Station | 2 min | 200 |
 
+</details>
+
 ### Vehicles
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -191,11 +257,15 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Glow Plug x1 | Mechanical Components x4<br>Mineral Residue x4<br>Cabling x2 | Fabrication II<br>Mechanics II<br>Electrical Engineering I | Drill Press<br>Soldering Station | 50 sec | 30 |
 | Car Battery (empty) | Plastic Parts x10<br>Chemical Reagents x50<br>Mineral Residue x20 | Fabrication II<br>Electrical Engineering II<br>Chemistry I | Vice<br>Soldering Station | 1 min 30 sec | 20 |
 | Truck Battery (empty) | Plastic Parts x20<br>Chemical Reagents x100<br>Mineral Residue x40 | Fabrication II<br>Electrical Engineering II<br>Chemistry I | Vice<br>Soldering Station | 2 min | 20 |
-| Dnepr Wheel x1 | Inner Tube x1<br>Metal Plate x1<br>Mechanical Components x5<br>Rubber Stock x10 | Fabrication II<br>Mechanics II | Vice<br>Welding Station | 1 min | 100 |
 | Offroad Hatchback Wheel x1 | Inner Tube x1<br>Metal Plate x2<br>Mechanical Components x10<br>Rubber Stock x20 | Fabrication II<br>Mechanics II | Vice<br>Welding Station | 1 min 30 sec | 200 |
 | M3S Single Wheel x1 | Inner Tube x1<br>Metal Plate x4<br>Mechanical Components x20<br>Rubber Stock x30 | Fabrication III<br>Mechanics III | Vice<br>Welding Station | 2 min | 200 |
 
+</details>
+
 ### Tools
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -222,8 +292,13 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Fishing Rod x1 | Mechanical Components x8<br>Rubber Stock x5<br>Yellow Filament x20 | Fabrication II | Vice | 1 min | 0 |
 | Fishing Hook x4 | Metal Wire x1<br>Chemical Reagents x2<br>Mechanical Components x4 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
 
+</details>
+
 
 ## Furniture
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -247,10 +322,49 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Small Wooden Shelf x1 | Furniture Components x1 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
 | Party Tent x1 (choice of brown, green, blue, Lunapark, or medical) | Fabric x12<br>Metal Bar x8<br>Cooking Tripod x2<br>Rope x4<br>Green and Blue also require Chemical Reagents x10; Lunapark and Medical require Chemical Reagents x20 | Fabrication III | Vice<br>Sewing Machine | 2 min | 20 |
 
+</details>
+
+### Trophies
+
+<details>
+<summary>Show table</summary>
+
+| Output | Ingredients | Required skills | Modules | Time | Power |
+| --- | --- | --- | --- | ---: | ---: |
+| Mount x1 | Wooden Planks x3<br>Nails x9<br>Oil Slurry x10<br>Mechanical Components x2 | Fabrication I | Vice<br>Grinder | 30 sec | 30 |
+| Bear Trophy x1 | Mount x1<br>Pristine Bear Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Bull Trophy x1 | Mount x1<br>Pristine Brown Bull Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Bull Trophy x1 | Mount x1<br>Pristine White Bull Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Bull Trophy x1 | Mount x1<br>Pristine Spotted Bull Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Carp Mount x1 | Mount x1<br>Pristine Carp x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Deer Trophy x1 | Mount x1<br>Pristine Deer Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Fox Trophy x1 | Mount x1<br>Pristine Fox Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Goat Trophy x1 | Mount x1<br>Pristine White Goat Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Goat Trophy x1 | Mount x1<br>Pristine Brown Goat Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Goat Trophy x1 | Mount x1<br>Pristine Black Goat Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Goat Trophy x1 | Mount x1<br>Pristine Spooky Goat Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Mackerel Mount x1 | Mount x1<br>Pristine Mackerel x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Pig Trophy x1 | Mount x1<br>Pristine Pig Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Rabbit Mount x1 | Mount x1<br>Pristine Dead Rabbit x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Deer Trophy x1 | Mount x1<br>Pristine Red Deer Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Reindeer Mount x1 | Mount x1<br>Pristine Reindeer Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Reindeer Mount x1 | Mount x1<br>Pristine Christmas Reindeer Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Ram Trophy x1 | Mount x1<br>Pristine Ram Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Trout Mount x1 | Mount x1<br>Pristine Steelhead Trout x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Walleye Mount x1 | Mount x1<br>Pristine Walleye Pollock x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Wildboar Trophy x1 | Mount x1<br>Pristine Wild Boar Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Wolf Trophy x1 | Mount x1<br>Pristine Grey Wolf Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+| Wolf Trophy x1 | Mount x1<br>Pristine White Wolf Head x1<br>Chemical Reagents x10 | Skinning III | Vice | 1 min | 0 |
+
+</details>
+
 
 ## Armory
 
 ### Ammo
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -280,7 +394,12 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | 20mm Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4 | Gunsmithing II<br>Fabrication I | Drill Press | 10 sec | 20 |
 | 20mm HE Rounds x3 | Heavy Casings x3<br>Propellant Powder x15<br>Mechanical Components x4<br>Blasting Compound x30 | Gunsmithing II<br>Fabrication I<br>Demolitions II | Drill Press | 10 sec | 20 |
 
+</details>
+
 ### Firearms
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -299,13 +418,23 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | BK-133 x1 (empty; wooden 3.3 kg or black 2.4 kg) | Metal Bar x1<br>Mechanical Components x4<br>Wooden: Lumber x1; Black: Rubber Stock x10 and Plastic Parts x4 instead of Lumber | Gunsmithing II<br>Fabrication I | Vice<br>Grinder<br>Drill Press | 1 min 30 sec | 100 |
 | Vaiga Lightweight Buttstock x1 (choice of Vaiga, LAR, KAS-74U light, or KA folding stock) | Metal Bar x1<br>Vaiga/LAR: Mechanical Components x2 and Rubber Stock x2; KAS-74U light: Mechanical Components x2, no rubber; KA folding: Mechanical Components x3, no rubber | Gunsmithing II | Drill Press<br>Grinder | 1 min | 50 |
 
+</details>
+
 ### Armor
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Defender Vest x1 (choice of classic, green, or black) | Cloth x4<br>Fabric x2<br>Ballistic Plates x2 | Fabrication II | Sewing Machine | 1 min | 10 |
 
+</details>
+
 ### Explosives
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
@@ -316,9 +445,17 @@ Use the [Crafting Quickstart](CraftingQuickstart) for Workshop construction, sto
 | Land Mine x1 | Metal Plate x1<br>Mechanical Components x2<br>Blasting Compound x30 | Fabrication II<br>Demolitions III | Welding Station<br>Drill Press | 1 min 30 sec | 240 |
 | Claymore Mine x1 | Plastic Explosive x1<br>Remote Detonation Unit x1<br>First Aid Kit (empty) x1 or Reinforced Pouch (empty) x1<br>Mechanical Components x4 | Fabrication III<br>Demolitions III | Welding Station<br>Drill Press<br>Soldering Station | 2 min | 260 |
 
+</details>
+
 ### Signaling
+
+<details>
+<summary>Show table</summary>
 
 | Output | Ingredients | Required skills | Modules | Time | Power |
 | --- | --- | --- | --- | ---: | ---: |
 | Flare Rounds x5 (choice of green, white, blue, or red) | Shell Casings x5<br>Propellant Powder x5<br>Chemical Reagents x15 | Chemistry I | Drill Press | 10 sec | 20 |
 | 40mm Smoke Grenade x1 (choice of green, black, red, or white) | Shell Casings x1<br>Propellant Powder x2<br>Mechanical Components x1<br>Chemical Reagents x3 | Chemistry I<br>Fabrication I | Drill Press | 10 sec | 20 |
+| Chemlights x5 | Chemical Reagents x5<br>Plastic Parts x2 | Chemistry I | Drill Press | 20 sec | 20 |
+
+</details>

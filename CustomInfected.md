@@ -1,18 +1,13 @@
 # Infected
 
-Most infected are living hosts whose cognitive functions have been irrecoverably destroyed, leaving them in a permanent state of extreme rage. Mutants appear to be later metamorphosis stages of infected, though the exact trigger for that process is not fully understood.
+Keep your distance from unfamiliar infected. Some climb, break doors, throw objects, or release gas. A closed door or parked vehicle is not reliable protection.
 
 
 ## Common Infected
 
-Common infected are comparable in danger to someone with a knife having a violent psychotic break.
+Headshots and shotguns are effective against most common infected. Damaging their legs can slow them down, and many can bleed out.
 
-It is unknown how they sustain themselves. Most are vulnerable to headshots, bleeding, and having their legs destroyed. Shotgun shells are especially effective against infected in general.
-
-Many infected seem to be distracted by electronic equipment or lights and will eventually attempt to destroy them. Some have also been observed carrying various items.
-
-They seem entirely unable to use these items in any meaningful way and usually revert to throwing them at anything that activates them. Sometimes the item is harmless. Sometimes it is a knife or grenade, making the situation much more dangerous.
-
+Lights and electronics can attract their attention. Some throw carried items, including knives or grenades, so watch what they are holding.
 
 ## Special Infected Cases
 
@@ -22,18 +17,16 @@ They seem entirely unable to use these items in any meaningful way and usually r
 | --- | --- | --- |
 | ![Police infected](images/enemies/Police.png) | ![Military infected](images/enemies/Military.png) | ![Firefighter/NBC infected](images/enemies/FirefighterNBC.png) |
 
-Military, Police, Firefighter, NBC, and Industrial Worker infected are broadly similar to common infected, but should be treated with extra caution. Their former professions often left them stronger, better protected, or equipped in ways that complicate an engagement.
+Police and military infected are often armored. Emergency and industrial infected can carry extra hazards.
 
-Military and Police infected are often armored. Firefighters, Emergency Biohazard Operators, NBC infected, and some industrial infected may still be carrying pressurized tanks. These tanks have been observed exploding when damaged, stunning nearby operators. That stun can become deadly if other infected or mutants are already close.
+**Keep away from pressurized tanks:** damaging them can cause an explosion and stun nearby players, leaving you exposed to the rest of the group.
 
 
 ### Partial Infected
 
 ![Partial infected](images/enemies/PartialInfected.png)
 
-Partial infected are a special case where the disease seems to have stopped part way through the transformation. These enemies maintain some higher-level cognitive functions while also retaining the permanent state of rage.
-
-They are considered as irrecoverable as full infected, but are much more dangerous due to their ability to manipulate firearms, set traps, and use basic group coordination.
+These enemies can use firearms, traps, and basic group tactics. Treat them as armed opponents.
 
 
 ## Mutants
@@ -44,31 +37,23 @@ Mutants are stronger, gas-resistant infected. Observed mutants generally fall in
 
 ![Tier 1 mutant](images/enemies/Tier1.png)
 
-These are fast and have very toxic attacks that can easily cause bleeding and illness. They are not noticeably stronger or more resilient than regular infected, but their speed makes them dangerous.
-
-They are usually found near medical facilities.
+Fast mutants often found near medical facilities. Their attacks can cause bleeding and illness; avoid trading blows with them.
 
 
 ### Tier 2 Mutants
 
 ![Tier 2 mutant](images/enemies/Tier2.png)
 
-Tier 2 mutants are strong, fast, and resilient. They will chase survivors down, jump onto surfaces up to 2 meters tall, and can easily break through doors.
-
-Headshots and high-caliber weapons are very effective against them. It has also been noted that any cuts will quickly clot, preventing death through exsanguination.
+Strong, fast, and resilient. They can jump onto raised surfaces and break doors. Use headshots and powerful weapons; do not rely on bleeding them out.
 
 
 ### Tier 3 Mutants
 
 ![Tier 3 mutant](images/enemies/Tier3.png)
 
-Tier 3 mutants, dubbed Clickers by field operators, are a peculiar evolution. They are at least as strong as Tier 2 mutants and even more resilient, but they usually move at a walking pace after detecting enemies.
+**Clickers** are slow most of the time but can burst forward. They resist headshots and do not reliably bleed out.
 
-They have occasionally been observed using short bursts of speed to close distance. Headshots are less effective than normal, as their metamorphosis appears significant enough that they no longer depend on a central nervous system in the usual way.
-
-Tier 3 mutants are susceptible to melee weapons, especially axes, though care is advised. On death, they tend to release toxic gas or spores. The purpose of this release is unknown.
-
-They also seem largely unaffected by bleeding or whatever equivalent fluid is coming out of them. The recommended approach is to shoot the legs off a Tier 3 mutant, then finish it from a distance to avoid the spore release.
+Damage their legs to limit movement, then finish them from a distance: **they can release toxic gas on death**. Axes are effective, but closing to melee range is risky.
 
 
 ## Mutant Deviations
@@ -102,6 +87,11 @@ Controllers are resilient but slow and do not present much direct physical threa
 
 ## Unconfirmed Reports
 
+Optional field reports and rumours; use caution when encountering an unfamiliar creature.
+
+<details>
+<summary>Read creature reports</summary>
+
 ### Divers & Drowned
 
 Divers and Drowned are rumored to be a more stable, rapidly propagating Tier 3 deviation that emits a less lethal but blinding gas. They have mainly been spotted on coastlines.
@@ -122,9 +112,11 @@ No confirmed sightings have been made. Operators claim encounters with Apparitio
 
 Mutant dogs are similar to extremely aggressive wolves with a highly toxic bite. They roam in packs, and contact with them appears sufficient to transmit some kind of illness, even without obvious bleeding.
 
-Their melee attacks also have a 35% chance to knock a standing survivor prone by applying a temporary five-second leg break. This does not trigger if the victim already has broken legs, is unconscious, swimming, or inside a vehicle.
+Their attacks can knock an upright survivor down, leaving them vulnerable to the rest of the pack. Keep your distance and avoid being surrounded.
 
 
 ### The Livonian Stag
 
 The Livonian Stag is a fairytale. No sightings have ever been confirmed.
+
+</details>

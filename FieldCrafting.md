@@ -50,7 +50,7 @@ Gathered berries and mushrooms have a 70% chance to be Pristine, 20% to be Worn,
 
 ### Splitting Stones and Identifying Minerals
 
-Place a Stone on the ground, hold a non-ruined Pickaxe or Sledgehammer, then select **Split Stone**. The one-second action consumes the Stone, wears the tool, and costs 25 water, 25 energy, 250 sleep stamina, and 1,000 general stamina when completed.
+Place a Stone on the ground, hold a usable Pickaxe or Sledgehammer, and select **Split Stone**. It consumes the Stone, wears the tool, and uses stamina, food, water, and sleep.
 
 - Normally, the Stone splits into three Small Stones.
 - There is a 10% chance to recover one Small Stone and one unusual jagged specimen instead.
@@ -87,6 +87,9 @@ The easiest self-contained fishing chain is: Dig around for a Worm and stones, m
 
 ### Fieldcraft I
 
+<details>
+<summary>Show table</summary>
+
 | Result | Ingredients |
 | --- | --- |
 | Feathered Improvised Bolt | Improvised Bolt + Chicken Feather |
@@ -101,9 +104,14 @@ The easiest self-contained fishing chain is: Dig around for a Worm and stones, m
 | Leather Sack | Tanned Leather x2 + Leather Sewing Kit (10) |
 | Leather Cloak | Tanned Leather x4 + Leather Sewing Kit (10) |
 
-Two Leather Sack variants are currently registered. The standard recipe consumes two Tanned Leather; the alternate consumes four. Cycle the available recipe if both appear and use the two-leather version.
+</details>
+
+If two Leather Sack recipes appear, choose the one that uses two Tanned Leather.
 
 ### Fieldcraft II
+
+<details>
+<summary>Show table</summary>
 
 | Result | Ingredients |
 | --- | --- |
@@ -111,9 +119,14 @@ Two Leather Sack variants are currently registered. The standard recipe consumes
 | Leather Gloves | Tanned Leather x1 + Leather Sewing Kit (10) |
 | Dice | Bones x2 + supported knife; both bones are consumed and the knife takes wear |
 
+</details>
+
 Dice can also be made at the Workshop or 3D printer. All routes produce the same item; see [Tabletop Games](CustomCrafting#tabletop-games).
 
 ### Fieldcraft III
+
+<details>
+<summary>Show table</summary>
 
 | Unfinished ghillie item | Netting | Burlap Strips |
 | --- | ---: | ---: |
@@ -123,9 +136,14 @@ Dice can also be made at the Workshop or 3D printer. All routes produce the same
 | Ghillie Top | 3 | 6 |
 | Ghillie Suit | 4 | 10 |
 
+</details>
+
 The craft produces an unfinished rag-covered ghillie item. Hold it at a cuttable bush and use **Finish Ghillie with Bush**. The finished color is selected for the current map.
 
 ## Trapper Recipes
+
+<details>
+<summary>Show table</summary>
 
 | Result | Ingredients | Requirement |
 | --- | --- | --- |
@@ -135,18 +153,28 @@ The craft produces an unfinished rag-covered ghillie item. Hold it at a cuttable
 | Rat Trap | Wooden Planks x2 + Metal Wire | Trapper II |
 | Bird Trap | Long Stick + Rope | Trapper II |
 
+</details>
+
 Trapper III does not unlock another recipe; it further improves catch chance. See the [Trapping Guide](Trapping) for bait, placement, timing, and supported catches.
 
 Rat and Bird Traps can be broken down without a perk if they have no attachments:
+
+<details>
+<summary>Show table</summary>
 
 | Breakdown | Tool | Recovered materials |
 | --- | --- | --- |
 | Rat Trap | Supported cutting tool | Wooden Plank x1 + Metal Wire |
 | Bird Trap | Supported cutting tool | Long Stick + Rope |
 
+</details>
+
 ## Butcher Recipe
 
 **Butcher I** unlocks **Trim Rotten Parts**. Combine a supported rotten piece of meat, fat, whole fish, or fish fillet with a Knife. The food returns to its last non-rotten preparation state, its food-poison agent is removed, and only part of its quantity is recovered:
+
+<details>
+<summary>Show table</summary>
 
 | Butcher rank | Quantity recovered |
 | --- | ---: |
@@ -154,7 +182,9 @@ Rat and Bird Traps can be broken down without a perk if they have no attachments
 | II | 40% |
 | III | 50% |
 
-The Knife takes wear and Knife Maintenance reduces that additional damage. The recovered food's decay timer is reset to 3,600 seconds before normal decay modifiers, so process or consume it promptly.
+</details>
+
+The Knife takes wear and Knife Maintenance reduces that additional damage. Cook recovered raw meat or fish before eating, and use it promptly; trimming does not preserve it indefinitely.
 
 ## Skinning, Pelts, and Trophies
 
@@ -162,11 +192,16 @@ The Knife takes wear and Knife Maintenance reduces that additional damage. The r
 
 Combine a supported pelt with a Kukri, Fange, Combat, or Hunting Knife, or an AK, M9A1, or SKS Bayonet. Stone, Kitchen, and Steak Knives are not valid for these trimming recipes.
 
+<details>
+<summary>Show table</summary>
+
 | Pelt size | Generic Pelts recovered | Supported pelts |
 | --- | ---: | --- |
 | Small | 1 | Rabbit, Goat, Pig |
 | Medium | 2 | Cow, Deer, Red Deer, Reindeer, Mouflon, Wild Boar, Wolf, Horse, Fox, Sheep |
 | Large | 6 | Bear |
+
+</details>
 
 The original pelt is consumed and the tool takes wear. Pelt condition carries into the recovered Generic Pelts.
 
@@ -176,19 +211,22 @@ Combine a **Worn** supported pelt with Generic Pelts x2 to restore it to Pristin
 
 ### Skinning III: Headdresses
 
+<details>
+<summary>Show table</summary>
+
 | Result | Ingredients |
 | --- | --- |
 | Wolf Headdress | Pristine Wolf Head + Leather Hat |
 | Bear Headdress | Pristine Bear Head + Leather Hat |
 | Fox Headdress | Pristine Fox Head + Leather Hat |
 
+</details>
+
 Recovering an animal head also depends on the carcass head remaining intact when the animal is butchered.
 
 ### Skinning III: Trophy Mounts and Rugs
 
-Animal trophy mounts require the appropriate trophy item plus an empty Mount. Supported mounts include bear, bull, deer, red deer, reindeer, fox, goat, pig, sheep, wild boar, and wolf heads; whole carp, mackerel, steelhead trout, and walleye; and a whole dead rabbit.
-
-The empty Mount is a cross-skill component: **Wooden Planks x2 + Nails x4 requires Technical: Fabrication I**. Combining the animal or fish with that Mount requires **Outdoorsman: Skinning III**.
+Make trophy mounts at the **Workshop**, under **Furniture > Trophies**. First craft an empty Mount with **Fabrication I, Vice, and Grinder**. A finished trophy requires **Skinning III**, a Vice, the matching Pristine specimen, the Mount, and Chemical Reagents. See [trophy recipes](WorkshopRecipes#trophies) for exact quantities.
 
 Skin rugs require a **Pristine** pelt, **Skinning III**, and 50% of a full Garden Lime bag. Supported rugs are Bear, Cow, Deer, Reindeer, Fox, Goat, Sheep/Mouflon, Wild Boar, and Wolf.
 
@@ -196,10 +234,15 @@ Skin rugs require a **Pristine** pelt, **Skinning III**, and 50% of a full Garde
 
 These maintenance recipes do not require an Outdoorsman perk:
 
+<details>
+<summary>Show table</summary>
+
 | Result or effect | Ingredients | Notes |
 | --- | --- | --- |
 | Tanned Leather | Supported raw pelt or Generic Pelts + Garden Lime | Lime cost is 5% of a full bag per leather produced; yield depends on pelt amount and condition |
 | Restore 10 Leather Sewing Kit quantity | Mechanical Components x5 + non-full Leather Sewing Kit | The kit must have room for the full refill |
+
+</details>
 
 The separate Lard tanning recipe listed under Fieldcraft I always consumes Generic Pelts x2 and Lard (50) for one Tanned Leather.
 
@@ -208,5 +251,4 @@ The separate Lard tanning recipe listed under Fieldcraft I always consumes Gener
 - Put one ingredient in your hands and drag or combine the other with it. Reverse the order if the recipe does not appear.
 - Use the recipe selector when one ingredient pair supports several results.
 - Ruined ingredients and tools do not work. Several recipes also reject ingredients worse than Badly Damaged, and trophy recipes can require Pristine animal parts.
-- A recipe being performed outside does not automatically make it an Outdoorsman recipe. The perk gates and condition rules above are the ones currently implemented.
 - These recipes do not require the Workshop. For the production system, start with the [Crafting Quickstart](CraftingQuickstart); for other hand crafting and interactions, use [Custom Crafting and Interactions](CustomCrafting).

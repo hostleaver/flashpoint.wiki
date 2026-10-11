@@ -1,24 +1,16 @@
 # Gameplay Systems
 
-This page covers the major mods and custom mechanics that most affect moment-to-moment play on Flashpoint.
+Practical answers for exploring, opening loot, travelling, and surviving setbacks.
+
+[Locks](#lockpicking) | [Breaching](#loot-chest-breaching) | [Reports](#investigation-reports) | [Radar racks](#radar-equipment-racks) | [Fast travel](#fast-travel-to-the-fog-outpost) | [Death](#survival-and-death) | [Capture](#capture-system)
 
 ## Medical System
 
-The Inedia Medical System significantly expands injuries, symptoms, and treatment compared to vanilla DayZ. Learning its status icons and treatment options is important for survival.
-
-- [Medicine Skill and Advanced Care](MedicineSkill)
-- [Medical Visual Reference](https://github.com/ysaroka/InediaInfectedAI/wiki/Inedia-Pain-System-Visual-Guide-EN)
-- [Full Medical Guide](https://github.com/ysaroka/InediaInfectedAI/wiki/Inedia-Medicine-guide)
+Injuries need the right treatment. Start with [Medicine](MedicineSkill) for first aid, examination, and surgery, or the [medical icon guide](https://github.com/ysaroka/InediaInfectedAI/wiki/Inedia-Pain-System-Visual-Guide-EN) for unfamiliar symptoms.
 
 ## Skills and Perks
 
-The server uses a custom version of Terje's Skills mod. Your character starts weaker than a vanilla survivor but can gain experience and become considerably stronger.
-
-The skills and perks interface is accessible through the inventory screen while holding an Old Book. Old Books are fairly common in residential locations.
-
-- [Skills, Perks, Exact Effects, and XP Sources](Skills)
-
-[Terje Skills Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3649958397)
+Hold an **Old Book** and open your inventory to spend perk points. Skill levels give automatic bonuses; perks unlock specialties. See [Skills and Perks](Skills).
 
 ## Trapping
 
@@ -32,38 +24,57 @@ Vegetables, cannabis, tobacco, and coca use the same horticulture rules. Biology
 
 [Agriculture Guide](Agriculture)
 
+## Investigation reports
+
+Find **Folded Notes** on some civilian infected, or use **Investigate** with empty hands at office desks inside police stations. Each station provides one note per restart, shared between players.
+
+Hold a note and use **Unfold**, then read the report. It can lead to a locked container or abandoned vehicle. Bring opening tools or the missing vehicle parts it lists.
+
+- Coordinates are **east, then north**: `0650 0420` marks a 10-metre square. Keep leading zeros.
+- Follow a revealed lead **before the next restart**. Reports describe a snapshot; vehicles can move and container locations may change.
+- A note kept folded survives a restart and chooses its destination when unfolded. Reading an opened report again does not refresh it.
+
+## Radar equipment racks
+
+Use **Investigate** with empty hands on equipment racks inside the Tisy radar building. Hold for three seconds to recover one random reward: a **blank Cassette Tape**, **1 Circuit Board**, or **2 Cabling**. Each outcome has an equal chance, and the reward is placed directly in your hands.
+
+Each of the building's eight racks can be searched once per server restart, shared between all players. Searching the same rack again gives nothing; another rack has its own reward. If the reward cannot be created, the rack remains available.
+
 ## Lockpicking
 
-Locked loot chests can be opened with the correct key, breached with suitable tools, or picked with a Lockpick. **Lockpicking requires Locksmithing level 1.** Finishing the initial Pick Lock action consumes one Lockpick quantity and opens the minigame.
+You need a **Lockpick and Locksmithing I**. Starting the minigame consumes one Lockpick quantity.
 
-Press `E` while the moving marker is inside the highlighted section of the circle.
+Press **E** while the marker is inside the highlighted area. **Three successes** open the chest. Ranks I / II / III give **3 / 4 / 5 attempts**.
 
-- You may watch the marker loop freely until your first input.
-- The first `E` press commits you to the attempt.
-- After committing, allowing the marker to pass completely through the highlighted section without pressing consumes an attempt.
-- Three successful inputs open the chest immediately.
-- Ending the minigame with one or two successes is a normal failure and leaves the chest locked.
-- Ending the minigame after committing without any successes is a critical failure. The lock jams and that chest can no longer be lockpicked.
+- Watch freely before your first input. Once you press E, passing through the target area without an input uses an attempt.
+- Finish with one or two successes: the chest stays locked and you can try again.
+- Finish with **zero successes after committing: the lock jams**. Exiting or timing out also counts. Keys and physical breaching still work.
 
-At Locksmithing level 1, the minigame provides three attempts. Level 2 provides one extra attempt, and level 3 provides two extra attempts, giving four or five attempts respectively to reach the three required successes.
+A usable **Stethoscope in the eyewear slot** makes mechanical safes easier to pick. Card safes are unaffected.
 
-The minigame has a five-minute timeout. Exiting or timing out before the first input does not jam the chest, although the Lockpick quantity used to begin the action is still consumed. After committing, exiting or timing out without at least one success jams the lock. A jam affects only lockpicking, so the correct key or physical breaching methods can still be used.
+<details>
+<summary>Exiting and timeout</summary>
 
-Mechanical safes are harder to pick without a usable Stethoscope equipped in the eyewear slot because their lock marker moves 50% faster. An equipped Stethoscope restores normal speed. Card safes are unaffected.
+The minigame times out after five minutes. Leaving before your first input does not jam the chest, but the Lockpick quantity has already been spent. After your first input, leaving with zero successes jams it.
+
+</details>
 
 ## Suppression
 
-Bullets passing close to a player can cause short-lived visual and audio pressure. Suppression does not deal damage or drain stamina, but sustained near misses can narrow vision, muffle audio, and trigger tinnitus.
-
-[Suppression Guide](Suppression)
+Incoming fire, explosions, and your own gunfire can affect vision and hearing. Use cover and a non-ruined M32 or COMTAC3 headset. See [Suppression and Hearing](Suppression).
 
 ## Explosive Disarming
 
-**Disarming mines and explosives requires Demolitions level 1.** Starting a supported disarm action with a suitable tool opens the same timing minigame used for lockpicking.
-
-At Demolitions level 1, the minigame provides three attempts. Level 2 provides one extra attempt, and level 3 provides two extra attempts. The tool is consumed or damaged according to its normal disarming cost.
+You need **Demolitions I** and a suitable disarming tool. Supported explosives use the timing minigame: ranks I / II / III give **3 / 4 / 5 attempts**. The tool is consumed or damaged according to the interaction. Treat failed disarming as dangerous.
 
 ## Loot Chest Breaching
+
+Use a **Crowbar, Ice Axe, or Tactical Axe** to force a lock, or a **Sledgehammer** to break it. Repeated attempts weaken the chest and wear the tool. Breaching is noisy, tiring, and damages the contents; forcing is gentler than a sledgehammer.
+
+A **Blowtorch** weakens a chest but does not open it. Finish with a physical breaching tool. Keys and successful lockpicking avoid breaching damage.
+
+<details>
+<summary>Tool costs, success chances, and explosive breaching</summary>
 
 Locked loot chests can also be opened with physical breaching tools:
 
@@ -97,63 +108,48 @@ A Blowtorch can weaken a locked chest without opening it. Each one-second cycle 
 - Explosives leave safe contents Worn, with a 30% chance of Damaged. Contents of other chests become Badly Damaged, with a 40% chance of Ruined.
 - Satchel Charges and Plastic Explosives can both unlock and open supported KlimaX security doors.
 
+</details>
+
 ## Tear Gas
 
 Tear gas causes coughing and shock to unprotected players. Remaining exposed for several seconds can also cause vomiting. Gas landmines emit tear gas for roughly 90 seconds after activation.
 
 ## Other Interactions
 
-- A powered Tactical GPS has an `Open Map` action and can be used while inside a vehicle.
-- Surviving a standard or deadly EVR storm awards 100 reputation when Expansion Hardline reputation is enabled.
-- Playing Cards open a local draw-one Klondike Solitaire game. It has no rewards, persistence, item consumption, or server-side state.
-- Cigarette Cartons unpack into five full packs. Cigarettes can be moved individually into and out of supported packs. Cigarettes and cannabis joints have distinct risks and possible pain-relief effects; see [Medicine Skill and Advanced Care](MedicineSkill#smoking).
+- A powered **Tactical GPS** can open the map, including inside a vehicle.
+- Surviving an EVR storm awards **100 reputation**.
+- **Playing Cards** let you play Solitaire. For dice and chess, see [Tabletop Games](CustomCrafting#tabletop-games).
+- Refill cigarette packs by combining them with loose cigarettes. Smoking has [health costs](MedicineSkill#smoking).
 
 ## DayZ Expansion
 
-DayZ Expansion provides many of the server's larger systems, including currency, banking, traders, quests, enemy AI, and airdrops.
-
-[DayZ Expansion Wiki](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
+Currency, banking, traders, quests, AI, and airdrops use server-specific settings. Follow the in-game task and trader requirements. The [Expansion wiki](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki) is a general reference.
 
 ## Infected System
 
-Inedia Infected changes infected behavior and capabilities. Infected can attack and damage vehicles, break through doors, and jump, climb, or crawl to reach survivors. The server also includes several special infected and mutants with unique threats and rewards.
-
-[Infected and Mutant Guide](CustomInfected)
+Infected can damage vehicles, break doors, and climb or crawl to reach you. Special infected need different tactics. See [Infected and Mutants](CustomInfected).
 
 ## Survival and Death
 
-Survival is meant to matter. Several systems support this, including capture, respawn mechanics, and roughly doubled player health compared to vanilla.
-
-Death is still costly. When a player dies, they lose 500 reputation points and 10% of their accumulated skill experience.
+Death costs **500 reputation and 10% of accumulated skill XP**. Purchased perks remain recorded, but ranks above your reduced skill level stop working until you recover that level. A deployed sleeping bag offers a personal respawn point with a **30-minute cooldown**.
 
 ## Fast Travel to the FOG Outpost
 
-Base Camp and the FOG Outpost refer to the main trader on the map.
+This returns you to the **FOG Outpost**, not your own base.
 
-You will need a smoke grenade, a working radio, food and water levels over 300 (at least yellow), and sleep level over 40%.
+1. Eat, drink, and rest first: you need at least **300 energy, 300 water, and 40% sleep**.
+2. Activate a smoke grenade and drop it **outdoors**.
+3. Hold a working, switched-on **radio**, look at the smoke, and hold **Return to Base Camp**.
+4. Stay within **5 metres** of the smoke during the five-second departure countdown. Hostile AI within **50 metres** prevent travel.
 
-1. Activate the smoke grenade and drop it somewhere outside.
-2. Equip and turn on your radio.
-3. Stand near the grenade and look at it. You should get the prompt to "Return to Base."
-
-Once activated, you will be moved near the FOG Outpost after five seconds if there are no enemy AI within 50 meters. Move away from the smoke grenade to cancel fast travel.
-
-The trip consumes a large amount of food, water, and sleep energy. Eat and rest after arriving.
+**The trip costs 100 reputation**, uses up to 1,000 energy and water, and leaves you at **14% sleep**. Plan to eat, drink, and rest on arrival. Moving away from the smoke cancels the trip.
 
 ## Capture System
 
-Players can sometimes be captured by enemy AI in situations where the AI would otherwise kill them.
+Enemy AI can capture an unconscious player. After a preparation delay, they restrain and stabilize you, then transport you to a holding area and remove combat gear.
 
-1. The player is knocked unconscious with enemies nearby.
-2. The player is restrained and stabilized. Bleeding is stopped, low health is restored to a minimum level, and food and water are set to yellow.
-3. The player is moved to a secondary location, typically a holding area, and stripped of combat gear.
+A conscious teammate can interrupt capture by coming within **50 metres**, or by eliminating the hostile AI within **20 metres**. React quickly when the notifications appear.
 
-Each step advances after 10 seconds and is accompanied by a server notification. Once captured, the player and their friends must find a way to escape.
+After capture, look nearby for your confiscated gear and find a way out. The item you held when knocked unconscious may remain at the original location. Restrained players are still vulnerable to infected and animals.
 
-Enemies will not attack a restrained player. Infected and animals will still attack if they find them.
-
-Removed gear is stored somewhere near the holding area. The item held when the player was knocked unconscious is likely gone or remains at the original location.
-
-Friendlies can stop the capture process at any stage by moving within 50 meters of the unconscious player or eliminating all enemies within 20 meters.
-
-To avoid capture, open the escape menu while unconscious and choose to respawn. This stops the process at its current stage.
+Choosing to respawn while unconscious ends the capture attempt and kills your character.
